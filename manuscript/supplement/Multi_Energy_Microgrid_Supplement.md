@@ -243,6 +243,24 @@ Entries are member-infeasible days followed by maximum M in kWh. State locking a
 
 The number of missed infeasible events measures how often the relaxed conditions leave a shortage to exact dispatch. Proposition 2 and the feeder extensions establish the validity of analytical rejection for the relevant recourse model.
 
+## S13. Matched feeder investment and resolution transfer
+
+The four restricted masters use identical 100-event candidates, equipment coefficients and normal 72-hour annual cost proxy; each is certified by its corresponding full finite candidate set. The hourly audit of the coarse member plan is distinct from its original coarse certification. All four investments contain CHP only at the base cost assumptions.
+
+| Dispatch resolution | Service requirement | Annual objective (USD) | Total CHP input (kW) | Variables | Rows | Pooled-feasible events at investment resolution | Member-feasible events at investment resolution |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 3 h | Pooled | 2,828,916.75 | 10,092.63 | 77,944 | 63,291 | 100 | 99 |
+| 3 h | Member | 2,829,036.84 | 10,093.69 | 77,944 | 63,312 | 100 | 100 |
+| 1 h | Pooled | 2,829,001.60 | 10,093.38 | 233,752 | 189,867 | 100 | 99 |
+| 1 h | Member | 2,829,102.44 | 10,094.26 | 233,752 | 189,888 | 100 | 100 |
+
+The hourly service premium is USD 100.84/yr (0.00356%), compared with USD 120.09/yr at the three-hour resolution. The normalized minimum worst-zone ENS for the pooled-only hourly design exceeds one on event 19 (value 1.00714973); pooled recourse is feasible on this event. For both hourly models, all 100 events were audited and the two retained event blocks were sufficient. The pooled audits first checked member feasibility, for which a feasible common dispatch also certifies pooled feasibility by summing budgets. When that stronger test failed, the pooled LP was solved separately. Exact normalized minimax was evaluated for that failing event. This protocol reports a complete feasibility audit, not a full distribution of hourly minimax ratios.
+
+![Figure S13](v9_assets/Figure_S13.png)
+
+Fig. S13. Original three-hour matched pooled-only and member-level feeder investments. (a) Annual objective; (b) member-minus-pooled CHP input change; (c) upper tail of exact minimum maximum zone ENS/budget ratios, sorted separately by portfolio. The corresponding hourly comparison and thermal constraint are shown in main Fig. 12.
+
+
 ## References
 
 \[1\] Panteli M, Mancarella P. Influence of extreme weather and climate change on the resilience of power systems: Impacts and possible mitigation strategies. Electric Power Systems Research 2015;127:259--270. https://doi.org/10.1016/j.epsr.2015.06.012
