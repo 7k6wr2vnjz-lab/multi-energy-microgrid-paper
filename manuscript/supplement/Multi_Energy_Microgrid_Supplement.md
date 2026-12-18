@@ -1,8 +1,10 @@
-# Supplementary material: Resilience planning for critical loads in interconnected multi-energy microgrids
+# Supplementary material: Resilience planning for critical-service areas in interconnected multi-energy microgrids
 
 Yuankai Zhang
 
 School of Engineering Science, University of Chinese Academy of Sciences, Beijing, China
+
+**Version note.** Sections S1–S14 retain the earlier raw-data analyses and archival labels for traceability. The quality-controlled 302-date replay and new numerical experiments are reported in S15–S18 below and supersede raw-data replay counts in the main manuscript. Training data were unchanged.
 
 This supplement provides the dual-cut formulation, original daily reference ablations (including legacy full-scan, CNY representative-day economics, battery price and seasonal stress tests), and the previous 1,000-event active-power audit. Vars, objectives and scenario assumptions follow the explicitly labeled reference model; equation, figure and table identifiers of preserved V5 material are archival identifiers, not main-paper cross-references.
 
@@ -424,3 +426,93 @@ The V10 reproduction directory includes the four full daily audits (each 661 rec
 \[50\] RTE. Données éCO2mix nationales consolidées et définitives. Open Data Réseaux Énergies (ODRÉ). https://reseaux-energies-rte.opendatasoft.com/explore/dataset/eco2mix-national-cons-def/analyze/ (accessed 17 December 2026).
 
 \[51\] Hu Z, He C, Liu X, et al. A two-stage distributionally robust expansion planning model considering dual-fuel units and tie lines for resilience enhancement of integrated electricity and natural gas distribution systems. Proc CSEE 2025;45(20):8011--8023 (in Chinese). https://doi.org/10.13334/j.0258-8013.pcsee.240835
+
+
+## S15. Load quality control, corrected replay and sensitivity
+
+A deterministic screen identifies a load value only if it exceeds twice both immediately adjacent (contiguous) hourly values. The single flagged record is member 3, 2020-07-07 17:00 UTC; the original record remains stored. Replacement by the neighboring arithmetic mean retains the day, without changing the historical investment window. Previously archived RTE comparisons are retained as a separate cross-source diagnostic, not used as the replacement value.
+
+| Date/hour UTC | Member | Original kW | Previous kW | Next kW | Replacement kW |
+| --- | --- | --- | --- | --- | --- |
+| 2020-07-07 17 | 3 | 26.83580584 | 8.45293915 | 7.86815637 | 8.16054776 |
+
+All thirteen legacy and policy portfolios were replayed exactly across the same 302 quality-controlled dates (3,926 portfolio-date evaluations). For legacy portfolios, A and M are in kWh; for the four graded-policy comparisons, the reported maximum is the dimensionless optimum common graded-budget ratio.
+
+| Policy group | Design | Pooled fail dates | Member/graded fail dates | Masked dates | Maximum M or ratio |
+| --- | --- | --- | --- | --- | --- |
+| legacy | D | 142 | 157 | 15 | 15.1563055 |
+| legacy | P | 105 | 119 | 14 | 11.4234383 |
+| legacy | E | 102 | 127 | 25 | 11.0920088 |
+| legacy | H | 90 | 106 | 16 | 10.2085056 |
+| legacy | F | 86 | 102 | 16 | 9.7406363 |
+| legacy | Y | 0 | 0 | 0 | 0.2027747 |
+| legacy | Peak2 | 2 | 13 | 11 | 1.8539925 |
+| legacy | Net2 | 0 | 10 | 10 | 1.3162804 |
+| legacy | G | 0 | 0 | 0 | 0.0000000 |
+| policy | P | 0 | 8 | 8 | 1.9759747 |
+| policy | E | 0 | 0 | 0 | 0.6762969 |
+| policy | L | 0 | 0 | 0 | 0.0915786 |
+| policy | G | 0 | 0 | 0 | 0.0070661 |
+
+Fuel-availability replay and location increments (1.053199 kW CHP per tested location) are archived in local_fuel_summary.json and the associated CSVs. The Y portfolio fails 0 dates at full availability and 128 at 80% fuel availability; the derating-designed G legacy portfolio passes all 302 dates at both availability levels.
+
+Each perturbed case reoptimizes on the historical candidate dates and replays the optimized and fixed reference portfolios on 302 dates. No failures occur for either portfolio under the four tested perturbations.
+
+| Perturbation | Priority multipliers | Allowances kWh | Conditional probability vector | Reoptimized CU | Fixed G max ratio | Reoptimized max ratio |
+| --- | --- | --- | --- | --- | --- | --- |
+| priority_strict | 0.2500 / 0.6250 / 1.0000 | 0.1707 / 0.5314 / 1.2979 | 0.5000 / 0.3333 / 0.1000 / 0.0667 | 300.424860 | 0.0074479 | 0.0000000 |
+| priority_mild | 0.7500 / 0.8750 / 1.0000 | 0.4010 / 0.5826 / 1.0164 | 0.5000 / 0.3333 / 0.1000 / 0.0667 | 300.424294 | 0.0067933 | 0.0453918 |
+| compound_half | 0.5000 / 0.7500 / 1.0000 | 0.2998 / 0.5601 / 1.1400 | 0.5500 / 0.3667 / 0.0500 / 0.0333 | 297.107385 | 0.0035330 | 0.3983995 |
+| compound_double | 0.5000 / 0.7500 / 1.0000 | 0.2998 / 0.5601 / 1.1400 | 0.4000 / 0.2667 / 0.2000 / 0.1333 | 303.256123 | 0.0105991 | 0.0000000 |
+
+Full capacities, date-level audits and scenario probabilities: work/revision_v11/sens_*.json and sens_*_*.csv.
+
+## S16. Hourly feeder objective numerical resolution
+
+Identical hourly restricted masters are recomputed with HiGHS IPM and crossover, primal and dual feasibility tolerance 10⁻⁹, IPM optimality tolerance 10⁻¹⁰. The dual is reconstructed using all finite variable bounds and constraint multipliers. The table gives original and recomputed objectives, absolute original-to-primal and primal-to-dual gaps, primal residual and stationarity residual. These floating-point diagnostics address numerical resolution under fixed coefficients, not uncertainty in real investment prices.
+
+| Policy | Variables | Rows | Original USD | Recomputed USD | Original minus primal abs. | Primal-dual gap abs. | Primal residual | Stationarity |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P | 233752 | 189867 | 2829001.60357931 | 2829001.60357931 | 7.45e-09 | 0.00e+00 | 6.31e-11 | 4.26e-14 |
+| E | 233752 | 189888 | 2829691.21282177 | 2829691.21282176 | 7.45e-09 | 4.66e-10 | 4.92e-11 | 5.68e-14 |
+| L | 233752 | 189888 | 2829102.44173771 | 2829102.44173771 | 6.98e-09 | 0.00e+00 | 4.66e-11 | 7.11e-14 |
+| G | 233752 | 189888 | 2829187.14242937 | 2829187.14242936 | 7.45e-09 | 0.00e+00 | 2.62e-10 | 5.68e-14 |
+
+Source: precision_P/E/L/G.json.
+
+## S17. Enlarged radial networks and direct optimization control
+
+Each larger case uses the same 24 monthly medoid/extreme dates, reference profile replication and deterministic perturbation, radial layout, investment objective and exact member-risk recourse. The direct deterministic equivalent includes all candidate blocks; the generated formulations include only selected blocks plus the anchor. The independent 24-date audit verifies each reported portfolio. Exact calls below count search checks and omit this common final audit. The new runs were not controlled serial timing repetitions; comparison is structural and objective-based.
+
+| Members | Method | Candidate blocks | Search exact calls | Variables | Rows | CU objective |
+| --- | --- | --- | --- | --- | --- | --- |
+| 10 | ranked | 2 | 27 | 48128 | 51050 | 970.91825926 |
+| 10 | physical | 2 | 22 | 48128 | 51050 | 970.91825926 |
+| 10 | monolithic | 24 | — | 364796 | 371590 | 970.91825926 |
+| 20 | ranked | 2 | 27 | 96568 | 102100 | 1972.06272252 |
+| 20 | physical | 2 | 22 | 96568 | 102100 | 1972.06272252 |
+| 20 | monolithic | 24 | — | 732016 | 743180 | 1972.06272252 |
+
+Full size, capacity, candidate selection and independent audit records: scale_*.json.
+
+## S18. Held-out constructed-event replay
+
+The original 100 hourly investment events are excluded. From the remaining constructed event pool, three prespecified seeds select disjoint 30-event samples, each with ten events of each of three stress types. Two fixed hourly portfolios P and G are independently audited by exact dispatch using the common grade allowance. Time windows may overlap; they are not independent observed disasters.
+
+| Seed | Policy | Events | Graded fail | Physical fail | Pooled fail | Masked fail | Max violating ratio |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1101 | G | 30 | 1 | 0 | 1 | 0 | 1.170910 |
+| 1101 | P | 30 | 1 | 0 | 1 | 0 | 1.333600 |
+| 2202 | G | 30 | 0 | 0 | 0 | 0 | — |
+| 2202 | P | 30 | 0 | 0 | 0 | 0 | — |
+| 3303 | G | 30 | 0 | 0 | 0 | 0 | — |
+| 3303 | P | 30 | 0 | 0 | 0 | 0 | — |
+
+The common failure, event 233 (2019-01-23, type 3), is aggregate inadequacy for both designs. A separate pooled objective dispatch confirms this classification.
+
+| Policy | Min total ENS (kWh) | Total allowance (kWh) | Pooled ratio | Minimax graded ratio | Primal residual |
+| --- | --- | --- | --- | --- | --- |
+| G | 2932.704348 | 2512.800000 | 1.167106 | 1.170910 | 4.41e-13 |
+| P | 2937.765591 | 2512.800000 | 1.169120 | 1.333600 | 4.16e-13 |
+
+Source: event_sampling_indices.json (or the archived index file), event_sampling.csv, event_sampling_summary.csv and heldout_diagnostic.json.
