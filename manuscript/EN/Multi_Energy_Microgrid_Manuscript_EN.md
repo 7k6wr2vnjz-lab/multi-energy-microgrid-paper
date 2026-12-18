@@ -14,9 +14,9 @@ School of Engineering Science, University of Chinese Academy of Sciences, Beijin
 
 ## Abstract
 
-Regional multi-energy microgrids can meet an aggregate resilience target while an essential-service area remains inadequately supplied. The spatial mismatch arises when network interruptions and fuel availability limit the electricity and heat that can reach particular critical loads. This study formulates local service constraints using outage-conditioned conditional value-at-risk (CVaR), allocates a fixed total allowance by critical demand and priority, and develops energy-balance screening for column-and-constraint generation (C&CG). Among 302 quality-controlled dates outside the training window, pooled planning has eight masked local failures; equal, load-proportional and graded planning eliminate them. A 20% fuel derating increases failures of the year-based portfolio from zero to 128, illustrating the joint role of heat and electricity conversion. A balanced-equivalent IEEE 123-node feeder combines voltage restrictions, network losses and 72-hour linked storage. In a 36-hour joint interruption the equal-budget portfolio permits 314.10 kWh of critical energy not served in a high-priority zone, 3.20 times its graded allowance of 98.17 kWh. Graded investment satisfies all 100 training events at an annual objective USD 185.54 above the pooled optimum. On the 358-date graded problem, energy-balance-guided C&CG selects three blocks and requires 355 exact checks, compared with five and 376 for ranked C&CG. Priority and probability perturbations investigate the sensitivity of the installed portfolio. These results establish a link between geographically differentiated service requirements, fuel continuity and the spatial configuration of resilient conversion and storage resources in the modeled cases.
+An aggregate resilience target can conceal critical-load interruptions in individual areas when network outages restrict access to distributed energy resources. This paper develops a capacity planning framework that distinguishes pooled adequacy from simultaneous service of critical-service areas in interconnected multi-energy microgrids. A fixed total loss allowance is allocated according to reference critical demand and service priority, using outage-conditioned conditional value-at-risk. Contiguous-interval energy-balance inequalities guide column-and-constraint generation (C&CG), followed by exact dispatch verification. The framework is evaluated using historical regional profiles and a voltage-constrained IEEE 123-node feeder model. In the 302-date quality-controlled replay, pooled planning meets the collective limit on every date but violates the graded local standard on eight dates; graded planning eliminates these failures at a 0.641% increase in the benchmark objective. During a 36-h joint interruption, equal budgeting permits 314.10 kWh of unserved critical energy in a high-priority zone, 3.20 times its graded allowance. Graded feeder investment meets all 100 investment events at an additional USD 185.54 per year relative to pooled investment. For the 358-date benchmark, energy-balance-guided C&CG selects two recourse blocks instead of 27 under chronological generation and five under ranked generation. The results show that critical-service protection depends on the spatial allocation of conversion capacity and stored energy, rather than aggregate installed capacity alone.
 
-**Keywords:** Multi-energy microgrids; critical-load resilience; graded service; conditional value-at-risk; energy-balance screening; distribution networks
+**Keywords:** Multi-energy microgrids; Resilience planning; Critical-service areas; Conditional value-at-risk; Column-and-constraint generation; Distribution networks
 
 ## Nomenclature
 
@@ -32,9 +32,9 @@ Regional multi-energy microgrids can meet an aggregate resilience target while a
 
 ## 1. Introduction
 
-Hospitals, emergency coordination centres and other essential-service facilities depend on the availability of energy at their own locations. An interconnected microgrid network may have adequate generating capacity in total and still fail to supply a particular service area during an outage. A damaged tie or reduced gas access changes which resources can physically reach the load. With local combined heat and power (CHP), mandatory heat demand can further restrict the electricity that is available to critical users. Resilience metrics characterize the duration and depth of service loss \[1,2\], but a single aggregate limit can conceal the geographical allocation of that loss. Regional planning therefore requires decisions about where to install resilient resources and which local service standards they must satisfy. The facilities listed here motivate the application to critical-service areas; the modeled priorities are hypothetical area-level service standards.
+Hospitals, emergency coordination centres and other critical-service facilities depend on the availability of energy at their own locations. An interconnected microgrid network may have adequate generating capacity in total and still fail to supply a particular service area during an outage. A damaged tie or reduced gas access changes which resources can physically reach the load. With local combined heat and power (CHP), mandatory heat demand can further restrict the electricity that is available to critical users. Resilience metrics characterize the duration and depth of service loss \[1,2\], but a single aggregate limit can conceal the geographical allocation of that loss. Regional planning therefore requires decisions about where to install resilient resources and which local service standards they must satisfy. The facilities listed here motivate the application to critical-service areas; the modeled priorities are hypothetical area-level service standards.
 
-The practical quantity of interest is not simply how much energy is missing, but where that energy is missing and whether the loss breaches the agreed service standard for that location. The feeder experiment illustrates the distinction: a small high-priority zone can be allocated the same absolute allowance as a much larger zone while its relative loss is far greater. The analysis below evaluates that mismatch using a common dispatch criterion and matched investment problems.
+A critical-service area is an electrically defined member or feeder zone containing critical demand; the critical-load fraction denotes the priority electrical demand within that area. The feeder experiment illustrates the distinction: a small high-priority zone can be allocated the same absolute allowance as a much larger zone while its relative loss is far greater. The analysis below evaluates that mismatch using a common dispatch criterion and matched investment problems.
 
 Networked microgrids can strengthen power-system resilience \[3\], using diverse distributed resources and operating arrangements \[4\]. Multi-energy design optimizes resource portfolios, sizes and placement \[5\], including security-constrained isolated systems \[6\]. Risk-averse capacity planning with peer-to-peer trading \[7\], resilience-oriented cluster planning under extreme events \[8\], and resilient hydrogen-assisted scheduling \[9\] cover different investment and operating decisions. Physical coupling is central: CHP produces electricity and heat from the same fuel, heat pumps consume electricity, and electrical and thermal stores move energy in time. Interconnection permits resource sharing during normal operation; a compound disturbance changes the available topology. Additional capacity at one hub may consequently be ineffective at another. We study this question using a common planning objective rather than strategic allocation of trading revenues, so the service consequences of different capacity locations and selected periods can be compared under identical economics.
 
@@ -68,7 +68,7 @@ The contribution is a service-resolved planning formulation and a physical mecha
 
 ![Figure 1](v10_assets/Figure_01.png)
 
-Fig. 1. Critical-load protection and the two model scales. (a) Hypothetical essential-service areas with interrupted electricity delivery; (b) deterministic normalized ENS geometry illustrating a pooled pass and simultaneous local failure; (c) original anchor-day aggregate critical demand and renewable availability in the daily tier; (d) original IEEE 123-node balanced-equivalent feeder topology, with colour-coded zones and square hub markers (schematic tree embedding). The two model scales address the same local-service question under different scenario interpretations.
+Fig. 1. Critical-load protection and the two model scales. (a) Hypothetical critical-service areas with interrupted electricity delivery; (b) deterministic normalized ENS geometry illustrating a pooled pass and simultaneous local failure; (c) original anchor-day aggregate critical demand and renewable availability in the daily tier; (d) original IEEE 123-node balanced-equivalent feeder topology, with colour-coded zones and square hub markers (schematic tree embedding). The two model scales address the same local-service question under different scenario interpretations.
 
 Section 2 develops the outage-conditioned service measures. Section 3 describes the capacity and dispatch model and its operating assumptions. Section 4 derives the energy-balance screening inequalities and the recourse-block algorithm. Section 5 specifies data, scenario design, baselines and evaluation metrics. Sections 6 and 7 present and interpret the results, including sensitivity to fuel and storage assumptions; Section 8 concludes.
 
@@ -115,7 +115,7 @@ $$
 The converse need not hold. Fix capacities K and let the daily recourse set include the joint dispatch of every outage scenario (four in the reference distribution). Define the smallest attainable worst-member risk as
 
 $$
-M_{d}(K) = \min_{x \in X_{d}(K)}\max_{i}R_{\alpha}(U_{i}(x);w) \tag{6a}
+M_{d}(K) = \min_{x \in X_{d}(K)}\max_{i}R_{\alpha}(U_{i}(x);w) \tag{6}
 $$
 
 For empty recourse, M is infinite. With equal budgets, all members can be served within their allowances exactly when M ≤ ε/n (ε/3 for the reference system). A shared upper bound on the member CVaRs, with a separate threshold and excess vector for each member, couples the members through a common feasible dispatch. For positive unequal allowances, the same test can be expressed by minimizing the maximum ratio of risk to allowance.
@@ -123,7 +123,7 @@ For empty recourse, M is infinite. With equal budgets, all members can be served
 Minimizing the pooled loss risk over exactly the same recourse set gives the collective feasibility measure.
 
 $$
-A_{d}(K) = \min_{x \in X_{d}(K)}R_{\alpha}\left( \sum_{i}U_{i}(x);w \right) \tag{6b}
+A_{d}(K) = \min_{x \in X_{d}(K)}R_{\alpha}\left( \sum_{i}U_{i}(x);w \right) \tag{7}
 $$
 
 Equation (5) implies that M ≤ ε/n entails A ≤ ε; for the reference n = 3. When A ≤ ε and M \> ε/n, a dispatch can satisfy the pooled budget, but every dispatch violates at least one member budget. Both minima are infinite if the recourse set is empty.
@@ -134,7 +134,7 @@ The equal-budget case makes it possible to isolate the effect of member-level se
 
 $$
 \varepsilon_i=\varepsilon\frac{\gamma_iP_i^c}{\sum_j\gamma_j P_j^c}.
-\tag{6c}
+\tag{8}
 $$
 
 Thus $\varepsilon_i/P_i^c$ is proportional to $\gamma_i$. The allocation depends on the reference load and the stated service standard, not on the installed capacities. The equal and load-proportional allocations isolate the roles of critical-load scale and priority.
@@ -144,7 +144,7 @@ For unequal positive budgets, retain the physical recourse set and define the no
 $$
 \widehat M_d(K;\boldsymbol\varepsilon)=\min_{x\in X_d(K)}\max_i\frac{R_\alpha(U_i(x);w)}{\varepsilon_i},\qquad
 \widehat A_d(K)=A_d(K)/\varepsilon .
-\tag{6d}
+\tag{9}
 $$
 
 By Eq. (5), for every common feasible dispatch, its pooled risk divided by the total allowance is bounded above by its largest local risk-to-allowance ratio. Taking the respective minima gives $\widehat A_d\le\widehat M_d$. We define a masked local service failure by $\widehat A_d\le1<\widehat M_d$. This is a conflict between service obligations, not an inference from any particular pooled dispatch. If physical recourse is empty, both quantities are infinite and the event is classified as physically infeasible. For the deterministic feeder events, the same argument applies directly to sums of critical ENS.
@@ -162,19 +162,19 @@ Fig. 2. Networked integrated energy systems and outage-dependent connectivity. (
 Let f and g denote CHP and boiler gas inputs, h heat pump electricity, r renewable utilization, b grid purchases and q net imports. The electricity and heat demands are L and H. Storage charging and discharging are c and u, and z is heat rejection. The two curtailment variables refer to critical and ordinary load. Power is in kW.
 
 $$
-0.35f + r + b + u_{e} + q + \ell^{c} + \ell^{o} = L + h + c_{e} \tag{7}
+0.35f + r + b + u_{e} + q + \ell^{c} + \ell^{o} = L + h + c_{e} \tag{10}
 $$
 
 $$
-0.45f + 0.9g + 3h + u_{h} = H + c_{h} + z \tag{8}
+0.45f + 0.9g + 3h + u_{h} = H + c_{h} + z \tag{11}
 $$
 
 $$
-f \leq \lambda K_{f},\quad g \leq \lambda K_{g},\quad h \leq K_{p},\quad b \leq 20a,\quad r \leq \bar{r} \tag{9}
+f \leq \lambda K_{f},\quad g \leq \lambda K_{g},\quad h \leq K_{p},\quad b \leq 20a,\quad r \leq \bar{r} \tag{12}
 $$
 
 $$
-q_{i} = \sum_{j \neq i}q_{ij},\quad\quad q_{ij} = - q_{ji},\quad\quad|q_{ij}| \leq 4b_{ij} \tag{10}
+q_{i} = \sum_{j \neq i}q_{ij},\quad\quad q_{ij} = - q_{ji},\quad\quad|q_{ij}| \leq 4b_{ij} \tag{13}
 $$
 
 All physical variables except signed exchanges are nonnegative; curtailment cannot exceed the corresponding electricity demand. Grid and tie availability determine which connections can carry power, and λ is the available fraction of rated gas input (1 or 0.8 in the reference experiments). Equation (8) imposes heat balance as a hard constraint. A feasible emergency dispatch must therefore meet heat demand as well as the critical-load allowance. The daily model uses lossless active-power transfers; the feeder model in Section 5.4 resolves losses, ramping and voltages.
@@ -184,21 +184,21 @@ All physical variables except signed exchanges are nonnegative; curtailment cann
 Both storage devices have end-of-hour state S and installed energy rating B. Charge and discharge efficiencies are each 0.95 and the corresponding power limits are 0.5B per hour. The matched daily reference comparison imposes 50% initial and terminal charge. The consecutive-event model links 72 hourly states with 50% charge at the initial and final boundaries; a daily-checkpoint control adds the identical 50% condition at intermediate midnights. The latter is a restriction of the linked model's feasible set.
 
 $$
-S_{t} = S_{t - 1} + 0.95c_{t}\Delta t - u_{t}\Delta t/0.95,\quad 0.2B \leq S_{t} \leq B \tag{11}
+S_{t} = S_{t - 1} + 0.95c_{t}\Delta t - u_{t}\Delta t/0.95,\quad 0.2B \leq S_{t} \leq B \tag{14}
 $$
 
 $$
-0 \leq c_{t},u_{t} \leq 0.5B,\quad\quad S_{- 1} = S_{23} = 0.5B \tag{12}
+0 \leq c_{t},u_{t} \leq 0.5B,\quad\quad S_{- 1} = S_{23} = 0.5B \tag{15}
 $$
 
 On the anchor date, upward headroom must cover 10% of critical demand. Battery reserve is bounded by unused discharge power and by end-of-hour energy for a sustained response of τ = 1 h. Available CHP headroom supplies the balance.
 
 $$
-0 \leq b^{R} \leq 0.5B_{e} - u_{e},\quad\quad\tau b^{R} \leq 0.95(S_{e} - 0.2B_{e}) \tag{13}
+0 \leq b^{R} \leq 0.5B_{e} - u_{e},\quad\quad\tau b^{R} \leq 0.95(S_{e} - 0.2B_{e}) \tag{16}
 $$
 
 $$
-0.35(K_{f} - f) + b^{R} \geq 0.1 \times 0.6L \tag{14}
+0.35(K_{f} - f) + b^{R} \geq 0.1 \times 0.6L \tag{17}
 $$
 
 The reserve inequalities apply to the scheduled anchor-day operating point. In emergency dispatch, the reserved capacity is available for service; frequency dynamics are outside this static reserve model.
@@ -208,15 +208,15 @@ The reserve inequalities apply to the scheduled anchor-day operating point. In e
 The anchor date is 1 October 2019. The vector cᶜᵃᵖ contains capacity charges per unit. Scenario cost C includes the same capacity charge in every scenario, so the charge enters the weighted objective once. The cost term combines the mean and the sum of member cost CVaRs under the unconditional distribution \[7\]. V is total storage throughput and the superscript b identifies the grid tariff.
 
 $$
-C_{is} = (c^{cap})^{\top}K_{i} + \sum_{t}\left\lbrack 0.32(f + g) + c_{t}^{b}b + 30\ell^{c} + 2\ell^{o} + 0.015V + 0.01z \right\rbrack\Delta t \tag{15}
+C_{is} = (c^{cap})^{\top}K_{i} + \sum_{t}\left\lbrack 0.32(f + g) + c_{t}^{b}b + 30\ell^{c} + 2\ell^{o} + 0.015V + 0.01z \right\rbrack\Delta t \tag{18}
 $$
 
 $$
-J = \sum_{i}\left\lbrack 0.98\sum_{s}\pi_{s}C_{is} + 0.02R_{0.9}(C_{i};\pi) \right\rbrack \tag{16}
+J = \sum_{i}\left\lbrack 0.98\sum_{s}\pi_{s}C_{is} + 0.02R_{0.9}(C_{i};\pi) \right\rbrack \tag{19}
 $$
 
 $$
-\min_{K,x_{0}}J\quad s.t.\quad(K,x_{0}) \in \mathcal{F}_{0},\quad M_{d}(K) \leq \varepsilon/3\quad(d \in \mathcal{T}) \tag{17}
+\min_{K,x_{0}}J\quad s.t.\quad(K,x_{0}) \in \mathcal{F}_{0},\quad M_{d}(K) \leq \varepsilon/3\quad(d \in \mathcal{T}) \tag{20}
 $$
 
 The anchor-day constraints cover five scenarios, member risk and reserve requirements, and an expected emissions cap of 350/3 kg per member. The gas and purchased-electricity emission factors are 0.202 and 0.92 kg/kWh, respectively. Additional dates enforce the four outage-scenario service constraints without an emissions cap. Keeping the anchor-day objective unchanged permits a comparison of the cost of different service requirements on a common numerical benchmark (CU). Annual investment and operating costs are evaluated in the separate feeder case.
@@ -236,11 +236,11 @@ The exact recourse checks allow full knowledge of the realized event and its hou
 Consider a nonempty subset A of members and a contiguous interval I of h hours within outage s. Capacities in this section are sums over A. Let Q be the maximum energy that can enter A across available boundary links during I. Internal transfers cancel. N is critical demand net of renewable availability and this bound on imports. For either store, B with a duration argument bounds its net energy contribution.
 
 $$
-N_{AIs} = \sum_{i \in A,t \in I}(0.6L_{ist} - {\bar{r}}_{ist})\Delta t - Q_{AIs} \tag{18}
+N_{AIs} = \sum_{i \in A,t \in I}(0.6L_{ist} - {\bar{r}}_{ist})\Delta t - Q_{AIs} \tag{21}
 $$
 
 $$
-B_{j}(h) = \min(0.5h,0.76)K_{j},\quad\quad j \in \{ e,h\} \tag{19}
+B_{j}(h) = \min(0.5h,0.76)K_{j},\quad\quad j \in \{ e,h\} \tag{22}
 $$
 
 The storage contribution can be bounded independently in two complementary ways. Summing the state equation, net discharge over the interval is the decrease in stored energy multiplied by discharge efficiency, less the energy dissipated by charging and discharging. Because the feasible state ranges from 20% to 100% of the installed rating, the greatest deliverable energy from that state decrease is 0.95 × 0.8B = 0.76B. Independently, the maximum discharge power is 0.5B per hour, so a contiguous interval lasting h hours can receive no more than 0.5hB. The smaller of the two limits is valid regardless of charging inside the interval or the location of midnight. This explains the distinction between short-duration power scarcity and longer-duration energy scarcity.
@@ -248,29 +248,29 @@ The storage contribution can be bounded independently in two complementary ways.
 Dropping ordinary load and heat pump consumption gives an electricity-only deficit E. Substituting the heat balance divided by the heat pump coefficient of performance gives the coupled deficit T. H with subset and interval indices denotes cumulative heat demand. These expressions assume full equipment availability.
 
 $$
-E_{AIs} = N_{AIs} - 0.35hK_{f} - B_{e}(h) \tag{20}
+E_{AIs} = N_{AIs} - 0.35hK_{f} - B_{e}(h) \tag{23}
 $$
 
 $$
-T_{AIs} = N_{AIs} + H_{AIs}/3 - 0.50hK_{f} - 0.30hK_{g} - B_{e}(h) - B_{h}(h)/3 \tag{21}
+T_{AIs} = N_{AIs} + H_{AIs}/3 - 0.50hK_{f} - 0.30hK_{g} - B_{e}(h) - B_{h}(h)/3 \tag{24}
 $$
 
 Each unit of CHP fuel produces 0.35 units of electricity and 0.45 units of recovered heat. At a heat-pump COP of three, the heat can displace at most 0.15 units of electricity, resulting in the coupled coefficient of 0.50. Heat rejection and alternative heating equipment affect the attainable credit. Hence the electrical and coupled bounds capture different restrictions on service. Taking the maximum over intervals avoids double counting energy shortfalls.
 
 $$
-Z_{As} = \max_{I \subseteq I_{s}}\{ 0,E_{AIs},T_{AIs}\},\quad\quad B_{d}(K) = \max_{A \neq \varnothing}\frac{R_{\alpha}(Z_{A};w)}{|A|} \tag{22}
+Z_{As} = \max_{I \subseteq I_{s}}\{ 0,E_{AIs},T_{AIs}\},\quad\quad B_{d}(K) = \max_{A \neq \varnothing}\frac{R_{\alpha}(Z_{A};w)}{|A|} \tag{25}
 $$
 
-Proposition 2 (necessary interval condition). The daily lower bound B in Eq. (22) cannot exceed the minimum feasible worst-member risk M in Eq. (6a).
+Proposition 2 (necessary interval condition). The daily lower bound B in Eq. (25) cannot exceed the minimum feasible worst-member risk M in Eq. (6).
 
 **Proof.** For any feasible dispatch, critical demand served in the interval cannot exceed available local electricity, net storage output and boundary imports after mandatory heating electricity is deducted. Equations (20) and (21) each bound the subset\'s unserved energy from below. Nonnegative losses outside the interval preserve the inequalities for daily energy. Thus the sum of individual losses dominates Z scenario by scenario. Monotonicity and subadditivity bound the CVaR of Z by the sum of member CVaRs. Dividing by subset size bounds the result by the largest member CVaR for this dispatch. Taking the maximum over subsets and then the minimum over feasible dispatches proves the claim.
 
-For unequal allowances, use the original scenario-wise subset deficit $Z_{As}$ in Eq. (22), but normalize its CVaR by the combined allowance of the affected subset:
+For unequal allowances, use the original scenario-wise subset deficit $Z_{As}$ in Eq. (25), but normalize its CVaR by the combined allowance of the affected subset:
 
 $$
 \widehat B_d(K;\boldsymbol\varepsilon)
 =\max_{A\ne\varnothing}\frac{R_\alpha(Z_A;w)}{\sum_{i\in A}\varepsilon_i}.
-\tag{22a}
+\tag{26}
 $$
 
 By the pointwise energy bound, CVaR monotonicity and subadditivity,
@@ -282,27 +282,27 @@ Taking the maximum over subsets and the minimum over the common recourse proves 
 
 Figure 3 summarizes energy-balance-guided block selection, exact separation and finite-set certification.
 
-![Figure 3](v9_assets/Figure_03.png)
+**Step 1.** Solve the master problem for the anchor date and any previously selected dates. For each selected date, introduce a full 24-hour recourse block for all four outage scenarios, sharing only capacities across dates. Evaluate Eq. (25) on the candidate set. There are seven nonempty subsets in this three-member system. For a given duration and subset, capacity coefficients are constant across intervals, so only the largest right-hand side for each deficit needs to be retained.
 
-Fig. 3. Energy-balance screening and verification. (a) Anchor-day data and outage-conditioned risk calibration; (b) energy-deficit calculation over a member subset and contiguous interval; (c) restricted master, bound-guided block insertion and exact separation. The plotted two-block trajectory uses actual 358-date reference results.
-
-**Step 1.** Solve the master problem for the anchor date and any previously selected dates. For each selected date, introduce a full 24-hour recourse block for all four outage scenarios, sharing only capacities across dates. Evaluate Eq. (22) on the candidate set. There are seven nonempty subsets in this three-member system. For a given duration and subset, capacity coefficients are constant across intervals, so only the largest right-hand side for each deficit needs to be retained.
-
-Step 2. If the largest interval bound exceeds the member allowance by more than 10⁻⁶ kWh, introduce its recourse block and resolve the master. Otherwise evaluate Eq. (6a) in the prescribed candidate order, inserting a block at the first exact violation. The final pass checks every candidate; a hard-infeasible recourse problem is also a violated block.
+Step 2. If the largest interval bound exceeds the member allowance by more than 10⁻⁶ kWh, introduce its recourse block and resolve the master. Otherwise evaluate Eq. (6) in the prescribed candidate order, inserting a block at the first exact violation. The final pass checks every candidate; a hard-infeasible recourse problem is also a violated block.
 
 **Step 3.** Stop when the complete check passes. The restricted master gives a lower bound on the full objective. Its incumbent capacities then admit a feasible dispatch for every date and attain that bound. Under independent daily recourse, exact optimization and consistent screening and enforcement domains, this establishes optimality on the finite set up to tolerance. Every unsuccessful iteration adds a new date. Infeasibility of a restricted master implies infeasibility of the full problem.
 
 The import and storage bounds relax network and intertemporal restrictions. A positive exceedance proves infeasibility for that date; a passing bound is a necessary, not sufficient, condition for feasible dispatch. Using fewer subsets reduces enumeration work while retaining validity. The final exact check supplies the missing dispatch information.
 
+![Figure 3](v9_assets/Figure_03.png)
+
+Fig. 3. Energy-balance screening and verification. (a) Anchor-day data and outage-conditioned risk calibration; (b) energy-deficit calculation over a member subset and contiguous interval; (c) restricted master, bound-guided block insertion and exact separation. The plotted two-block trajectory uses actual 358-date reference results.
+
 ### 4.3. Extension to larger networks and partial outages
 
-Represent the network by a graph with one vertex per member and a capacitated undirected edge for each tie. In Eq. (18), Q sums the available transfer capacity of the edges crossing the boundary of A during I, irrespective of the network topology. When only part of the network loses grid access, let b̄ denote the hour-specific upper bound on purchased power (zero for disconnected members); replace N in Eqs. (20) and (21) by
+Represent the network by a graph with one vertex per member and a capacitated undirected edge for each tie. In Eq. (21), Q sums the available transfer capacity of the edges crossing the boundary of A during I, irrespective of the network topology. When only part of the network loses grid access, let b̄ denote the hour-specific upper bound on purchased power (zero for disconnected members); replace N in Eqs. (23) and (24) by
 
 $$
-N_{AIs}' = N_{AIs} - \sum_{i \in A,t \in I}\bar{b}_{ist}\Delta t \tag{23}
+N_{AIs}' = N_{AIs} - \sum_{i \in A,t \in I}\bar{b}_{ist}\Delta t \tag{27}
 $$
 
-Here Δt is one hour. If gas inputs are capped at a constant fraction λ of installed rating through I, multiply the CHP and boiler contributions in Eqs. (20) and (21) by λ. Internal electricity transfers cancel and retained boundary and grid imports remain upper bounds, so the proof of Proposition 2 is unchanged. For varying hourly availability the corresponding hour-wise upper bounds can be summed. Any nonempty family of subsets yields a valid, potentially weaker lower bound; a complete minimax check of every candidate date is still required. Equal member budgets are fixed at 2/3 kWh in the scale study, so the pooled allowance grows as 2n/3 kWh.
+Here Δt is one hour. If gas inputs are capped at a constant fraction λ of installed rating through I, multiply the CHP and boiler contributions in Eqs. (23) and (24) by λ. Internal electricity transfers cancel and retained boundary and grid imports remain upper bounds, so the proof of Proposition 2 is unchanged. For varying hourly availability the corresponding hour-wise upper bounds can be summed. Any nonempty family of subsets yields a valid, potentially weaker lower bound; a complete minimax check of every candidate date is still required. Equal member budgets are fixed at 2/3 kWh in the scale study, so the pooled allowance grows as 2n/3 kWh.
 
 ### 4.4. Energy-balance-guided C&CG
 
@@ -311,10 +311,10 @@ Let e = ε/n denote the common allowance. For fixed capacity vector K, let M_d(K
 For any selected subset A and scenario s, write the electricity-only and coupled interval deficits as affine expressions a_j − b_jᵀK, indexed by interval and deficit type j, including the zero expression. Their maximum L_As(K) is convex and piecewise affine. Conditional CVaR admits the risk-envelope representation max over θ of Σ_s θ_s L_As(K), where 0 ≤ θ_s ≤ w_s/(1−α) and Σ_s θ_s = 1. This follows by assigning the tail probability mass to the largest losses, including a fractional mass at a tied quantile \[37,38\]. For any fixed choice of one interval expression per scenario and a feasible θ, the following inequality is a necessary service condition:
 
 $$
-\sum_s \theta_s (a_{js} - b_{js}^{\top}K) \leq |A|e. \tag{24}
+\sum_s \theta_s (a_{js} - b_{js}^{\top}K) \leq |A|e. \tag{28}
 $$
 
-The inequality is global: each affine expression is bounded by the maximum over intervals, and each admissible tail weight vector yields a value no larger than CVaR. Proposition 2 places the resulting bound below \|A\|M_d(K). Selecting maximizing intervals and optimal tail weights at an incumbent K̄ makes Eq. (24) attain the analytical bound. The selected facet gives an explicit separating inequality whenever that bound exceeds the allowance.
+The inequality is global: each affine expression is bounded by the maximum over intervals, and each admissible tail weight vector yields a value no larger than CVaR. Proposition 2 places the resulting bound below \|A\|M_d(K). Selecting maximizing intervals and optimal tail weights at an incumbent K̄ makes Eq. (28) attain the analytical bound. The selected facet gives an explicit separating inequality whenever that bound exceeds the allowance.
 
 In the primal implementation, a certified failing date contributes its complete scenario-specific columns and constraints \[32\]. The block captures the dispatch structure represented by multiple capacity-space inequalities. The analytical oracle provides a fast test for identifying a violated block, while the exact separator handles cases in which flow and intertemporal restrictions tighten the recourse. Supplement S1 describes the corresponding dual-cut implementation and diagnostic comparisons.
 
@@ -346,10 +346,10 @@ The implementation transfers only event indices. All investment variables and th
 
 ### 5.1. Public profiles, synthetic loads, and outages
 
-Hourly electricity demand, solar generation, and onshore wind generation come from the 2020-10-06 release of Open Power System Data (OPSD) \[40,41\]. Members 1 through 3 receive profiles for the Germany--Luxembourg bidding zone, Spain, and France. Nine factors scale the 1 October 2019 profiles to mean electricity demands of 6, 7, and 8 kW, solar peaks of 9, 7, and 5 kW, and wind peaks of 2, 2.5, and 3 kW. The same factors apply throughout. Fig. 4a shows demand and renewable availability on the anchor day. The observations supply the temporal patterns. Demand levels, tie-line ratings, and heat demand are specified for the synthetic network.
+Hourly electricity demand, solar generation, and onshore wind generation come from the 2020-10-06 release of Open Power System Data (OPSD) \[40,41\]. Members 1 through 3 receive profiles for the Germany--Luxembourg bidding zone, Spain, and France. Nine factors scale the 1 October 2019 profiles to mean electricity demands of 6, 7, and 8 kW, solar peaks of 9, 7, and 5 kW, and wind peaks of 2, 2.5, and 3 kW. The same factors apply throughout. Fig. S21a shows demand and renewable availability on the anchor day. The observations supply the temporal patterns. Demand levels, tie-line ratings, and heat demand are specified for the synthetic network.
 
 $$
-H_{it}^{0} = 4.8 + 0.6(i - 1) + 1.6e^{- ((t - 7)/3)^{2}} + 1.2e^{- ((t - 20)/3)^{2}} \tag{25}
+H_{it}^{0} = 4.8 + 0.6(i - 1) + 1.6e^{- ((t - 7)/3)^{2}} + 1.2e^{- ((t - 20)/3)^{2}} \tag{29}
 $$
 
 Here i begins at one and t takes UTC hours 0–23. The baseline heat profile repeats daily. The scenario assumptions are listed in Table 2: the demand multiplier applies to electricity and heat; demand and renewable multipliers apply throughout the day, whereas the grid and tie failures occur only during the listed hours. The scenario probabilities are prescribed.
@@ -384,7 +384,7 @@ The historical 358-candidate benchmark excludes the anchor, which is already inc
 
 The primary controls share identical anchor objective, service constraints, capacity bounds and candidate sets. Sequential C&CG inserts the first violating full recourse block in chronological order. Ranked C&CG applies the same separator in descending prespecified aggregate stressed net demand (0.66L − 0.25R over hours 16--21). Energy-balance-guided C&CG inserts the maximally violated bound-certified date before exact separation; when no bound violates, it uses chronological exact separation. All three execute a complete exact terminating pass and undergo a separate independent final minimax audit. The direct and batched dual-cut experiments are reported in Supplement S1.
 
-Matched cases use 24 prespecified candidates (one actual day closest to the standardized monthly feature centroid and one day of highest stressed net demand per month; the anchor is excluded) for the three-member complete network and five-member radial topology. The latter uses a 4 kW tie rating and deterministic replicated regional shapes with modest sinusoidal perturbations. The full reference test includes 358 non-anchor days. Each method is repeated three times in fresh serial processes with one solver thread, alternating order across repetitions. Wall time includes master construction and solution, screening and exact separation; the separate audit is excluded and logged independently. Reported times are medians and ranges.
+Matched three- and five-member cases use 24 monthly medoid/extreme candidates; the full reference uses 358 non-anchor days. The three serial repetitions use one solver thread and alternating method order. Wall times include master assembly, screening and exact separation, excluding the independent final audit. Supplement S19 describes the selection and topology.
 
 ### 5.4. Voltage-constrained feeder and consecutive-event investment
 
@@ -392,67 +392,59 @@ The second tier uses the published IEEE 123-node feeder topology \[42,43\] and p
 
 Each hub contains the five capacity options in Section 3 and local heat balance; each bus has electrical and reactive balance and critical/ordinary curtailment. Active sends in either direction incur nonnegative linear loss fractions ℓ = 0.008 times the line length in kft (0.0127 for the transformer). Branch ratings are assumed to be 1,500 kVA per listed phase and 150 kVA for the transformer. A conservative linear apparent-flow envelope \|Q\| + P⁺ + P⁻ ≤ rating imposes simultaneous P/Q capacity. CHP fuel ramps are bounded by 50% of rating per hour.
 
-For an energized branch i--j with signed active send P = P⁺ − P⁻ and signed reactive flow Q, a balanced-equivalent linear voltage equation is imposed: v_i − v_j = 2(r_ij P + x_ij Q), where v is squared per-unit voltage and 0.95² ≤ v ≤ 1.05² \[45\]. Equivalent impedances use the published impedance matrices \[46\], averaging self-minus-mutual terms for multiphase codes and scaling by line length and phase count (4.16 kV base); transformer parameters are 1.27% resistance and 2.72% reactance on its own rating. Closed switches have zero modeled impedance. Reactive demand follows each spot-load Q/P ratio; the substation and CHP hubs provide reactive support bounded at 0.60 kvar per kW available grid power and 0.50 kvar per kW available CHP electrical nameplate. One voltage reference is fixed in each energized component, at the substation or a designated island hub. Existing capacitor banks at buses 83, 88, 90 and 92 provide relaxed controllable compensation of 600, 50, 50 and 50 kvar. The four documented regulator locations are represented by continuous squared-voltage offsets in ±0.20, approximating a ±10% tap range; detailed phase coupling, discrete taps, commitment and protection are outside the balanced approximation.
+The balanced-equivalent linear voltage model retains active and reactive balance, line losses, branch apparent-flow envelopes and CHP ramping. Squared bus voltage is constrained to 0.95²–1.05²; the impedances, reference buses, reactive support, capacitors and relaxed regulator parameters are specified in Supplement S19.
 
 Each event spans 72 contiguous hours with the linked storage states of Section 3.2. The three constructed stress types impose 30, 48 and 36 h joint grid-and-tie interruptions, with corresponding fuel availability fractions of 0.85, 0.70 and 0.60, demand multipliers of 1.10, 1.20 and 1.15, and renewable multipliers of 0.35, 0.20 and 0.25 during interruption. The interrupted link is a prescribed inter-zone boundary. The constructed event set has no estimated occurrence probabilities, so service is specified by a deterministic critical-energy allowance of 0.72 h times rated zone demand for each zone and event. Heat balance is enforced in every zone.
 
-The candidate pool contains 1,000 historical contiguous-window/type pairs. A reproducible, equally spaced set of 100 indices is selected for joint investment. In this experiment, three consecutive hourly powers are averaged in each three-hour slot to preserve energy, with outage transitions on slot boundaries. Storage balance, throughput costs and critical energy are integrated over the slot; the ramp bound is scaled to three hours. The controlled storage sweep instead uses all 72 hourly steps. The investment objective adds the annual equipment cost to normal operating cost in one median 72-hour block, weighted by 365/3. Event blocks enforce service without probabilistic weights. Both C&CG methods optimize the same 100 events and economic block. Ranked C&CG orders events by precomputed aggregate critical net demand plus heat/COP. The energy-balance-guided method first inserts the largest normalized positive bound violation and uses ranked exact separation when needed; both skip already enforced blocks in the exact separation.
+From 1,000 contiguous-window/type pairs, 100 equally spaced indices define the investment set. Three-hour slots preserve energy and outage boundaries; all 72 hourly slots are retained for storage replays and refinement. The annual objective combines equipment cost and a median normal 72-h operating block weighted by 365/3. Both C&CG methods use identical event sets and coefficients (Supplement S19).
 
 The annual equipment charge combines capital recovery at 6% and fixed O&M. Conversion costs use the EPA CHP 100-kW plant benchmark (2,900 USD/kW electricity output multiplied by 0.35 to obtain an input rating) \[47\]. NREL ATB 2024b provides the 2-hour battery pack cost of 215 USD/kWh and inverter cost of 97.5 USD/kW, with inverter-to-storage ratio 1.67 \[48\]. Installed battery cost adds an assumed 110 USD/kWh balance-of-system component; boiler, heat pump and thermal store input costs are assumed to be 110, 400 USD/kW and 45 USD/kWh. Electricity and gas use EIA 2024 commercial averages of 0.1275 USD/kWh and 10.07 USD per thousand cubic feet (assumed 1,036 Btu/cf) \[49,50\].
 
 Battery cycling wear is represented by a throughput penalty of 215/(2 × 0.8 × 4,000) = 0.03359 USD/kWh \[51\]. Thermal throughput costs 0.003 USD/kWh, and the critical and ordinary energy shortfall penalties are 10 and 0.5 USD/kWh. The CHP, boiler, heat pump, battery and thermal store lifetimes are 20, 20, 15, 12 and 20 years; fixed O&M fractions are 2.5%, 1.5%, 2%, 1.5% and 1%, respectively.
 
-The feeder screening test applies to the whole feeder, each zone and each connected component left by a branch failure. For a group G, its service allowance is the sum of the budgets of the zones it intersects; fuel availability scales CHP and boiler contributions by hour. Summing nodal electric balances cancels internal flows except for nonnegative losses. Dropping these losses, voltage and ramp constraints gives an upper bound on deliverable electricity from grid imports, boundary sends, local conversion and storage. Dividing heat balance by COP gives the coupled deficit, and a thermal-only balance tests mandatory heating. The largest positive electrical or coupled interval deficit must lie below the group's service allowance, and the thermal-only deficit must vanish. These are necessary conditions for exact voltage-constrained recourse. The capture rate depends on the installed portfolio. Each certified violation can be removed by introducing its full recourse block; the finite-set termination argument is the same as in Section 4.4. The four portfolios are assessed by exact three-hour dispatch on the sampled events.
+Feeder screening aggregates the electric and thermal balances over the whole feeder, each zone and outage-induced connected components. Omitting losses, voltage and ramping gives necessary delivery bounds; certified violations generate full recourse blocks as in Section 4.4 (Supplement S19).
 
-The hourly investment refinement uses the two previously selected event identifiers to initialize the normal-operation block and event recourse blocks at one-hour resolution. Capacity decisions are reoptimized under the same economic coefficients, service budgets and 72-hour event definitions. The member-level and pooled-only problems are refined separately. HiGHS interior-point optimization solves the restricted masters, and a complete 100-event exact feasibility audit tests the original hourly profiles without crossover, checking the primal row and bound residuals. A member-feasible dispatch also satisfies the pooled budget by summation; if the member test fails for the pooled investment, a separate pooled LP and normalized minimax zone-risk LP are solved. Exact-call counts in Table 6 refer to the three-hour algorithm comparison, not the subsequent hourly audit.
+Hourly POOL and PROP refinement initializes the two coarse binding event blocks and reoptimizes using the full hourly profiles. The complete 100-event hourly audit checks physical feasibility and service; a separate pooled LP and normalized minimax LP diagnose local failures. Table 6 refers exclusively to the three-hour comparison.
 
 ### 5.5. Evaluation protocol and matched service investment
 
 We report the minimum pooled risk (A), minimum worst-member risk (M), the number of days with each metric above its own allowance, and the number of pooled-pass/member-fail days. The latter is defined using the two separately optimized quantities; it does not depend on the choice of dispatch among multiple pooled optima. Maximum member risk measures severity, whereas the count measures the incidence of violating daily profiles in the retrospective set. The objective and the installed capacities give the economic and physical consequences of changing service or selecting another recourse block.
 
-The feeder experiments use the same 100 candidate indices, normal-operation cost block and capacity bounds for the ranked and energy-balance-guided methods. A second matched investment comparison replaces the eight zone constraints, each allowing 0.72 h times rated zone load, with their sum as a single feeder-wide ENS budget. All other constraints and costs are preserved. The pooled-only problem is solved by ranked C&CG with a complete exact feasibility pass. The installed pooled and member-level portfolios are then audited on all 100 events by minimizing the maximum ratio of zone ENS to its own budget within the exact three-hour dispatch model. A ratio above one certifies that no common dispatch can meet every zone budget. The comparison isolates the effect of local requirements under the same topology and uncertainty set, independently of screening order. For both designs we keep the 100-event investment set fixed; these are in-sample service certificates rather than a separate probabilistic test.
+The matched feeder comparison replaces the eight local budgets (0.72 h times rated zone demand each) by their sum, holding all other constraints fixed. Both designs are audited by exact minimax dispatch under the common local budgets; a ratio above one excludes simultaneous local feasibility.
 
-The 1,000-event audit uses the earlier active-power pilot portfolio and a different physical model, and is reported as a separate diagnostic. The voltage-constrained audit of four fixed portfolios instead uses the 100-event sample and the three-hour discretization. Capture rate is the number of analytically rejected infeasible events divided by the number identified by exact dispatch, and is undefined for an entirely feasible portfolio. The controlled storage sweep is hourly and holds the non-storage rating prescription fixed while changing the battery rating and intermediate SOC constraints. These distinct experiments measure algorithmic screening, service allocation, chronology and investment sensitivity without conflating their denominators.
+The earlier 1,000-event active-power pilot is separate from the 100-event voltage-constrained audit. Capture rates are conditional on a portfolio having exact infeasibilities; storage tests hold non-storage ratings fixed.
 
 ### 5.6. Controlled comparison of service allocations
 
-Four planning policies have the same total critical energy allowance: P, one pooled limit; E, equal member budgets; L, budgets proportional to reference critical demand; and G, the graded allocation in Eq. (6c). For the three-member daily network, the reference critical power is 60% of the maximum observed load of each member in the training window. For the feeder it is 60% of the published zone spot-load rating, consistent with the critical-load fraction. The assigned relative allowance multipliers are 0.50, 0.75 and 1.00 in high, intermediate and standard-priority areas, respectively, repeating in the original hub-placement order in the eight-zone feeder. This is a prescribed hypothetical priority assignment, not facility-specific reliability data. No grades are chosen according to observed budget violations.
+Four planning policies have the same total critical energy allowance: POOL, one pooled limit; EQ, equal member budgets; PROP, budgets proportional to reference critical demand; and GRAD, the graded allocation in Eq. (8). For the three-member daily network, the reference critical power is 60% of the maximum observed load of each member in the training window. For the feeder it is 60% of the published zone spot-load rating, consistent with the critical-load fraction. The assigned relative allowance multipliers are 0.50, 0.75 and 1.00 in high, intermediate and standard-priority areas, respectively, repeating in the original hub-placement order in the eight-zone feeder. This is a prescribed hypothetical priority assignment, not facility-specific reliability data. No grades are chosen according to observed budget violations.
 
-The daily planning problems use the original benchmark objective, anchor-day constraints and 358 non-anchor candidates. Each policy is optimized and independently checked on all 359 training dates including the anchor. All four portfolios are replayed on the quality-controlled 302 later dates with the same common G allowances and pooled criterion. When the exact common minimax ratio is no larger than one, pooled feasibility follows from Eq. (5); otherwise a separate pooled optimization determines whether the shortfall is masked. The risk of each zone in the same minimax dispatch is recorded in absolute energy units; the distribution of individual risks can vary among dispatches attaining the same minimax value. The ranked and energy-balance guided methods also solve the same daily G problem with the same prespecified rank used in exact separation.
+The daily planning problems use the original benchmark objective, anchor-day constraints and 358 non-anchor candidates. Each policy is optimized and independently checked on all 359 training dates including the anchor. All four portfolios are replayed on the quality-controlled 302 later dates with the same common GRAD allowances and pooled criterion. When the exact common minimax ratio is no larger than one, pooled feasibility follows from Eq. (5); otherwise a separate pooled optimization determines whether the shortfall is masked. The risk of each zone in the same minimax dispatch is recorded in absolute energy units; the distribution of individual risks can vary among dispatches attaining the same minimax value. The ranked and energy-balance guided methods also solve the same daily GRAD problem with the same prespecified rank used in exact separation.
 
-The feeder comparison reuses the certified hourly pooled (P) and load-proportional (L) designs of Section 6.7. E and G use the same hourly model, economic block, capacity limits and 100-event pool. Both begin with the same two event identities used previously; additional blocks are inserted if a native budget check fails. Each design is certified against its own service requirements and reevaluated over all 100 events with the common G allowances. This comparison isolates service allocation rather than cold-start algorithm speed.
+The feeder comparison reuses the certified hourly pooled (POOL) and load-proportional (PROP) designs of Section 6.7. EQ and GRAD use the same hourly model, economic block, capacity limits and 100-event pool. Both begin with the same two event identities used previously; additional blocks are inserted if a native budget check fails. Each design is certified against its own service requirements and reevaluated over all 100 events with the common GRAD allowances. This comparison isolates service allocation rather than cold-start algorithm speed.
 
-Sensitivity experiments change one factor at a time. Relative allowance multipliers for the three members are set to (0.25, 0.625, 1), (0.50, 0.75, 1) and (0.75, 0.875, 1), keeping the total allowance fixed. The conditional mass of both compound six-hour states is also halved or doubled, with the total outage probability held at 6% and the two shorter states retaining their relative proportions. Each perturbed model is reoptimized on all 358 candidates and compared with the fixed reference G investment on the same 302 quality-controlled test dates.
+Sensitivity experiments change one factor at a time. Relative allowance multipliers for the three members are set to (0.25, 0.625, 1), (0.50, 0.75, 1) and (0.75, 0.875, 1), keeping the total allowance fixed. The conditional mass of both compound six-hour states is also halved or doubled, with the total outage probability held at 6% and the two shorter states retaining their relative proportions. Each perturbed model is reoptimized on all 358 candidates and compared with the fixed reference GRAD investment on the same 302 quality-controlled test dates.
 
 ## 6. Results and analysis
 
 ### 6.1. Risk calibration and the distribution of service
 
-With 6% outage probability, the unconditional confidence level corresponding to the conditional 90% tail is 99.4%. At the anchor, no risk constraint, uncalibrated all-scenario 90% CVaR and conditional mean each give an objective of 278.0545 CU and conditional pooled risk of 5.3013 kWh. The outage-conditioned member budget reduces pooled risk to 2 kWh with an additional 0.2888 CU, and the calibrated unconditional constraint gives the same solution value. At 2% outage probability, the uncalibrated 90% formulation admits 29.6184 kWh on the conditional scale (Fig. 4). Critical loss is zero in the intact scenario at all seven tested probability-weight solutions.
+With 6% outage probability, the unconditional confidence level corresponding to the conditional 90% tail is 99.4%. At the anchor, no risk constraint, uncalibrated all-scenario 90% CVaR and conditional mean each give an objective of 278.0545 CU and conditional pooled risk of 5.3013 kWh. The outage-conditioned member budget reduces pooled risk to 2 kWh with an additional 0.2888 CU, and the calibrated unconditional constraint gives the same solution value. At 2% outage probability, the uncalibrated 90% formulation admits 29.6184 kWh on the conditional scale (Fig. S21). Critical loss is zero in the intact scenario at all seven tested probability-weight solutions.
 
 Even with the correct probability calibration, the pooled service constraint permits unequal protection. A pooled allowance of 2 kWh admits an optimal allocation with a worst-member risk of 0.9501 kWh, above the equal share of 2/3 kWh. Individual budgets change the objective from 278.3248 to 278.3433 CU. The small change in capacity cost can therefore matter for where service is delivered. The common-dispatch minimax test determines whether all individual budgets can be met, independently of which pooled-optimal dispatch is selected.
 
-These two effects are logically separate. Converting the confidence level changes which scenario probability mass contributes to the risk functional; imposing local budgets changes the admissible allocation of loss within those scenarios. Under the pooled metric, two units of lost energy can be distributed unevenly across the three members without violating the sum limit. The member-level constraint prevents that trade-off but allows ordinary load, imports and local equipment to be scheduled jointly. The relevant test is therefore whether any schedule satisfies all budgets together, not whether a chosen pooled-optimal schedule happens to satisfy them. A feasible pooled solution is a useful lower-cost benchmark, not a substitute for the local allocation test.
+The calibration fixes the tail probability; separate member constraints govern the spatial allocation of lost energy.
 
-![Figure 4](v9_assets/Figure_04.png)
-
-Fig. 4. Anchor-day electrical profiles (a) and pooled risk under the three risk standards (b); gray shading marks the six-hour compound outage.
-
-The daily counts in Fig. 5 give a second perspective on the distinction. The blue segment comprises days with a violated pooled limit and necessarily a violated member limit; the orange segment identifies the additional local failures. The maximum M plotted against benchmark objective is a separate severity metric. The figure uses the same retrospectively evaluated portfolios as Tables 3 and 4.
-
-![Figure 5](v11_assets/Figure_05.png)
-
-Fig. 5. Service frequency and severity over the quality-controlled 302-day retrospective window. (a) Pooled-budget and additional member-budget violations; (b) largest observed worst-member risk versus anchor objective. The horizontal line denotes the 2/3 kWh member budget.
+Table 4 reports frequency and severity as distinct feasibility measures (Fig. S19).
 
 ### 6.2. Physical localization by interval energy balance
 
-The energy-balance bound identifies 101 of design F's 102 infeasible days (Fig. 6). The remaining day, 18 December 2019, gives a relaxed value of 0.6423 kWh and an exact value of 0.9100 kWh. The lower bound allows favorable starting energy and boundary supply simultaneously; enforcing a consistent trajectory and network dispatch reveals the additional shortage. The bound identifies clear physical deficits first, and exact dispatch resolves the remaining dates.
+The energy-balance bound identifies 101 of design F's 102 infeasible days (Fig. 4). The remaining day, 18 December 2019, gives a relaxed value of 0.6423 kWh and an exact value of 0.9100 kWh. The lower bound allows favorable starting energy and boundary supply simultaneously; enforcing a consistent trajectory and network dispatch reveals the additional shortage. The bound identifies clear physical deficits first, and exact dispatch resolves the remaining dates.
 
-The discrepancy on 18 December is instructive. The bound is formed by maximizing over intervals separately within each scenario, granting the largest admissible initial store contribution and boundary import for those intervals. This relaxation does not represent a particular sequence of charging, CHP operation and exchange choices. The exact recourse LP must choose one sequence for the entire day, including the energy used before and after the interruption. In the neighborhood of the service frontier, optimistic boundary and storage bounds can leave a positive gap between analytical and exact risk. Hence the screening statistic has a one-sided interpretation: large deficits can be acted upon directly, whereas borderline capacities require a trajectory-level check. The scatter in Fig. 6(a) illustrates both properties without attributing a false-rejection rate to a necessary inequality.
+The relaxed interval deficit grants independent upper bounds on initial storage and imports. Exact dispatch enforces a single feasible trajectory, including the surrounding hours.
 
-![Figure 6](v11_assets/Figure_06.png)
+![Figure 4](v11_assets/Figure_06.png)
 
-Fig. 6. Analytical lower bound versus exact risk for design F (a); monthly member-infeasible days over November 2019--August 2020 (b).
+Fig. 4. Analytical lower bound versus exact risk for design F (a); monthly member-infeasible days over November 2019--August 2020 (b).
 
 ### 6.3. Service at the same number of planning dates
 
@@ -496,19 +488,19 @@ The two-date comparison controls the number of retained blocks. Net2 uses stress
 
 ### 6.4. Location of capacity and member shortfalls
 
-The service shortfall concentrates in the disconnected member. All ten Net2 pooled-feasible/member-infeasible days have their active interval bound at member 2 during the compound tie-loss event. On 22 January 2020, its net critical demand during hours 16--21 is 33.171 kWh. The local CHP and battery can supply no more than 30.318 and 0.896 kWh respectively, even in the favorable interval relaxation. The resulting 1.957 kWh physical deficit contributes 1.304 kWh after scenario-tail weighting, close to the exact 1.316 kWh member risk. Design Y's risk is 0.106 kWh on the same date (Fig. 7). This explains why reserve electricity elsewhere cannot repair the loss when boundary imports are unavailable.
+The service shortfall concentrates in the disconnected member. All ten Net2 pooled-feasible/member-infeasible days have their active interval bound at member 2 during the compound tie-loss event. On 22 January 2020, its net critical demand during hours 16--21 is 33.171 kWh. The local CHP and battery can supply no more than 30.318 and 0.896 kWh respectively, even in the favorable interval relaxation. The resulting 1.957 kWh physical deficit contributes 1.304 kWh after scenario-tail weighting, close to the exact 1.316 kWh member risk. Design Y's risk is 0.106 kWh on the same date (Fig. 5). This explains why reserve electricity elsewhere cannot repair the loss when boundary imports are unavailable.
 
 The location of a capacity addition confirms the role of the interrupted tie. Adding 1.053 kW of CHP fuel input at member 2 removes all ten Net2 failures in the quality-controlled replay, whereas adding the same capacity at member 1 or 3 leaves all ten. The anchor objectives for the three locations are 300.6120, 300.6243 and 300.6787 CU. The maximum member risk is 0.1826 kWh for the addition at member 2 and 1.3163 kWh at either other location. A location-specific constraint changes which equipment is valuable even at identical added capacity.
 
-With an open tie, capacity outside the isolated component cannot serve its deficit. Figure 7(b) identifies the shortage within member 2, and Fig. 8(a) tests the same investment at alternative sites. In the cleaned profiles the intervention at the deficient member improves both incidence and severity. The original unfiltered July spike involved a different member; its separate replay is documented in the supplement.
+With an open tie, capacity outside the isolated component cannot serve its deficit. Figure 5(b) identifies the shortage within member 2, and Fig. 6(a) tests the same investment at alternative sites. In the cleaned profiles the intervention at the deficient member improves both incidence and severity. The original unfiltered July spike involved a different member; its separate replay is documented in the supplement.
 
-![Figure 7](v9_assets/Figure_07.png)
+![Figure 5](v9_assets/Figure_07.png)
 
-Fig. 7. Ten pooled-feasible/member-infeasible dates for Net2 and matched Y risks (a); cumulative critical net demand and local supply upper bound for member 2 on 22 January 2020 (b).
+Fig. 5. Ten pooled-feasible/member-infeasible dates for Net2 and matched Y risks (a); cumulative critical net demand and local supply upper bound for member 2 on 22 January 2020 (b).
 
-![Figure 8](v11_assets/Figure_08.png)
+![Figure 6](v11_assets/Figure_08.png)
 
-Fig. 8. Equal CHP increments at alternative sites (a); member-infeasible days at rated gas availability and with 20% fuel derating (b).
+Fig. 6. Equal CHP increments at alternative sites (a); member-infeasible days at rated gas availability and with 20% fuel derating (b).
 
 ### 6.5. Quality-controlled load replay and fuel continuity
 
@@ -516,7 +508,7 @@ The isolated-spike screen identifies a single French load observation, 158,000 M
 
 Recomputing all 302 later dates for each of nine original portfolios and four service policies removes the exceptional Y failure; Table 4 shows the corrected results. The unfiltered case remains useful as an additional unusually high demand stress, but is reported separately from the quality-controlled retrospective performance. Neither the historical candidate set nor the feeder profiles (which originate entirely within the historical window) is affected.
 
-Fuel availability changes the physical service frontier much more substantially. A 20% fuel-input derating under outage conditions increases Y's failing-date count from zero to 128 (Fig. 8b); the gas-constrained design G passes all 302 under the same derating. Planning for that derating raises total CHP input from 52.153 to 65.119 kW and the anchor objective by 7.72%. A reduction in fuel limits the CHP electrical output and recovered heat simultaneously; additional electric capacity elsewhere cannot replace heat in an affected hub. Dependable fuel supply, local conversion capacity and available stored energy must therefore be assessed jointly when setting critical-service standards \[53\]. Supplement S15 preserves the data-quality flag, original reading, complete corrected replays and site/fuel intervention results.
+Fuel availability changes the physical service frontier much more substantially. A 20% fuel-input derating under outage conditions increases Y's failing-date count from zero to 128 (Fig. 6b); the gas-constrained design G passes all 302 under the same derating. Planning for that derating raises total CHP input from 52.153 to 65.119 kW and the anchor objective by 7.72%. A reduction in fuel limits the CHP electrical output and recovered heat simultaneously; additional electric capacity elsewhere cannot replace heat in an affected hub. Dependable fuel supply, local conversion capacity and available stored energy must therefore be assessed jointly when setting critical-service standards \[53\]. Supplement S15 preserves the data-quality flag, original reading, complete corrected replays and site/fuel intervention results.
 
 ### 6.6. Effect of screening on recourse-block selection
 
@@ -528,36 +520,36 @@ Table 5. Matched C&CG results, three serial repetitions per case.
 |:---------|:------------------|--------:|------:|----------:|---------------:|
 | 3 / 24 | Sequential C&CG | 42 | 5 | 299.0962 | 2.20 (2.17--2.26) |
 | 3 / 24 | Ranked C&CG | 30 | 2 | 299.0962 | 0.91 (0.89--0.95) |
-| 3 / 24 | Energy-balance + blocks | 24 | 2 | 299.0962 | 0.83 (0.81--0.83) |
+| 3 / 24 | Energy-balance-guided C&CG | 24 | 2 | 299.0962 | 0.83 (0.81--0.83) |
 | 5 / 24 | Sequential C&CG | 36 | 4 | 476.0182 | 4.46 (4.44--4.58) |
 | 5 / 24 | Ranked C&CG | 25 | 1 | 476.0182 | 1.42 (1.40--1.42) |
-| 5 / 24 | Energy-balance + blocks | 24 | 1 | 476.0182 | 1.45 (1.39--1.52) |
+| 5 / 24 | Energy-balance-guided C&CG | 24 | 1 | 476.0182 | 1.45 (1.39--1.52) |
 | 3 / 358 | Sequential C&CG | 1222 | 27 | 300.4590 | 88.78 (88.15--93.82) |
 | 3 / 358 | Ranked C&CG | 391 | 5 | 300.4590 | 7.04 (6.91--8.60) |
-| 3 / 358 | Energy-balance + blocks | 358 | 2 | 300.4590 | 5.70 (5.53--5.93) |
+| 3 / 358 | Energy-balance-guided C&CG | 358 | 2 | 300.4590 | 5.70 (5.53--5.93) |
 
 Exact calls exclude the independent final audit. Each run attains maximum audited M = 2/3 kWh to the stated tolerance. All final costs agree within 10⁻⁵ CU.
 
-![Figure 9](v9_assets/Figure_09.png)
+![Figure 7](v9_assets/Figure_09.png)
 
-Fig. 9. Exact separation, master block counts and controlled timings. (a) The 358-date restricted-master trajectory. (b--c) Matched 24-date and 358-date call counts. (d) Three serial repetitions of the 358-date controls (median and full range).
+Fig. 7. Exact separation, master block counts and controlled timings. (a) The 358-date restricted-master trajectory. (b--c) Matched 24-date and 358-date call counts. (d) Three serial repetitions of the 358-date controls (median and full range).
 
 For the full set of 358 dates, sequential C&CG adds 27 blocks and invokes 1,222 exact separators. The analytical test selects 24 and 15 January and reaches the same objective, 300.4590 CU, with two blocks and 358 exact checks. Pre-ranked C&CG requires five blocks and 391 checks. The adaptive bound is especially useful when the fixed candidate order does not match the scarcity at the current capacity vector.
 
-Median wall time over the three 358-date runs falls from 7.04 s (6.91–8.60 s) under ranked C&CG to 5.70 s (5.53–5.93 s) with analytical screening. The exact-check reductions relative to ranking are 20% for the three-member 24-date case, 4% for the five-member case and 8.4% for the 358-date case. The five-member median is slightly higher with screening (1.45 versus 1.42 s). The time saved depends on the number of avoided dispatch checks and the work of screening and reconstructing the master (Fig. 9).
+Median wall time over the three 358-date runs falls from 7.04 s (6.91–8.60 s) under ranked C&CG to 5.70 s (5.53–5.93 s) with analytical screening. The exact-check reductions relative to ranking are 20% for the three-member 24-date case, 4% for the five-member case and 8.4% for the 358-date case. The five-member median is slightly higher with screening (1.45 versus 1.42 s). The time saved depends on the number of avoided dispatch checks and the work of screening and reconstructing the master (Fig. 7).
 
-The restricted-master objective in Fig. 9(a) is nondecreasing because every inserted block restricts the feasible set. Chronological separation encounters many violated dates before discovering the final binding conditions. Ranking brings some forward, while screening at the current capacity directly selects 24 and 15 January. The remaining exact checks certify the resulting incumbent. In the five-member case, fixed ranking already finds the binding block; screening primarily saves separator calls, not master size.
+The restricted-master objective in Fig. 7(a) is nondecreasing because every inserted block restricts the feasible set. Chronological separation encounters many violated dates before discovering the final binding conditions. Ranking brings some forward, while screening at the current capacity directly selects 24 and 15 January. The remaining exact checks certify the resulting incumbent. In the five-member case, fixed ranking already finds the binding block; screening primarily saves separator calls, not master size.
 
 ### 6.7. Capacity investment and storage in the voltage-constrained feeder
 
 With 100 constructed events, both methods attain an annual objective of USD 2,829,037. Each selects two event blocks; ranked C&CG requires 103 exact separations and the analytical test requires 98. Here the methods locate the same binding event blocks. The normal-operation block determines operating cost, subject to the capacity requirements of the extreme events.
 
-Table 6. Matched 123-node voltage-constrained investment.
+Table 6. Matched 123-node voltage-constrained investment under PROP.
 
 | **Method** | **Exact calls** | **Blocks** | **Variables** | **Rows** | **Annual USD** |
 |:---------------|:--------|-------:|-----------:|-----------:|--------------:|
 | Ranked     | 103             |          2 |        77,944 |   63,312 |   2,829,036.84 |
-| Energy-balance-guided | 98              |          2 |        77,944 |   63,312 |   2,829,036.84 |
+| Energy-balance-guided C&CG | 98              |          2 |        77,944 |   63,312 |   2,829,036.84 |
 
 The 100 constructed 72-hour events use 24 three-hour slots and the same hard service budgets. All unenforced events satisfy the exact dispatch checks at termination. Annual operating cost is the weighted normal-block proxy.
 
@@ -567,73 +559,80 @@ Reducing the annualized battery capacity charge by half, with throughput wear an
 
 The effect of storage chronology is examined separately in the hourly model. Each controlled portfolio retains 85% of the pilot CHP rating, 0.4 kW/kW of boiler input and 0.5 kWh/kW of heat storage; battery capacity varies over 0, 1, 2 and 4 kWh per kW rated demand. Under the 36-hour joint interruption, critical energy not served (MWh) changes from 15.10 to 15.10, 14.17 to 12.62, 13.24 to 10.13 and 11.38 to 5.18, respectively, when intermediate midnight checkpoints are removed. A larger battery can carry more energy across midnight; the difference is zero without a battery and grows with installed energy. Both dispatch variants retain the voltage limits and regulator and capacitor controls.
 
-![Figure 10](v9_assets/Figure_10.png)
+![Figure 8](v9_assets/Figure_10.png)
 
-Fig. 10. Feeder-derived event-constrained planning. (a) 123-bus topology and eight energy hubs; (b) matched investment convergence; (c) exact separation and selected blocks; (d) voltage distribution in exact feasible audits; (e) critical ENS across prescribed storage levels in the 36-hour joint interruption; (f) missed infeasibility across fixed portfolios.
+Fig. 8. Feeder-derived event-constrained planning. (a) 123-bus topology and eight energy hubs; (b) matched investment convergence; (c) exact separation and selected blocks; (d) voltage distribution in exact feasible audits; (e) critical ENS across prescribed storage levels in the 36-hour joint interruption; (f) missed infeasibility across fixed portfolios.
 
 In the earlier 1,000-event active-power audit of the pilot portfolio, exact dispatch identifies 41 failures. The whole-feeder bound detects 15 and the zone/connected-component extension with heat balance detects 36; missed failures decrease from 26 to five. In the voltage-constrained 100-event study, the four portfolios have distinct capture rates (Supplement S12). The joint optimum passes every exact check.
 
-The active-power pilot's enhanced bound detects 36 of 41 infeasible events (87.8%), while the three fixed voltage-constrained portfolios with failures have capture fractions 2/4, 7/18 and 3/16 (50.0%, 38.9% and 18.8%). They refer to different dispatch models and installed capacities. The lower capture in some voltage-constrained designs is consistent with an analytical relaxation that omits electrical delivery restrictions; a capacity vector that satisfies aggregate energy balance may still be unable to deliver it. These fractions are conditional on the particular fixed portfolios, while the validity of a rejection follows from the necessary conditions. A feasible optimized portfolio has no failures to capture.
+The enhanced bound captures 36/41 failures in the active-power pilot and 2/4, 7/18 and 3/16 in three infeasible voltage-constrained portfolios (Supplement S12). Voltage, state and delivery constraints explain the remaining failures.
 
-Figure 11 isolates the chronology mechanism using the recorded hourly SOC and critical ENS. The midnight checkpoints require both stores to be at half charge during the event even if drawing down the store would support critical load. Linking states permits energy to be used at the hour of scarcity and restores the initial charge at the end of the same 72-hour window. The energy capacity determines how restrictive the checkpoint is. In the controlled 36-hour joint event, relaxing it gives a 23.5% reduction at 2 kWh/kW and a reduction of 54.5% at 4 kWh/kW. These are paired replays of prescribed portfolios, not optimized annual storage ratings or differences averaged over the candidate pool.
+The paired hourly replays show that midpoint SOC equality can restrict stored energy when it is needed most. Removing midnight checkpoints reduces ENS by 23.5% at 2 kWh/kW and 54.5% at 4 kWh/kW (Fig. 9).
 
-![Figure 11](v9_assets/Figure_11.png)
+![Figure 9](v9_assets/Figure_11.png)
 
-Fig. 11. Hourly storage carryover for the controlled 36-hour joint interruption (hours 24–59). (a,b) Recorded aggregate battery SOC with intermediate midnight equality constraints or linked states; shading indicates interruption. (c) Critical ENS over four installed battery ratings; (d) paired relative reduction. The non-battery capacity specification and dispatch objective remain identical.
+Fig. 9. Hourly storage carryover for the controlled 36-hour joint interruption (hours 24–59). (a,b) Recorded aggregate battery SOC with intermediate midnight equality constraints or linked states; shading indicates interruption. (c) Critical ENS over four installed battery ratings; (d) paired relative reduction. The non-battery capacity specification and dispatch objective remain identical.
 
-**Matched pooled and member-level investment at two resolutions.** At three-hour resolution the pooled-only optimum costs USD 2,828,916.75 per year and the member-level optimum USD 2,829,036.84, a difference of USD 120.09 (0.0042%). Exact minimax dispatch identifies one member-infeasible event under pooled-only investment and none under member-level investment, although both designs satisfy all aggregate budgets. The greatest normalized zone risk under the pooled-only plan is 1.02981 on 9 January 2019 (stress type 3); the member-level maximum is 1.00000. The member constraints increase CHP input rating by only 1.05 kW in total while shifting generation to the constrained zones.
+**Matched pooled and load-proportional member-level (PROP) investment at two resolutions.** At three-hour resolution the pooled-only optimum costs USD 2,828,916.75 per year and the member-level optimum USD 2,829,036.84, a difference of USD 120.09 (0.0042%). Exact minimax dispatch identifies one member-infeasible event under pooled-only investment and none under member-level investment, although both designs satisfy all aggregate budgets. The greatest normalized zone risk under the pooled-only plan is 1.02981 on 9 January 2019 (stress type 3); the member-level maximum is 1.00000. The member constraints increase CHP input rating by only 1.05 kW in total while shifting generation to the constrained zones.
 
-**Hourly capacity refinement.** The three-hour member-level design passes 99 of 100 exact hourly checks. In the remaining event (9 January 2019, stress type 3), zone 8 has no boiler, heat pump or thermal storage. At hour 57 (zero-based), the available fuel fraction of 0.60 enables at most 91.419 kW of recovered CHP heat, below the 91.894 kW required by the constructed heat profile. Four hours have a positive heat deficit, with a maximum of 0.474 kW. The hard heat balance alone proves this physical infeasibility, which persists even if the local ENS budgets are removed. Averaging over three hours conceals the peak (Fig. 12c).
+**Hourly capacity refinement.** The three-hour member-level design passes 99 of 100 exact hourly checks. In the remaining event (9 January 2019, stress type 3), zone 8 has no boiler, heat pump or thermal storage. At hour 57 (zero-based), the available fuel fraction of 0.60 enables at most 91.419 kW of recovered CHP heat, below the 91.894 kW required by the constructed heat profile. Four hours have a positive heat deficit, with a maximum of 0.474 kW. The hard heat balance alone proves this physical infeasibility, which persists even if the local ENS budgets are removed. Averaging over three hours conceals the peak (Fig. 10c).
 
 Both hourly investment problems are initialized with the two coarse active event blocks (indices 23 and 19). The hourly member-level restricted master contains 233,752 variables and 189,888 constraint rows. It gives an objective of USD 2,829,102.44, an increase of USD 65.60 (0.00232%) over the three-hour member-level optimum. The new portfolio passes all 100 exact hourly recourse checks without adding another block, so Proposition 3 establishes the full hourly finite-set investment certificate. Zone 8 CHP input increases from 338.590 to 340.347 kW while zones 1 and 2 decrease by 2.46 and 1.12 kW. The total CHP input changes from 10,093.69 to 10,094.26 kW, primarily redistributing capacity to accommodate the intra-slot heat peak. The alternative four asset ratings remain zero at the base cost coefficients.
 
-The hourly pooled-only investment also passes all 100 pooled checks, yielding a certified annual objective of USD 2,829,001.60. However, its design still violates local service on the 9 January event: minimizing the largest normalized zone-level ENS yields 1.00715, above the unit budget. Relative to the pooled-only plan, enforcing all local budgets raises the annual objective by USD 100.84 (0.00356%), and increases CHP input by 96.40 kW in zone 1 and 60.22 kW in zone 5, with reductions elsewhere. Both hourly designs supply the limiting heat requirement in zone 8, making this local-service discrepancy distinct from the thermal infeasibility of the coarse member design. Figure 12 contrasts the spatial allocation, service premium and thermal mechanism. The full numerical comparison and the three-hour risk upper tail are retained in Supplement S13. The coarse active set is sufficient here for fine-resolution investment; its runtime advantage over cold-start hourly C&CG requires a separately controlled benchmark.
+The hourly pooled-only investment also passes all 100 pooled checks, yielding a certified annual objective of USD 2,829,001.60. However, its design still violates local service on the 9 January event: minimizing the largest normalized zone-level ENS yields 1.00715, above the unit budget. Relative to the pooled-only plan, enforcing all local budgets raises the annual objective by USD 100.84 (0.00356%), and increases CHP input by 96.40 kW in zone 1 and 60.22 kW in zone 5, with reductions elsewhere. Both hourly designs supply the limiting heat requirement in zone 8, making this local-service discrepancy distinct from the thermal infeasibility of the coarse member design. Figure 10 contrasts the spatial allocation, service premium and thermal mechanism. The full numerical comparison and the three-hour risk upper tail are retained in Supplement S13. The coarse active set is sufficient here for fine-resolution investment; its runtime advantage over cold-start hourly C&CG requires a separately controlled benchmark.
 
-![Figure 12](v9_assets/Figure_12.png)
+![Figure 10](v9_assets/Figure_12.png)
 
-Fig. 12. Matched feeder investment and hourly feasibility refinement. (a) Annual objective premium of member-level over pooled-only service at each time resolution; (b) member-minus-pooled CHP input capacities by zone; (c) hourly and three-hour average heat demand in zone 8 for event 19, with the CHP heat limits of the coarse and hourly member designs (orange markers indicate positive deficits); (d) number of events violating simultaneous member service or physical feasibility under the stated design and replay resolution, out of 100.
+Fig. 10. Matched feeder investment and hourly feasibility refinement. (a) Annual objective premium of member-level over pooled-only service at each time resolution; (b) member-minus-pooled CHP input capacities by zone; (c) hourly and three-hour average heat demand in zone 8 for event 19, with the CHP heat limits of the coarse and hourly member designs (orange markers indicate positive deficits); (d) number of events violating simultaneous member service or physical feasibility under the stated design and replay resolution, out of 100.
 
 ### 6.8. Sensitivity of installed capacity and service
 
-**Priority intensity and probability weights.** Keeping the total allowance at 2 kWh and conditional confidence at 0.90, the three member multipliers are set to (0.25, 0.625, 1), (0.50, 0.75, 1) and (0.75, 0.875, 1). The high-priority allowances are 0.171, 0.300 and 0.401 kWh; the corresponding optimized objectives are 300.4249, 300.4209 and 300.4243 CU. Each optimized portfolio passes its own 302-date replay. To vary the scenario distribution while retaining the 6% total outage probability, the conditional probability mass of both six-hour compound states is halved or doubled, redistributing the remaining mass between the two shorter states in their original proportions. Reoptimization changes the objective from 297.1074 to 303.2561 CU (reference 300.4209 CU); both portfolios pass the later dates, with respective maximum optimal allowance ratios of 0.398 and 0.000. The fixed reference G portfolio also passes under all four perturbations, with maximum ratios between 0.0035 and 0.0106. The priority and probability experiments therefore probe how local service requirements change capacity decisions over the tested parameter range, rather than comparing only one priority assignment. Fig. 13(a–c) reports these results; Supplement S15 records the full vectors, investments and date-level audits.
+**Priority and probability sensitivity.** Tightening the high-priority allowance from 0.401 to 0.171 kWh changes the objective by less than 0.001 CU between the two end-point designs (300.4243 and 300.4249 CU), but increases member 1 battery capacity from 1.062 to 1.288 kWh and CHP input from 12.658 to 12.813 kW. The reference design costs 300.4209 CU. All three designs pass their native 302-date replay. Halving or doubling the conditional mass of the compound states gives objectives of 297.1074 and 303.2561 CU; both reoptimized designs and the fixed reference investment pass all 302 dates under the perturbed standards. Supplement S15 and Fig. S20 give the full probability vectors, capacities and service margins.
 
-**Conversion and storage substitution.** CHP contributes both electrical energy (0.35 kWh per unit of fuel) and recovered heat (0.45 kWh per unit), whereas battery discharge contributes only electricity; heat-pump substitution requires electric input. Under the adopted fuel price, CHP and annual battery charge, CHP can therefore relieve both constraints in a long interruption. This explains the zero-storage base feeder solution as an economic corner, rather than an imposed absence of storage. In the same 100-event three-hour feeder model, halving the annual battery charge changes installed electrical storage from 0 to 1,365.8 kWh and CHP input from 10,093.7 to 9,622.9 kW. The revised portfolio passes all 100 exact three-hour checks (Fig. 13d). The hourly controlled storage experiment (Fig. 11) then isolates the value of retaining charge across midnight, independently of this price-driven investment substitution. Fuel continuity (Fig. 8b) and storage economics act through different physical restrictions; a robust supply strategy must consider both. Earlier confidence, daily battery-price and representative-day investment sensitivities are retained in the supplement, with their original economic bases and original-data replay conventions identified.
-
-![Figure 13](v11_assets/Figure_13.png)
-
-Fig. 13. Controlled service and capacity sensitivities. (a) High-priority allowance and optimized anchor objective difference under three priority vectors; (b) objective under compound probability mass multipliers; (c) maximum optimal normalized service ratios for the fixed reference and reoptimized portfolios under each perturbed definition; (d) installed battery and CHP input capacity in the same 100-event three-hour feeder at full and half annual battery charge. The first three panels use quality-controlled 302-date replay.
+**Conversion and storage substitution.** CHP provides 0.35 units of electricity and 0.45 units of recovered heat per unit of fuel. This joint production explains its dominance over separate heating and storage at the base costs. Halving the battery capacity charge induces 1,365.8 kWh of battery investment and reduces CHP input from 10,093.7 to 9,622.9 kW in the three-hour model (Fig. S20).
 
 ### 6.9. From collective adequacy to priority-based service
 
-In Sections 6.9–6.10, P/E/L/G denote service-budget policies rather than the earlier historical portfolio identifiers. The four policies give similar objective values but different service commitments. Compared with P (298.5067 CU), G costs 300.4209 CU, a 0.641% increase. The largest expenditure is E (300.4590 CU); L costs 300.4279 CU. Neither E nor L is a relaxation of G: tightening the standard of one area while redistributing the fixed allowance to others can change which resource becomes binding. This is evident in Fig. 14(a): an equal absolute allowance gives the small member 1 the most permissive standard per unit of reference critical load, while the graded allocation reverses this ordering.
+Table 7. Installed capacity and common graded-service outcomes for the four policies.
 
-In the training window, all four portfolios satisfy their native requirements. Under the common graded criterion, P, E, L and G have 7, 4, 3 and 0 masked local failures, respectively. In the quality-controlled subsequent window their corresponding counts are 8, 0, 0 and 0, and all four pass the pooled limit on all 302 dates. The maximum optimal graded allowance ratios are 1.976, 0.676, 0.092 and 0.007, respectively (Fig. 14d). The equal and load-proportional policies remove the same eight failures as the graded policy, but the magnitude of the common-service margin differs considerably. Unlike the loss allocated to any single member in a selected schedule, these optimal minimax ratios are independent of dispatch ties.
+| Policy | Daily CU | CHP kW | Battery kWh | Max. ratio | Masked days | Feeder USD/yr | CHP kW | Max. ratio | Masked events |
+|:---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| POOL | 298.5067 | 51.140 | 3.966 | 1.976 | 8 | 2,829,001.60 | 10,093.38 | 1.191 | 1 |
+| EQ | 300.4590 | 52.153 | 4.386 | 0.676 | 0 | 2,829,691.21 | 10,099.43 | 3.200 | 2 |
+| PROP | 300.4279 | 52.191 | 4.354 | 0.092 | 0 | 2,829,102.44 | 10,094.26 | 1.320 | 1 |
+| GRAD | 300.4209 | 52.303 | 4.191 | 0.007 | 0 | 2,829,187.14 | 10,095.01 | 1.000 | 0 |
 
-The spatial investment response explains this difference. From L to G, member 1 battery energy increases from 0.901 to 1.098 kWh and its CHP input from 12.658 to 12.769 kW. Placing additional electrical storage near the smaller high-priority load reduces reliance on boundary imports during its interruption; allocating a larger per-unit allowance to member 3 changes the competing constraints. The comparison identifies the effect of a specified differentiated service requirement rather than attributing importance to a new kind of equipment. The full date-level risk distributions and the original unfiltered replay are archived in Supplement S15.
+Note: Daily outcomes refer to the 302 quality-controlled dates; feeder outcomes refer to the 100 investment events. All hourly feeder portfolios install zero storage and satisfy their native constraints. The ratios are maximum optimal common graded allowance ratios; for GRAD in the feeder, event 19 attains one and all events pass.
+
+The four policies give similar objective values but different service commitments. Compared with POOL (298.5067 CU), GRAD costs 300.4209 CU, a 0.641% increase. The largest expenditure is EQ (300.4590 CU); PROP costs 300.4279 CU. Neither EQ nor PROP is a relaxation of GRAD: tightening the standard of one area while redistributing the fixed allowance to others can change which resource becomes binding. This is evident in Fig. 11(a): an equal absolute allowance gives the small member 1 the most permissive standard per unit of reference critical load, while the graded allocation reverses this ordering.
+
+In the training window, all four portfolios satisfy their native requirements. Under the common graded criterion, POOL, EQ, PROP and GRAD have 7, 4, 3 and 0 masked local failures, respectively. In the quality-controlled subsequent window their corresponding counts are 8, 0, 0 and 0, and all four pass the pooled limit on all 302 dates. The maximum optimal graded allowance ratios are 1.976, 0.676, 0.092 and 0.007, respectively (Fig. 11d). The equal and load-proportional policies remove the same eight failures as the graded policy, but the magnitude of the common-service margin differs considerably. Unlike the loss allocated to any single member in a selected schedule, these optimal minimax ratios are independent of dispatch ties.
+
+From PROP to GRAD, member 1 battery energy increases from 0.901 to 1.098 kWh and CHP input from 12.658 to 12.769 kW, reducing the dependence on boundary imports. The maximum optimal graded allowance ratio falls from 0.092 to 0.007 despite nearly unchanged total investment (Table 7).
 
 For the graded 358-candidate planning problem, the energy-balance variant selects 3 blocks and performs 355 exact separation calls, versus 5 and 376 for ranked C&CG. Both reach 300.4209 CU. These counts exclude enforced blocks in the terminating pass; elapsed times are not compared with the earlier separately repeated timing experiments.
 
-![Figure 14](v11_assets/Figure_14.png)
+![Figure 11](v12_assets/Figure_14.png)
 
-Fig. 14. Matched service policy comparison in the three-member system. (a) Per-unit-reference-demand allowances, (b) investment objective above the pooled optimum, (c) masked failures under common graded allowances, (d) maximum optimal common graded allowance ratio over the quality-controlled 302 dates. P: pooled; E: equal; L: load-proportional; G: graded. Training includes the anchor (359 dates).
+Fig. 11. Matched service policy comparison in the three-member system. (a) Per-unit-reference-demand allowances, (b) investment objective above the pooled optimum, (c) masked failures under common graded allowances, (d) maximum optimal common graded allowance ratio over the quality-controlled 302 dates. POOL: pooled; EQ: equal; PROP: load-proportional; GRAD: graded. Training includes the anchor (359 dates).
 
 ### 6.10. Priority allocations in the hourly feeder
 
-All four hourly investment designs meet their native constraints over the same 100 constructed events. The annual objectives of P, E, L and G are USD 2,829,001.60, 2,829,691.21, 2,829,102.44 and 2,829,187.14, respectively. The G portfolio increases the objective above the pooled optimum by USD 185.54/yr (0.00656%). The number of budget failures when all designs are tested under the same G standard is 1, 2, 1 and 0, respectively. Since each design satisfies its native budget and the budget totals coincide, every event for every design satisfies the collective standard. Any common graded failure is therefore a masked local failure. The graded design costs USD 504.07/yr less than the equal-budget design yet meets the prescribed local standard in both events that fail under E. This difference illustrates why identical absolute allowances are not inherently more protective of small essential-service zones.
+All four hourly investment designs meet their native constraints over the same 100 constructed events. The annual objectives of POOL, EQ, PROP and GRAD are USD 2,829,001.60, 2,829,691.21, 2,829,102.44 and 2,829,187.14, respectively. The GRAD portfolio increases the objective above the pooled optimum by USD 185.54/yr (0.00656%). The number of budget failures when all designs are tested under the same GRAD standard is 1, 2, 1 and 0, respectively. Since each design satisfies its native budget and the budget totals coincide, every event for every design satisfies the collective standard. Any common graded failure is therefore a masked local failure. The graded design costs USD 504.07/yr less than the equal-budget design yet meets the prescribed local standard in both events that fail under EQ. This difference illustrates why identical absolute allowances are not inherently more protective of small critical-service zones.
 
-The important areas in this constructed assignment are zones 1, 4 and 7. The corresponding changes in CHP fuel-input ratings from L to G are +47.83, +7.91, +18.77 kW (Fig. 15). The comparison traces the effect of local service standards to the location of dispatchable capacity rather than an aggregate supply increase alone. Equal absolute allowances imply very different service obligations per unit of zone load. Normalizing by reference critical demand separates this load-size effect from the relative priority effect. This is why the investment objective and failure counts have to be interpreted together with the allocation of allowances. Event 19, the limiting 36-hour type-3 interruption in the earlier pooled/member comparison, illustrates the physical implications. For the four installed portfolios, a lexicographic redispatch first minimizes the maximum G budget ratio, then minimizes total critical ENS at that optimum (within a numerical tolerance of 1e-7). The optimal ratios are 1.191, 3.200, 1.320 and 1.000. Zone 4, a small high-priority zone, has only 98.17 kWh of graded allowance; its ENS is 116.96, 314.10, 129.60 and 98.17 kWh across P, E, L and G. An equal absolute allowance of 314.10 kWh permits much greater loss in this area. The G design reduces its loss while other zones can use their respective allowances; the cumulative trajectory shows when the shortfall develops (Fig. 15e–f). This diagnostic measures a common dispatch, not an independent optimization for each zone. The event pool contains deterministic stress trajectories under the declared priority assignment and economic model.
+In the hypothetical priority assignment, changing PROP to GRAD increases CHP input in zones 1, 4 and 7 by 47.83, 7.91 and 18.77 kW (Fig. 12). In event 19, a 36-h joint interruption, the common minimax ratios of POOL, EQ, PROP and GRAD are 1.191, 3.200, 1.320 and 1.000; zone 4 loses 116.96, 314.10, 129.60 and 98.17 kWh, respectively. Its graded allowance is 98.17 kWh. Equal budgeting therefore allows 3.20 times the critical loss accepted under the graded standard. These results use the same lexicographic minimax/total-ENS redispatch.
 
-**Numerical resolution of objective differences.** The hourly restricted masters for P, E, L, G are rebuilt with primal and dual feasibility tolerances of 10⁻⁹ and an interior-point optimality tolerance of 10⁻¹⁰. Dual objectives are reconstructed from the inequality, equality and finite-bound multipliers. Across the re-solved portfolios, the largest absolute primal–dual objective gap is USD 4.66e-10, the maximum deviation from the original objectives is USD 7.45e-09, and the largest primal and stationarity residuals are 2.62e-10 and 7.11e-14, respectively. The P–G difference of USD 185.54 is distinguishable at this numerical scale for the stated linear model and coefficients. This numerical comparison is distinct from sensitivity to the underlying economic assumptions. Supplement S16 details the diagnostics.
+Re-solving all four hourly restricted masters at tighter tolerances confirms the annual objective differences: the largest original-to-recomputed gap is USD 7.45 × 10⁻⁹ (Supplement S16). This verifies numerical resolution under fixed economic coefficients.
 
-![Figure 15](v10_assets/Figure_15.png)
+![Figure 12](v12_assets/Figure_15.png)
 
-Fig. 15. Eight-zone hourly feeder comparison of service allocations. (a) Local service allowances normalized by zone reference critical demand, (b) CHP input rating changes relative to pooled investment, (c) annual objective premium relative to P, (d) exact count of failed events under the common graded standard, (e) high-priority zones' ENS and graded allowances in event 19, (f) zone 4 cumulative ENS during that event, from lexicographic common minimax/total-ENS redispatch. Each policy is certified on its own 100-event investment set before the common-budget replay.
+Fig. 12. Eight-zone hourly feeder comparison of service allocations. (a) Local service allowances normalized by zone reference critical demand, (b) CHP input rating changes relative to pooled investment, (c) annual objective premium relative to POOL, (d) exact count of failed events under the common graded standard, (e) high-priority zones' ENS and graded allowances in event 19, (f) zone 4 cumulative ENS during that event, from lexicographic common minimax/total-ENS redispatch. Each policy is certified on its own 100-event investment set before the common-budget replay.
 
-**Held-out event sampling.** After excluding the original 100 investment events from the 1,000-event pool, three prespecified seeds (1101, 2202, 3303) draw disjoint sets of 30 events, ten per stress type. The installed hourly P and G portfolios are replayed against the common G allowances. Across the three samples, P has 1/0/0 local-standard failures and G has 1/0/0; the corresponding masked-failure counts are 0/0/0 and 0/0/0, with 0/0/0 and 0/0/0 physical failures. The common failed event (No. 233, 23 January 2019, type 3) has minimum pooled ENS of 2937.77 and 2932.70 kWh for P and G, respectively, both above 2512.80 kWh. Its optimal graded ratio decreases from 1.334 to 1.171. The audit examines different window–type combinations from those used for investment; overlapping calendar windows may share profiles and are not interpreted as independent observed disasters. Supplement S18 records every event and exact dispatch verdict.
+In the 90 held-out constructed events, POOL and GRAD each fail the same aggregate-shortage event, with no masked failures. GRAD reduces its optimal graded ratio from 1.334 to 1.171 (Supplement S18).
 
 ## 7. Discussion
 
-The primary planning decision is the allocation of protection, not the aggregate amount of loss that the system can tolerate. Equal absolute limits can give small essential-service areas a much weaker standard per unit of demand than larger areas. A graded allowance makes that asymmetry explicit and changes the capacity required near the relevant load. The corrected daily replay isolates this effect from a data artifact; the 123-node model shows its consequences when delivery is restricted by line flows and voltage. In the limiting feeder event, zone 4 incurs 314.10 kWh under equal budgeting versus its 98.17 kWh graded standard. Evaluating only the feeder total would conceal the difference.
+The results identify the allocation of local service as a distinct planning decision from the system-wide energy-loss allowance. The 123-node feeder exposes the same spatial mismatch as the daily model while incorporating loss, voltage and reactive balance.
 
 ### 7.1. Spatial service and the selection of planning periods
 
@@ -647,23 +646,23 @@ The capacity-dependent selection rule is most useful when chronological generati
 
 Exact verification remains integral to C&CG. Capture fractions of 18.8–50.0% among the three infeasible voltage-constrained portfolios reflect where relaxed balances leave delivery and state constraints unresolved. More detailed necessary conditions could improve capture, at the expense of evaluating additional bounds. They should be compared with prespecified rankings or strong exact-cut selection, rather than with repeated brute-force scans.
 
-**Scale extension and a direct optimization control.** Using the same monthly medoid/extreme-date selection rule, anchor objective, member budgets and radial construction, the larger replicated-profile networks are compared with ranked C&CG and the direct deterministic equivalent: 10 members: ranked/energy-balance exact calls 27/22, blocks 2/2, objectives 970.9183/970.9183 CU; direct deterministic equivalent objective 970.9183 CU with 364,796 variables versus 48,128 in the final screened master; 20 members: ranked/energy-balance exact calls 27/22, blocks 2/2, objectives 1972.0627/1972.0627 CU; direct deterministic equivalent objective 1972.0627 CU with 732,016 variables versus 96,568 in the final screened master. All reported designs satisfy the independent exact 24-candidate audit. For both sizes the energy-balance ordering reduces exact calls by 18.5%. The direct LP imposes every candidate recourse block without screening and serves as an independent optimization control. The new single runs are reported by dimensions, objective and exact calls, separately from the repeated serial timing benchmarks. Supplement S17 provides the complete records.
+For replicated radial networks of 10 and 20 members with 24 candidates, the direct deterministic equivalent and both C&CG methods reach identical objectives and pass independent exact audits. Energy-balance guidance reduces exact calls from 27 to 22 in each case; the final 20-member screened master contains 96,568 variables compared with 732,016 in the direct LP (Supplement S17).
 
 ### 7.3. Engineering implications of chronology and fuel availability
 
-At the modeled economic coefficients, CHP provides heat and electricity from the same fuel input and is selected without storage in the base feeder. Halving the battery charge induces a mixed CHP–battery solution in the same three-hour investment problem. The controlled hourly experiment shows why this substitution matters during long events: if stored electrical energy can cross midnight, it can be available at the hours when local generation and transmission are restricted. The total demand, physical delivery limits and fuel availability determine whether that stored energy can relieve the binding service requirement.
+Fuel-dependent CHP simultaneously supplies electricity and heat; fuel availability, network deliverability and usable SOC therefore determine whether an area can meet its local service standard.
 
 Fuel access constrains electrical production and recovered heat together. Dependable fuel supply, backup fuel and heat provision should therefore be assessed jointly with tie availability. The preparation experiment also distinguishes installed energy from accessible energy at outage onset.
 
-The hourly refinement adds a second distinction to aggregate and local energy adequacy: delivery must also be feasible at the temporal scale of the physical restriction. Reoptimizing the eight hub portfolios at hourly resolution improves the heat margin at negligible cost under the assumed coefficients. The same two event blocks govern the coarse and fine masters, but their dispatch polyhedra differ. Consequently, event selection may be performed at coarse resolution while capacity certification retains fine-resolution trajectories. The matched pooled and local portfolios show that the location of supply remains important after the temporal infeasibility has been resolved.
+Hourly refinement retains the coarse model’s binding event identities while resolving short heat-demand peaks and preserving spatial service constraints.
 
 ### 7.4. Scope of evidence and further modeling
 
-The daily risk model uses regional observations, constructed member heat profiles and prescribed probabilities. The feeder combines published topology and ratings with normalized regional profiles, constructed events and balanced-equivalent linear voltage restrictions. The annual cost uses a median normal block and source-based equipment benchmarks combined with stated assumptions. Detailed phase coupling, discrete commitment, tap and protection operation, site-specific weather, outage and fuel data, and full-year life-cycle economics remain important for engineering application. The event set represents deterministic service stresses, not estimated probabilities.
+The daily model uses regional profiles and prescribed outage probabilities; the feeder combines published topology with constructed loads and events. The balanced-equivalent voltage model and median-block annual cost proxy delimit the engineering application. Site-level loads, hazard and fuel records, phase-resolved operation and life-cycle costs are priorities for further validation.
 
 ## 8. Conclusions
 
-A regional adequacy target does not ensure simultaneous service of individual critical-load areas. This work couples graded local-service requirements with capacity investment and exact dispatch verification. The principal findings are:
+A regional adequacy target does not ensure simultaneous service of individual critical-service areas. This work couples graded local-service requirements with capacity investment and exact dispatch verification. The principal findings are:
 
 (1) Selecting two historical scarcity dates instead of two net-demand-ranked dates removes ten masked failures from the quality-controlled 302-date retrospective set, at a 0.54% benchmark objective increment. A 20% fuel derating increases the year-based design's failing dates from zero to 128, demonstrating the significance of simultaneous heat and electricity conversion.
 
@@ -675,11 +674,23 @@ A regional adequacy target does not ensure simultaneous service of individual cr
 
 Future research should incorporate metered site-level critical-service demand, calibrated hazard and fuel models, phase-resolved feeder operation and multiyear operating economics.
 
+### Author information and declarations
+
+Corresponding author: [confirm author name and institutional email]; ORCID: [confirm if available].
+
+CRediT authorship contribution statement: [confirm contributions and authorship with all eligible authors before submission].
+
+Declaration of competing interest: [author confirmation required].
+
+Funding: [confirm funding source and grant number, or confirm no specific funding].
+
+Acknowledgements: [confirm with author and advisor].
+
+Declaration of generative AI and AI-assisted technologies: During manuscript preparation, ChatGPT assisted with editing, programming, generation of figures from recorded computational outputs, and structural revision. [Authors to review and verify the work, confirm the scope of tool use and take responsibility for the final submitted content.]
+
 ### Data and code availability
 
-The replication archive contains the reference and feeder models, candidate indices, repeated benchmarks, exact and analytical separation scripts, optimized portfolios, multi-portfolio audits, complete hourly rechecks and hourly investment experiments, hourly storage experiments and editable figures, including the quality-control log, complete corrected replays, sensitivity optimization, numerical diagnostics and larger-network benchmarks. Supplementary Material gives the dual-cut derivation, earlier full-scan and economic comparisons and additional stress tests.
-
-
+Processed profiles, model implementations, capacity designs, exact audit records and figure scripts are included in the accompanying replication archive. A persistent repository identifier and access conditions will be inserted after the author approves public deposit. The source demand profiles and feeder topology are cited in the manuscript.
 
 ## References
 
@@ -731,7 +742,7 @@ The replication archive contains the reference and feeder models, candidate indi
 
 \[24\] Benders JF. Partitioning procedures for solving mixed-variables programming problems. Numerische Mathematik 1962;4:238--252.
 
-\[25\] Geoffrion AM. Generalized Benders decomposition. Journal of Optimization Theory and Applications 1972;10:237--260. https://www.anderson.ucla.edu/faculty_pages/art.geoffrion/home/docs/GBD.pdf
+\[25\] Geoffrion AM. Generalized Benders decomposition. Journal of Optimization Theory and Applications 1972;10:237--260. https://doi.org/10.1007/BF00941148
 
 \[26\] Rahmaniani R, Crainic TG, Gendreau M, Rei W. The Benders decomposition algorithm: A literature review. European Journal of Operational Research 2017;259:801--817. https://doi.org/10.1016/j.ejor.2016.12.005
 
