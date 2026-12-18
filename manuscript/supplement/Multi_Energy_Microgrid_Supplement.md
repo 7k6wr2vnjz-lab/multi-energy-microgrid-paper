@@ -1,4 +1,4 @@
-# Supplementary material: member-level resilience planning and energy-balance-guided C&CG
+# Supplementary material: Resilience planning for critical loads in interconnected multi-energy microgrids
 
 Yuankai Zhang
 
@@ -260,6 +260,66 @@ The hourly service premium is USD 100.84/yr (0.00356%), compared with USD 120.09
 
 Fig. S13. Original three-hour matched pooled-only and member-level feeder investments. (a) Annual objective; (b) member-minus-pooled CHP input change; (c) upper tail of exact minimum maximum zone ENS/budget ratios, sorted separately by portfolio. The corresponding hourly comparison and thermal constraint are shown in main Fig. 12.
 
+
+## S14. Matched priority-based service experiments
+
+Four investment problems share the same physical equations, investment limits, candidate data, normal-operation proxy and total loss allowance. P uses only the collective service constraint. E allocates the allowance equally; L allocates it proportionally to reference critical demand; G uses weights proportional to reference critical demand multiplied by a relative loss-allowance coefficient. The assignments represent a hypothetical priority policy, fixed by existing member/hub order; they are not the location of surveyed hospitals or measured facility load. The common standard in the following audits is G.
+
+### S14.1. Conditional daily CVaR
+
+The reference critical-load vector (kW) is 4.62819874, 5.76411034, 8.79884929. The total outage-conditioned CVaR allowance is 2 kWh; G uses multipliers 0.50, 0.75, 1.00. All 359 training dates include the economic anchor and 358 candidate dates. All four native plans satisfy their own respective planning standard on those dates. The same independent 302-date window is used for the post-investment audit.
+
+| Policy | Local allowances (kWh) | Objective (CU) | Active candidate blocks | Exact separator calls | Training masked failures | Independent masked failures | Independent pooled failures | Maximum independent G ratio |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| P | Collective only | 298.50672041 | 2 | 357 | 7 | 8 | 1 | 4.53889809 |
+| E | 0.666667, 0.666667, 0.666667 | 300.45901721 | 2 | 356 | 4 | 0 | 1 | 4.24506739 |
+| L | 0.482326, 0.600705, 0.916969 | 300.42787621 | 3 | 355 | 3 | 0 | 1 | 4.38951195 |
+| G | 0.299831, 0.560129, 1.140040 | 300.42092826 | 3 | 355 | 0 | 0 | 1 | 4.51824198 |
+
+The common G minimax separator minimizes the maximum individual CVaR/allowance ratio for the same dispatch. If it exceeds one numerically, an independent pooled minimization checks whether collective feasibility is possible. A masked failure requires pooled feasibility and simultaneous local infeasibility; feasibility uses a ratio tolerance of 5e-6. Means below are the CVaR values of the dispatch returned by the common minimax LP, not separately minimized quantities for each member.
+
+| Policy | Member 1 mean CVaR (Wh) | Member 2 mean CVaR (Wh) | Member 3 mean CVaR (Wh) |
+| --- | --- | --- | --- |
+| P | 12.12890183 | 37.15792892 | 75.62821132 |
+| E | 7.01794885 | 13.11057513 | 26.68419299 |
+| L | 4.52784039 | 8.46958121 | 17.23829331 |
+| G | 3.28000438 | 8.39322949 | 17.08289326 |
+
+For G, ranked exact block selection yields five active candidate blocks, 376 separator calls, and objective 300.4209282597; energy-balance guidance yields three blocks, 355 calls and the same objective. Already enforced blocks are omitted from the final exact separation pass. All candidates and the anchor are audited after investment. No hardware-speed comparison is made from the concurrent V10 runs.
+
+### S14.2. Hourly feeder matched investment
+
+The 8-zone reference critical power (kW) is 723.0, 453.0, 222.0, 108.0, 168.0, 84.0, 228.0, 108.0. Total critical ENS allowance is 2,512.8 kWh per constructed event. Graded loss multipliers are 0.50, 0.75, 1.00, 0.50, 0.75, 1.00, 0.50, 0.75. All cases retain the original hourly feeder constraints and 72-hour energy linkage. P and L use the previously certified V9 hourly optima; E and G are separately optimized with the two previously identified active events 23 and 19 and exactly verified under their native standards. A restricted-master optimum feasible on the full 100-event candidate set certifies the full finite-set optimum. This is a matched investment comparison rather than a cold-start timing comparison.
+
+| Policy | Local allowances (kWh) | Annual objective (USD) | Native feasible events | Common G failures | Failed event / optimal ratio |
+| --- | --- | --- | --- | --- | --- |
+| P | Collective only | 2829001.60357931 | 100/100 | 1 | 19 / 1.19141508 |
+| E | 314.1000, 314.1000, 314.1000, 314.1000, 314.1000, 314.1000, 314.1000, 314.1000 | 2829691.21282177 | 100/100 | 2 | 13 / 1.58190345, 19 / 3.19965278 |
+| L | 867.6000, 543.6000, 266.4000, 129.6000, 201.6000, 100.8000, 273.6000, 129.6000 | 2829102.44173771 | 100/100 | 1 | 19 / 1.32020057 |
+| G | 657.1729, 617.6334, 403.5750, 98.1669, 229.0561, 152.7041, 207.2412, 147.2504 | 2829187.14242937 | 100/100 | 0 | None |
+
+The common-budget audit first tests feasibility and evaluates the optimal normalized minimax ratio for failures. A blank ratio in the CSV denotes a certified feasible LP for which exact minimax optimization was unnecessary. Feasibility residuals are retained in the raw files; numerical fallback solves are recorded in the execution logs.
+
+| Zone | P CHP input (kW) | E CHP input (kW) | L CHP input (kW) | G CHP input (kW) |
+| --- | --- | --- | --- | --- |
+| 1 | 3446.161823 | 3637.955033 | 3542.557853 | 3590.391243 |
+| 2 | 2202.285608 | 2267.362446 | 2175.631873 | 2156.235190 |
+| 3 | 1106.906817 | 1050.515340 | 1063.230732 | 1028.724967 |
+| 4 | 537.926589 | 494.768180 | 534.996298 | 542.908127 |
+| 5 | 751.599523 | 775.809731 | 811.814769 | 804.423554 |
+| 6 | 433.328115 | 347.509919 | 403.295747 | 390.815681 |
+| 7 | 1274.823636 | 1185.167713 | 1222.390414 | 1241.162777 |
+| 8 | 340.346600 | 340.346600 | 340.346600 | 340.346600 |
+
+At the assumed base cost coefficients these portfolios contain CHP only. The independent controlled storage experiments in the main text use fixed other capacity combinations to investigate chronology rather than the base investment mix.
+
+### S14.3. Diagnostic redispatch of event 19
+
+Event 19 is the previously limiting type-3 outage. A common dispatch first minimizes the maximum ratio to the graded allowance; a second LP minimizes total critical ENS while retaining that ratio within 1e-7. The first-stage optimum and second-stage zone ENS and hourly traces are recorded in the diagnostic JSON files. Zone 4 has a graded allowance of 98.16690179 kWh; its cumulative ENS in the four redispatches is 116.96, 314.10, 129.60 and 98.17 kWh for P, E, L and G. The G audit and this redispatch use the same installed capacities. Figure 15 illustrates the spatial and temporal results.
+
+### S14.4. Data and verification
+
+The V10 reproduction directory includes the four full daily audits (each 661 records), four hourly candidate-set audits (each 100 records), individual capacity plans, stagewise diagnostics, the source-based computation scripts, and a machine-readable verified summary. The original V9 model and data remain unchanged. Run the verification script after extracting the source package to recalculate the results and assert native feasibility, common failure counts and agreement of the two graded daily optima.
 
 ## References
 

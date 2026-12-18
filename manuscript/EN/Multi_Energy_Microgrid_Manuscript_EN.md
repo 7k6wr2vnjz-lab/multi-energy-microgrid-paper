@@ -1,4 +1,4 @@
-# Member-level resilience planning of networked multi-energy microgrids: energy-balance screening and voltage-constrained operation
+# Resilience planning for critical loads in interconnected multi-energy microgrids
 
 Yuankai Zhang
 
@@ -6,17 +6,17 @@ School of Engineering Science, University of Chinese Academy of Sciences, Beijin
 
 ## Highlights
 
-- Member-level CVaR reveals pooled-feasible but locally infeasible outage days.
-- Energy-balance screening identifies recourse blocks before dispatch optimization.
-- Two blocks certify 358 dates, versus 27 in chronological C&CG.
-- Hourly 123-node planning certifies local service across all 100 events.
-- Linked storage reduces critical ENS in controlled 36-h interruption dispatch.
+- A collective service limit can mask critical-load shortages in individual areas.
+- Fixed-total graded budgets differentiate protection per unit of critical demand.
+- Matched daily planning removes eight masked failures in 302 later dates.
+- Energy-balance selection uses three blocks rather than five for graded planning.
+- Linked hourly feeder planning relates local service to capacity location.
 
 ## Abstract
 
-Interconnected microgrids can possess sufficient aggregate energy during an outage while a disconnected member cannot supply critical loads. This study formulates member-level resilience planning using outage-conditioned conditional value-at-risk (CVaR) and derives coupled electrical and thermal energy-balance inequalities to select violated recourse blocks before dispatch optimization. Column-and-constraint generation (C&CG) retains exact separation for finite-set certification. In a 302-day retrospective test, selecting two historical periods eliminates ten pooled-feasible but member-infeasible days relative to net-demand selection, increasing the reference objective by 0.54%. Over 358 historical candidates, energy-balance screening requires two blocks and 358 exact checks, versus 27 blocks and 1,222 checks in chronological C&CG and five blocks and 391 checks in ranked C&CG. A 123-node feeder-derived model incorporates voltage limits, reactive balance, losses and 72-hour linked storage. At three-hour resolution, ranked and energy-balance-guided C&CG yield the same optimum with 103 and 98 checks. Transferring two active event blocks from three-hour planning to hourly investment resolves a thermal infeasibility masked by aggregation, raising the member-level annual objective by USD 65.60 while satisfying all 100 events. Matched hourly pooled-only investment meets aggregate budgets but misses one local-service requirement; member-level investment eliminates this violation for USD 100.84 per year. In controlled 36-hour interruption replays, linked storage reduces critical energy not served from 11.38 to 5.18 MWh at 4 kWh/kW battery capacity. Analytical capture rates of 19–50% across infeasible voltage-constrained portfolios motivate the exact verification stage.
+Interconnected microgrids may have sufficient aggregate energy during an outage while a damaged tie, limited fuel supply or local conversion capacity leaves an essential-service area short of power. This study distinguishes collective adequacy from simultaneous local service using outage-conditioned conditional value-at-risk (CVaR). A fixed-total allowance is allocated according to critical demand and service priority, and a budget-normalized energy-balance bound selects recourse blocks for column-and-constraint generation (C&CG). Four matched planning policies are tested on 358 historical candidates and 302 independent dates. Graded planning eliminates the 8 masked local failures seen in the pooled design at a 0.64% higher reference objective; equal and load-proportional budgeting also eliminate these failures. Relative to load-proportional planning, the graded design reduces mean high-priority member CVaR in the common minimax dispatch by 27.6%. Over 358 candidates, energy-balance-guided C&CG requires 3 blocks and 355 exact checks, compared with 5 and 376 for ranked C&CG. A voltage-constrained IEEE 123-node balanced-equivalent feeder with 72-hour linked storage extends the comparison to spatial capacity decisions. All four hourly portfolios satisfy their native requirements; under a common graded standard, pooled, equal-budget and load-proportional designs fail 1, 2 and 1 events, respectively, whereas graded investment passes all 100 at USD 185.54/yr above the pooled optimum. The results connect priority-dependent service standards with the location of dispatchable capacity and storage. Analytical rejection is followed by exact recourse verification.
 
-**Keywords:** Networked multi-energy microgrids; resilience planning; member-level service; conditional value-at-risk; energy-balance screening; column-and-constraint generation; voltage-constrained distribution networks
+**Keywords:** Networked multi-energy microgrids; resilience planning; critical load protection; priority-based service; conditional value-at-risk; energy-balance screening; column-and-constraint generation; voltage-constrained distribution networks
 
 ## Nomenclature
 
@@ -24,7 +24,7 @@ Interconnected microgrids can possess sufficient aggregate energy during an outa
 
 **Indices and sets:** $i,j$, members or nodes (in the feeder model); $d$, date; $s$, joint scenario; $t$, hour or dispatch slot; $D$, outage-scenario set; $\mathcal T$, candidate-date set; $A$, nonempty subset of members; $I$, contiguous time interval; $I_s$, outage-hour set; $n$, number of members; $h$, interval duration (h).
 
-**Risk and service:** $\pi_s$, unconditional scenario probability; $p$, total outage probability; $w_s$, conditional scenario weight; $\alpha,\beta$, conditional and calibrated unconditional CVaR confidence; $\varepsilon,\varepsilon_i$, total and member critical-energy allowances (kWh); $e$, equal member allowance (kWh); $U_{is},U_s$, member and pooled critical ENS (kWh); $R_\alpha$, CVaR operator; $M_d(K)$, exact minimum worst-member risk; $A_d(K)$, exact minimum pooled risk; $B_d(K)$, lower bound on member risk; $\theta_s$, tail-envelope weight.
+**Risk and service:** $P_i^c$, reference critical power (kW); $\gamma_i$, relative loss allowance multiplier; $\widehat M_d,\widehat A_d,\widehat B_d$, budget-normalized risk and screening metrics;  $\pi_s$, unconditional scenario probability; $p$, total outage probability; $w_s$, conditional scenario weight; $\alpha,\beta$, conditional and calibrated unconditional CVaR confidence; $\varepsilon,\varepsilon_i$, total and member critical-energy allowances (kWh); $e$, equal member allowance (kWh); $U_{is},U_s$, member and pooled critical ENS (kWh); $R_\alpha$, CVaR operator; $M_d(K)$, exact minimum worst-member risk; $A_d(K)$, exact minimum pooled risk; $B_d(K)$, lower bound on member risk; $\theta_s$, tail-envelope weight.
 
 **Capacity and operation:** $K$, investment capacity vector; $K_f,K_g,K_p$, CHP, boiler and heat-pump input ratings (kW); $K_e,K_h$, electrical and thermal storage ratings (kWh); $f,g,h$, CHP fuel, boiler fuel and heat-pump electrical input (kW); $L,H$, electricity and heat demand (kW); $r,\bar r$, utilized and available renewable power (kW); $b,\bar b$, purchased power and its availability limit (kW); $q_{ij},q_i$, bilateral transfer and net import (kW); $c,u,S$, charging power, discharge power and SOC; $B$, installed storage energy rating; $\ell^c,\ell^o$, critical and ordinary load curtailment (kW); $z$, heat rejection (kW) or CVaR threshold in Eq. (2); $b^R$, battery reserve (kW); $\tau$, reserve duration (h); $\lambda$, fuel availability fraction; $\Delta t$, time step (h).
 
@@ -32,7 +32,7 @@ Interconnected microgrids can possess sufficient aggregate energy during an outa
 
 ## 1. Introduction
 
-An interconnected microgrid network can have adequate generating capacity in total and still be unable to supply a particular member during an outage. An upstream interruption may coincide with a failed tie or reduced gas access, changing which generators can physically serve a load. A combined heat and power (CHP) unit must meet heating and electrical requirements together; in winter, heat demand may determine the marginal electrical capacity. Resilience metrics describe the duration and depth of service loss \[1,2\], but the relationship between system-wide loss and local supply deserves attention. A planner can limit aggregate critical energy not served (ENS) by concentrating shortages in one area. If the target is intended to protect each member, that allocation may be unacceptable. The physical distribution of installed resources therefore matters as much as their aggregate quantity, particularly for networks of energy hubs, communities and facilities whose emergency service cannot be transferred elsewhere.
+Hospitals, emergency coordination centres and other essential-service facilities depend on the availability of energy at their own locations. An interconnected microgrid network may have adequate generating capacity in total and still fail to supply a particular service area during an outage. A damaged tie or reduced gas access changes which resources can physically reach the load. With local combined heat and power (CHP), mandatory heat demand can further restrict the electricity that is available to critical users. Resilience metrics characterize the duration and depth of service loss \[1,2\], but a single aggregate limit can conceal the geographical allocation of that loss. Regional planning therefore requires decisions about where to install resilient resources and which local service standards they must satisfy. The facilities listed here motivate the application to critical-service areas; the modeled priorities are hypothetical area-level service standards.
 
 Networked microgrids can strengthen power-system resilience \[3\], using diverse distributed resources and operating arrangements \[4\]. Multi-energy design optimizes resource portfolios, sizes and placement \[5\], including security-constrained isolated systems \[6\]. Risk-averse capacity planning with peer-to-peer trading \[7\], resilience-oriented cluster planning under extreme events \[8\], and resilient hydrogen-assisted scheduling \[9\] cover different investment and operating decisions. Physical coupling is central: CHP produces electricity and heat from the same fuel, heat pumps consume electricity, and electrical and thermal stores move energy in time. Interconnection permits resource sharing during normal operation; a compound disturbance changes the available topology. Additional capacity at one hub may consequently be ineffective at another. We study this question using a common planning objective rather than strategic allocation of trading revenues, so the service consequences of different capacity locations and selected periods can be compared under identical economics.
 
@@ -54,19 +54,19 @@ Benders decomposition separates investment and dispatch with cuts \[24–27\]; m
 | \[12,16\] | Distribution systems / networked microgrids | Service restoration | Risk-limiting / DRO | Distributed restoration / formation | — |
 | \[18,19,23\] | Energy-system planning | Reliability, climate, storage chronology | Time-series uncertainty | Extreme-period / time-series aggregation | — |
 | \[32,33\] | Robust optimization / microgrid sizing | Recourse / capacity | Robust \[32\] | C&CG / Benders | — |
-| This work | Daily multi-energy network; 123-bus feeder, 8 zones | Critical ENS limits; location and time of shortfall | Conditional CVaR; deterministic stress budgets | Energy-balance-guided C&CG and exact dispatch | Matched pooled and member service |
+| This work | Daily multi-energy network; 123-bus feeder, 8 zones | Critical ENS limits; location and time of shortfall | Conditional CVaR; deterministic stress budgets | Energy-balance-guided C&CG and exact dispatch | Matched pooled, equal, load-proportional, and graded service |
 
 The contribution is a service-resolved planning formulation and a physical mechanism for locating the recourse that enforces it. We evaluate these at two scales (Fig. 1). The historical daily layer retains a prescribed probability model to investigate risk calibration and the gap between pooled and member feasibility. The consecutive-event layer uses a 123-bus feeder-derived network to examine the same local-service question under voltage, reactive-power, loss and linked-storage restrictions. Because the constructed events have no calibrated occurrence probabilities, that layer uses a deterministic energy budget, not artificial probability weights. Three specific contributions follow.
 
-(1) **Member-level service formulation.** We distinguish the minimum pooled risk from the minimum worst-member risk over the same physical recourse set and calibrate outage-conditioned CVaR to its unconditional counterpart. In the historical test, ten pooled-feasible but member-infeasible days are removed by selecting two planning dates using the physical test, at a 0.54% increase in the benchmark objective relative to the net-demand control.
+(1) **Spatial critical-load service formulation.** We assign a fixed total allowance to areas according to their reference critical loads and relative priorities, and distinguish the minimum pooled risk from the minimum worst-member risk over the same physical recourse set and calibrate outage-conditioned CVaR to its unconditional counterpart. In the historical test, ten pooled-feasible but member-infeasible days are removed by selecting two planning dates using the physical test, at a 0.54% increase in the benchmark objective relative to the net-demand control. The four-policy comparison then separates date selection from service allocation.
 
-(2) **Energy-balance screening within C&CG.** A contiguous-interval deficit over a member subset gives a necessary capacity inequality; a certified violation selects a full recourse block. With 358 candidates, the number of added blocks decreases from 27 to two and exact solves from 1,222 to 358 relative to chronological C&CG, compared with five blocks and 391 solves under prespecified ranking. The procedure maintains the full-set exact stopping condition.
+(2) **Energy-balance screening within C&CG.** A contiguous-interval deficit over a member subset, normalized by its combined service allowance, gives a necessary capacity inequality; a certified violation selects a full recourse block. With 358 candidates, the number of added blocks decreases from 27 to two and exact solves from 1,222 to 358 relative to chronological C&CG, compared with five blocks and 391 solves under prespecified ranking. The procedure maintains the full-set exact stopping condition.
 
 (3) **Voltage-constrained investment with temporal refinement.** A 123-node feeder-derived model couples investment with 72-hour linked storage, P/Q balance, voltage bounds and losses. The two event blocks selected at three-hour resolution also suffice for hourly investment, which removes a thermal infeasibility masked by aggregation at an annual objective increase of USD 65.60. The matched hourly pooled/member comparison establishes the effect of localized service constraints on investment and deliverability; controlled hourly storage replays distinguish the benefit of carryover across midnight.
 
-![Figure 1](v9_assets/Figure_01.png)
+![Figure 1](v10_assets/Figure_01.png)
 
-Fig. 1. Two-tier member-level resilience planning and verification (schematic). (a) Prescribed outage probabilities and historical daily recourse; (b) constructed consecutive events with zone energy budgets and voltage-constrained dispatch. The tiers test the same local-service question using different scenario interpretations; they are not a joint bi-level optimization.
+Fig. 1. Critical-load protection and the two model scales. (a) Hypothetical essential-service areas with interrupted electricity delivery; (b) deterministic normalized ENS geometry illustrating a pooled pass and simultaneous local failure; (c) original anchor-day aggregate critical demand and renewable availability in the daily tier; (d) original IEEE 123-node balanced-equivalent feeder topology, with colour-coded zones and square hub markers (schematic tree embedding). The two model scales address the same local-service question under different scenario interpretations.
 
 Section 2 develops the outage-conditioned service measures. Section 3 describes the capacity and dispatch model and its operating assumptions. Section 4 derives the energy-balance screening inequalities and the recourse-block algorithm. Section 5 specifies data, scenario design, baselines and evaluation metrics. Sections 6 and 7 present and interpret the results, including sensitivity to fuel and storage assumptions; Section 8 concludes.
 
@@ -125,6 +125,27 @@ A_{d}(K) = \min_{x \in X_{d}(K)}R_{\alpha}\left( \sum_{i}U_{i}(x);w \right) \tag
 $$
 
 Equation (5) implies that M ≤ ε/n entails A ≤ ε; for the reference n = 3. When A ≤ ε and M \> ε/n, a dispatch can satisfy the pooled budget, but every dispatch violates at least one member budget. Both minima are infinite if the recourse set is empty.
+
+### 2.3. Service allowances for areas of different priority
+
+The equal-budget case makes it possible to isolate the effect of member-level service constraints. In a regional network, however, an area containing an essential facility may require a stricter service standard per unit of critical demand than other areas. Let $P_i^c>0$ be a fixed reference value of critical electrical load and $\gamma_i>0$ a relative loss allowance multiplier, with smaller $\gamma_i$ indicating a stricter standard. A fixed total allowance can be distributed as
+
+$$
+\varepsilon_i=\varepsilon\frac{\gamma_iP_i^c}{\sum_j\gamma_j P_j^c}.
+\tag{6c}
+$$
+
+Thus $\varepsilon_i/P_i^c$ is proportional to $\gamma_i$. The allocation depends on the reference load and the stated service standard, not on the installed capacities. The equal and load-proportional allocations isolate the roles of critical-load scale and priority.
+
+For unequal positive budgets, retain the physical recourse set and define the normalized joint risk
+
+$$
+\widehat M_d(K;\boldsymbol\varepsilon)=\min_{x\in X_d(K)}\max_i\frac{R_\alpha(U_i(x);w)}{\varepsilon_i},\qquad
+\widehat A_d(K)=A_d(K)/\varepsilon .
+\tag{6d}
+$$
+
+By Eq. (5), for every common feasible dispatch, its pooled risk divided by the total allowance is bounded above by its largest local risk-to-allowance ratio. Taking the respective minima gives $\widehat A_d\le\widehat M_d$. We define a masked local service failure by $\widehat A_d\le1<\widehat M_d$. This is a conflict between service obligations, not an inference from any particular pooled dispatch. If physical recourse is empty, both quantities are infinite and the event is classified as physically infeasible. For the deterministic feeder events, the same argument applies directly to sums of critical ENS.
 
 ## 3. Capacity and dispatch model
 
@@ -241,6 +262,19 @@ $$
 Proposition 2 (necessary interval condition). The daily lower bound B in Eq. (22) cannot exceed the minimum feasible worst-member risk M in Eq. (6a).
 
 **Proof.** For any feasible dispatch, critical demand served in the interval cannot exceed available local electricity, net storage output and boundary imports after mandatory heating electricity is deducted. Equations (20) and (21) each bound the subset\'s unserved energy from below. Nonnegative losses outside the interval preserve the inequalities for daily energy. Thus the sum of individual losses dominates Z scenario by scenario. Monotonicity and subadditivity bound the CVaR of Z by the sum of member CVaRs. Dividing by subset size bounds the result by the largest member CVaR for this dispatch. Taking the maximum over subsets and then the minimum over feasible dispatches proves the claim.
+
+For unequal allowances, use the original scenario-wise subset deficit $Z_{As}$ in Eq. (22), but normalize its CVaR by the combined allowance of the affected subset:
+
+$$
+\widehat B_d(K;\boldsymbol\varepsilon)
+=\max_{A\ne\varnothing}\frac{R_\alpha(Z_A;w)}{\sum_{i\in A}\varepsilon_i}.
+\tag{22a}
+$$
+
+By the pointwise energy bound, CVaR monotonicity and subadditivity,
+$R_\alpha(Z_A;w)\le \sum_{i\in A}R_\alpha(U_i;w)
+\le (\sum_{i\in A}\varepsilon_i)\max_i R_\alpha(U_i;w)/\varepsilon_i$.
+Taking the maximum over subsets and the minimum over the common recourse proves $\widehat B_d\le\widehat M_d$. A value above one selects a certified violating block; a passing test proceeds to exact separation. The same generalization applies to the deterministic feeder work, with the combined allowance of the zones intersecting the tested bus subset. With equal allowances this is the original bound in normalized units. In the pooled-only control the whole-system deficit is the relevant necessary test. The restricted-master and finite-set termination arguments are unchanged.
 
 ### 4.2. Date selection and stopping rule
 
@@ -377,6 +411,14 @@ We report the minimum pooled risk (A), minimum worst-member risk (M), the number
 The feeder experiments use the same 100 candidate indices, normal-operation cost block and capacity bounds for the ranked and energy-balance-guided methods. A second matched investment comparison replaces the eight zone constraints, each allowing 0.72 h times rated zone load, with their sum as a single feeder-wide ENS budget. All other constraints and costs are preserved. The pooled-only problem is solved by ranked C&CG with a complete exact feasibility pass. The installed pooled and member-level portfolios are then audited on all 100 events by minimizing the maximum ratio of zone ENS to its own budget within the exact three-hour dispatch model. A ratio above one certifies that no common dispatch can meet every zone budget. The comparison isolates the effect of local requirements under the same topology and uncertainty set, independently of screening order. For both designs we keep the 100-event investment set fixed; these are in-sample service certificates rather than a separate probabilistic test.
 
 The 1,000-event audit uses the earlier active-power pilot portfolio and a different physical model, and is reported as a separate diagnostic. The voltage-constrained audit of four fixed portfolios instead uses the 100-event sample and the three-hour discretization. Capture rate is the number of analytically rejected infeasible events divided by the number identified by exact dispatch, and is undefined for an entirely feasible portfolio. The controlled storage sweep is hourly and holds the non-storage rating prescription fixed while changing the battery rating and intermediate SOC constraints. These distinct experiments measure algorithmic screening, service allocation, chronology and investment sensitivity without conflating their denominators.
+
+### 5.6. Controlled comparison of service allocations
+
+Four planning policies have the same total critical energy allowance: P, one pooled limit; E, equal member budgets; L, budgets proportional to reference critical demand; and G, the graded allocation in Eq. (6c). For the three-member daily network, the reference critical power is 60% of the maximum observed load of each member in the training window. For the feeder it is 60% of the published zone spot-load rating, consistent with the critical-load fraction. The assigned relative allowance multipliers are 0.50, 0.75 and 1.00 in high, intermediate and standard-priority areas, respectively, repeating in the original hub-placement order in the eight-zone feeder. This is a prescribed hypothetical priority assignment, not facility-specific reliability data. No grades are chosen according to observed budget violations.
+
+The daily planning problems use the original benchmark objective, anchor-day constraints and 358 non-anchor candidates. Each policy is optimized and independently checked on all 359 training dates including the anchor. All four portfolios are replayed on the original 302 later dates with the same common G allowances and pooled criterion. When the exact common minimax ratio is no larger than one, pooled feasibility follows from Eq. (5); otherwise a separate pooled optimization determines whether the shortfall is masked. The risk of each zone in the same minimax dispatch is recorded in absolute energy units; the distribution of individual risks can vary among dispatches attaining the same minimax value. The ranked and energy-balance guided methods also solve the same daily G problem with the same prespecified rank used in exact separation.
+
+The feeder comparison reuses the certified hourly pooled (P) and load-proportional (L) designs of Section 6.7. E and G use the same hourly model, economic block, capacity limits and 100-event pool. Both begin with the same two event identities used previously; additional blocks are inserted if a native budget check fails. Each design is certified against its own service requirements and reevaluated over all 100 events with the common G allowances. This comparison isolates service allocation rather than cold-start algorithm speed.
 
 ## 6. Results and analysis
 
@@ -563,7 +605,33 @@ Figure 13(d) also shows the earlier representative-day annual-cost sensitivity (
 
 Fig. 13. Existing capacity and service sensitivities, regrouped from the daily results and supplementary analyses. (a) Battery charge and installed CHP/battery rating; (b) maximum M evaluated under each listed confidence level; (c) gas availability and violation counts; (d) legacy CNY representative-day investment sensitivity to CAPEX. Panels have distinct units and economic interpretations.
 
+### 6.9. From collective adequacy to priority-based service
+
+In Sections 6.9–6.10, P/E/L/G denote service-budget policies rather than the earlier historical portfolio identifiers. The four policies give similar objective values but different service commitments. Compared with P (298.5067 CU), G costs 300.4209 CU, a 0.641% increase. The largest expenditure is E (300.4590 CU); L costs 300.4279 CU. Neither E nor L is a relaxation of G: tightening the standard of one area while redistributing the fixed allowance to others can change which resource becomes binding. This is evident in Fig. 14(a): an equal absolute allowance gives the small member 1 the most permissive standard per unit of reference critical load, while the graded allocation reverses this ordering.
+
+In the training window, all four portfolios satisfy their native requirements. Under the common graded criterion, P, E, L and G have 7, 4, 3 and 0 masked local failures, respectively. In the independent window, the corresponding counts are 8, 0, 0 and 0. All four have one pooled failure, the previously identified exceptional observation on 7 July 2020. Hence the independent-window frequency improvement arises from imposing local requirements; the graded policy additionally specifies their relative stringency. G does not establish a lower worst normalized risk than E: the maximum independent ratio is 4.518 for G and 4.245 for E. The distinction between ordinary local conflicts and physically difficult tail events remains important.
+
+The common minimax dispatches provide a second view of severity. The mean CVaR of the high-priority member (member 1) over the 302 test dates is 12.13, 7.02, 4.53 and 3.28 Wh for P, E, L and G, respectively. For this set of dispatches, the change from L to G is 27.6%. The risk is recorded in absolute energy units, not a changed denominator. The reduction corresponds to a different allocation of capacity: member 1's battery increases from 0.901 to 1.098 kWh and its CHP fuel-input rating from 12.658 to 12.769 kW. G places more electrical storage near the high-priority load while relaxing the per-unit allowance of member 3. The mean risks describe the common minimax dispatch returned by the solver, while the violation counts and optimum ratios are independent of dispatch ties.
+
+For the graded 358-candidate planning problem, the energy-balance variant selects 3 blocks and performs 355 exact separation calls, versus 5 and 376 for ranked C&CG. Both reach 300.4209 CU. These counts exclude enforced blocks in the terminating pass; elapsed times are not compared with the earlier separately repeated timing experiments.
+
+![Figure 14](v10_assets/Figure_14.png)
+
+Fig. 14. Matched service policy comparison in the three-member system. (a) Per-unit-reference-demand allowances, (b) investment objective above the pooled optimum, (c) masked failures under common graded allowances, (d) mean member CVaR of the common minimax dispatch on the 302 independent dates. P: pooled; E: equal; L: load-proportional; G: graded. Training includes the anchor (359 dates).
+
+### 6.10. Priority allocations in the hourly feeder
+
+All four hourly investment designs meet their native constraints over the same 100 constructed events. The annual objectives of P, E, L and G are USD 2,829,001.60, 2,829,691.21, 2,829,102.44 and 2,829,187.14, respectively. The G portfolio increases the objective above the pooled optimum by USD 185.54/yr (0.00656%). The number of budget failures when all designs are tested under the same G standard is 1, 2, 1 and 0, respectively. Since each design satisfies its native budget and the budget totals coincide, every event for every design satisfies the collective standard. Any common graded failure is therefore a masked local failure. The graded design costs USD 504.07/yr less than the equal-budget design yet meets the prescribed local standard in both events that fail under E. This difference illustrates why identical absolute allowances are not inherently more protective of small essential-service zones.
+
+The important areas in this constructed assignment are zones 1, 4 and 7. The corresponding changes in CHP fuel-input ratings from L to G are +47.83, +7.91, +18.77 kW (Fig. 15). The comparison traces the effect of local service standards to the location of dispatchable capacity rather than an aggregate supply increase alone. Equal absolute allowances imply very different service obligations per unit of zone load. Normalizing by reference critical demand separates this load-size effect from the relative priority effect. This is why the investment objective and failure counts have to be interpreted together with the allocation of allowances. Event 19, the limiting 36-hour type-3 interruption in the earlier pooled/member comparison, illustrates the physical implications. For the four installed portfolios, a lexicographic redispatch first minimizes the maximum G budget ratio, then minimizes total critical ENS at that optimum (within a numerical tolerance of 1e-7). The optimal ratios are 1.191, 3.200, 1.320 and 1.000. Zone 4, a small high-priority zone, has only 98.17 kWh of graded allowance; its ENS is 116.96, 314.10, 129.60 and 98.17 kWh across P, E, L and G. An equal absolute allowance of 314.10 kWh permits much greater loss in this area. The G design reduces its loss while other zones can use their respective allowances; the cumulative trajectory shows when the shortfall develops (Fig. 15e–f). This diagnostic measures a common dispatch, not an independent optimization for each zone. The event pool contains deterministic stress trajectories under the declared priority assignment and economic model.
+
+![Figure 15](v10_assets/Figure_15.png)
+
+Fig. 15. Eight-zone hourly feeder comparison of service allocations. (a) Local service allowances normalized by zone reference critical demand, (b) CHP input rating changes relative to pooled investment, (c) annual objective premium relative to P, (d) exact count of failed events under the common graded standard, (e) high-priority zones' ENS and graded allowances in event 19, (f) zone 4 cumulative ENS during that event, from lexicographic common minimax/total-ENS redispatch. Each policy is certified on its own 100-event investment set before the common-budget replay.
+
 ## 7. Discussion
+
+The graded-budget comparison distinguishes the allocation of a fixed total service target from its overall stringency. Equal absolute limits can favor smaller service areas when assessed per unit of their critical demand; load-proportional budgets remove this scale difference, and priority multipliers introduce an explicit service distinction. The additional daily results indicate that local allocation affects the risk experienced by high-priority areas and the placement of conversion and storage capacity even when independent-window violation counts coincide. Service frequency, tail severity and capital location are therefore complementary planning outcomes.
 
 ### 7.1. Spatial service and the selection of planning periods
 
@@ -593,7 +661,7 @@ The daily risk model uses regional observations, constructed member heat profile
 
 This work examines capacity planning when the service of each member must be achieved by a common feasible dispatch. Its main conclusions are as follows.
 
-(1) Aggregate and member-level service have distinct implications for capacity location. Selecting two history-based scarcity dates, rather than two dates ranked by aggregate stressed net demand, removes ten additional local failures in the 302-day retrospective test at an increase of 0.54% in the benchmark objective. The matched feeder comparison likewise distinguishes pooled feasibility from member feasibility: the pooled-only investment fails the joint zone standard in 1 of 100 events, whereas the member-level investment satisfies all 100, at an annual objective increase of USD 120.
+(1) Aggregate and member-level service have distinct implications for capacity location. Selecting two history-based scarcity dates, rather than two dates ranked by aggregate stressed net demand, removes ten additional local failures in the 302-day retrospective test at an increase of 0.54% in the benchmark objective. The matched three-hour feeder comparison likewise distinguishes pooled feasibility from member feasibility: the pooled-only investment fails the joint zone standard in 1 of 100 events, whereas the member-level investment satisfies all 100, at an annual objective increase of USD 120.
 
 (2) Energy-balance screening supplies valid candidate-block separation within C&CG. In the 358-date case, two blocks suffice instead of 27 under chronological generation, and 358 exact checks replace 1,222; the corresponding comparison with ranked generation is two versus five blocks and 358 versus 391 checks. Exact recourse is retained for every unenforced candidate at termination.
 
@@ -601,15 +669,15 @@ This work examines capacity planning when the service of each member must be ach
 
 (4) Linked storage states allow assets to bridge an extended interruption: in the controlled 36-hour event, the 4 kWh/kW portfolio's critical ENS decreases from 11.38 to 5.18 MWh when midnight checkpoints are removed. The fuel and battery-cost sensitivities demonstrate that both emergency availability and the assumed economics affect the selected capacity.
 
+(5) A fixed-total graded allowance produces a 0.641% increase in the daily objective over pooled planning and eliminates eight masked failures in the independent test, as do the other local policies. Relative to load-proportional planning, the high-priority member's mean CVaR in the common minimax dispatch falls by 27.6%. At hourly feeder scale the graded optimum passes all 100 events; relative to pooled investment the annual increment is USD 185.54, and its common graded failure count decreases from 1 to zero.
+
 Further work should integrate site-specific event and fuel models, phase-resolved feeder operation, and stronger network-aware necessary conditions with multiyear operating economics.
 
 ### Data and code availability
 
-The replication archive contains the reference and feeder models, candidate indices, repeated benchmarks, exact and analytical separation scripts, optimized portfolios, multi-portfolio audits, complete hourly rechecks and hourly investment experiments, hourly storage experiments and editable figures. Supplementary Material gives the dual-cut derivation, earlier full-scan and economic comparisons and additional stress tests.
+The replication archive contains the reference and feeder models, candidate indices, repeated benchmarks, exact and analytical separation scripts, optimized portfolios, multi-portfolio audits, complete hourly rechecks and hourly investment experiments, hourly storage experiments and editable figures, including the 359-date and 302-date graded policy audits and matched hourly feeder records. Supplementary Material gives the dual-cut derivation, earlier full-scan and economic comparisons and additional stress tests.
 
-### Declaration of generative AI assistance
 
-Generative AI assisted with language editing, figure preparation, computational implementation and execution. The associated scripts, raw outputs and source data are supplied for independent verification. The author is responsible for reviewing the model, results and manuscript and for the disclosure required by the target journal.
 
 ## References
 
