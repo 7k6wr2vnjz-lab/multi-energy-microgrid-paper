@@ -581,3 +581,41 @@ The spatial investment response explains this difference. From PROP to GRAD, mem
 ![Figure S21](v9_assets/Figure_04.png)
 
 Fig. S21. Anchor-day electrical profiles (a) and pooled risk under the three risk standards (b); gray shading marks the six-hour compound outage.
+
+
+## S21. Conditional local-loss valuation in event 19
+
+The underlying archived lexicographic common-minimax/total-ENS redispatch gives the following zone-4 losses; the objective values are annual model proxies. Graded allowance: 98.16690179 kWh. The event has no estimated annual occurrence frequency.
+
+| Policy | Annual objective (USD/yr) | Zone 4 ENS (kWh) | Optimal common ratio |
+|:---|---:|---:|---:|
+| POOL | 2829001.603579 | 116.95752708 | 1.19141508 |
+| EQ | 2829691.212822 | 314.10000000 | 3.19965278 |
+| PROP | 2829102.441738 | 129.60000001 | 1.32020057 |
+| GRAD | 2829187.142429 | 98.16690179 | 1.00000000 |
+
+The POOL–GRAD zone-loss difference is 18.79062529 kWh; the GRAD–POOL annual objective difference is USD 185.53885006. For an assumed event repetition frequency f and an incremental value v (USD/kWh) assigned to this zone-specific loss, the conditional annual value is f × v × 18.79062529 USD. The break-even v at f = 1 is USD 9.8740/kWh. This is not a dual variable, a measured VOLL or a welfare appraisal. In particular, individual-zone losses may change in either direction and the common-minimax redispatch is not the independently minimized pooled-risk schedule. The annual objective itself is a modeled proxy and possible valuation overlap must be checked.
+
+| Illustrative v (USD/kWh) | Conditional avoided zone loss value (USD/event) |
+|---:|---:|
+| 1 | 18.79 |
+| 5 | 93.95 |
+| 10 | 187.91 |
+| 20 | 375.81 |
+
+## S22. Five-way archived decomposition comparison (24 dates)
+
+The original single-run records use the same candidate set, objective and service requirement within each network. Exact separator calls are compared here; wall times remain in the archived logs and are not used as a controlled speed comparison. The later repeated three-method timings remain in the manuscript. A dual method does not introduce full recourse blocks.
+
+| Members/topology | Configuration | Exact separator calls | Full recourse blocks | Objective (CU) | Audited maximum M (kWh) |
+|:---|:---|---:|---:|---:|---:|
+| 3/complete | Dual Benders | 341 | — | 299.096169 | 0.666666667 |
+| 3/complete | Analytical + dual | 74 | — | 299.096169 | 0.666666667 |
+| 3/complete | Chronological C&CG | 42 | 5 | 299.096169 | 0.666666667 |
+| 3/complete | Ranked C&CG | 30 | 2 | 299.096169 | 0.666666667 |
+| 3/complete | Energy-balance-guided C&CG | 24 | 2 | 299.096169 | 0.666666667 |
+| 5/radial | Dual Benders | 607 | — | 476.018220 | 0.666666667 |
+| 5/radial | Analytical + dual | 229 | — | 476.018220 | 0.666666667 |
+| 5/radial | Chronological C&CG | 36 | 4 | 476.018220 | 0.666666667 |
+| 5/radial | Ranked C&CG | 25 | 1 | 476.018220 | 0.666666667 |
+| 5/radial | Energy-balance-guided C&CG | 24 | 1 | 476.018220 | 0.666666667 |
