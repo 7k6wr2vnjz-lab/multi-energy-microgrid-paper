@@ -1,14 +1,23 @@
-# Supplementary material: Resilience planning for critical-service areas in interconnected multi-energy microgrids
+# Supplementary material
 
-Yuankai Zhang
+**When system-wide resilience targets mask local shortfalls in multi-energy microgrids**
 
-School of Engineering Science, University of Chinese Academy of Sciences, Beijing, China
+Yuankai Zhang · School of Engineering Science, University of Chinese Academy of Sciences
 
-**Version note.** Sections S1–S14 retain the earlier raw-data analyses and archival labels for traceability. The quality-controlled 302-date replay and new numerical experiments are reported in S15–S18 below and supersede raw-data replay counts in the main manuscript. Training data were unchanged.
+## Guide to the analyses
 
-This supplement provides the dual-cut formulation, original daily reference ablations (including legacy full-scan, CNY representative-day economics, battery price and seasonal stress tests), and the previous 1,000-event active-power audit. Vars, objectives and scenario assumptions follow the explicitly labeled reference model; equation, figure and table identifiers of preserved V5 material are archival identifiers, not main-paper cross-references.
+| Question | Evidence | Scope |
+|:---|:---|:---|
+| Can redispatch meet every local limit? | S10–S15, S19–S20 | Historical portfolios, matched policies and the corrected 302-day test |
+| How sensitive are the results to priority and the total allowance? | S15, S23, S27 | Probability weights, nine priority assignments and five total allowances |
+| What do the economic differences measure? | S16, S21, S24, S28–S29 | Solver precision, conditional valuation, substitution and annual costing |
+| Does the same investment withstand other disturbances? | S12–S14, S18, S25, S30 | Independent dispatch checks, duration and balanced AC replay |
+| What does screening save? | S17, S22, S26 | Direct solution, decomposition controls and enlarged networks |
+| Which comparisons use earlier assumptions? | S1–S9 | Archived ablations, representative-day costs and the active-power pilot |
 
-Supporting analyses and reproducibility
+**Reading the records.** S1–S14 preserve the original data series and historical model settings for traceability. Use S15 for corrected counts wherever the July 2020 observation affects the daily replay. The fitting window is unchanged. In the archived sections, equation numbers, literature references, table labels and file names belong to the original analyses. The reference list at the end belongs to these sections. The main article has its own numbered bibliography. The three-member objective is in cost units (CU). The feeder objectives are annual US dollar benchmarks.
+
+**File keys.** In the matched feeder records, P, E, L and G denote POOL, EQ, PROP and GRAD. These keys are local to the policy files. The historical designs in Tables 3 and 4 of the article have their own definitions in S10. The archive includes a file map and a script for checking the numerical summaries.
 
 ## S1. Alternative dual separation and historical comparisons
 
@@ -36,7 +45,7 @@ A full block introduces the entire recourse polyhedron. The explicit interval fa
 
 With exact master solution and a finite candidate set, the block variant terminates after at most one addition per candidate; a date already enforced cannot be certified infeasible at a feasible master solution. A final exact separation of all unenforced dates is necessary and sufficient for finite-set feasibility, and the feasible master incumbent attains the restricted-master lower bound. For the dual variant, each exact or analytical cut preserves the feasible projection; an independently verified feasible incumbent attaining the master lower bound supplies the same certificate within numerical tolerances. We make no claim that the analytical rule universally reduces iterations, that its facets dominate all dual cuts, or that finite-sample feasibility certifies real-world reliability.
 
-### S2. Legacy network scaling and reference economic assumptions
+## S2. Legacy network scaling and reference economic assumptions
 
 We construct 5-, 10- and 20-member networks with ring and balanced binary-tree (radial) topologies, each with a 4 kW tie rating. The three original regional electricity/renewable templates and synthetic heat profiles are repeated cyclically; for member i, demand and heat are multiplied by 1 + 0.08 sin(1.7i) and renewables by 1 + 0.12 cos(1.3i). The grid limit is 20 kW/member; equipment ratings and scenario multipliers otherwise remain unchanged. The constructed networks test computational scaling and diversity of connectivity, not independent observations of larger physical IES sites.
 
@@ -70,7 +79,7 @@ The annual-base design uses the four reference outage scenarios. For the annual-
 
 All three fixed portfolios (original Y, annual-base and annual-extended) are evaluated under identical seasonal heat and three scenario stresses: baseline, extended and extended plus 20% derating of gas input ratings during outage hours. We use 302 chronologically subsequent complete days (2019--2020) and a separate 68-day January--March 2015 hindcast drawn from the OPSD release, applying the original reference scaling factors without refitting. The 2015 Germany series represents DE rather than the later DE--LU bidding zone, so differences include coverage and energy-system changes; it is a non-overlapping seasonal hindcast, not a complete independent year. The constructed heat seasonality, location expansion and scenario probabilities represent designed stress tests, not estimated outage frequencies or observed thermal demand.
 
-### S3. Historical full-scan screening ablation
+## S3. Historical full-scan screening ablation
 
 The coupled lower bound identifies the majority of failures in the original daily reference case, but its exceptions are informative. It detects all 13 failing October dates for the electricity-only-priced design E; nevertheless the design H that relies on the coupled bound alone still violates three October dates. On the chronological test, the coupled screen detects 102 of design F's 103 infeasible days (Fig. 4). For 18 December 2019, the relaxed value is 0.6423 kWh while the exact dispatch value is 0.9100 kWh. The difference arises because the interval relaxation permits the most favorable allowable starting state and boundary supply simultaneously, whereas dispatch must maintain a physically consistent time series. This example motivates the complete check at termination instead of treating a passing screening result as proof of resilience.
 
@@ -83,7 +92,7 @@ The October and year cases insert two dates and attain the same final objective 
 | October | 90            |               30 |              2 |            282.3076 |
 | Year    | 1,074         |              358 |              2 |            300.4590 |
 
-### S4. Battery sensitivity and chronological preparation
+## S4. Battery sensitivity and chronological preparation
 
 The reference battery price sensitivity exposes substitution between stored energy and dispatchable fuel. When the daily battery charge coefficient falls to 0.50 CNY/kWh, design L installs 115.198 kWh, close to its combined cap; raising that coefficient to 2.00 CNY/kWh nearly eliminates the store (0.080 kWh). Both designs select the same two dates, so this dramatic capacity shift is attributable to the imposed economics rather than a different stress set. Battery aging, depth of discharge and replacement costs \[49\] are therefore essential when translating daily capacity charges into life-cycle investment assumptions.
 
@@ -105,7 +114,7 @@ Fig. 7. Discrepant French load observation and RTE reference (a); pre-outage sta
 
 Battery charges are in CNY/kWh and CHP ratings are in kW of fuel input. Each row evaluates M at its own confidence level.
 
-### S5. Legacy full-scan network-scale ablation
+## S5. Legacy full-scan network-scale ablation
 
 Screening achieves the same objective as the complete-scan comparator for all six matched experiments (Table 8). The screening variant requires 24 complete date checks at each size/topology, instead of 48 or 72 (a reduction of 50--66.7%), with the complete scan retained at termination. Final screened master dimensions reach 96,880 variables and 102,100 constraints for the 20-member ring (96,568 and 102,100 for the radial tree), before presolve.
 
@@ -128,7 +137,7 @@ The six legacy complete-scan ablations record 17.5--34.8% elapsed-time reduction
 
 Fig. 8. Constructed ring and radial topologies, matched elapsed time, minimax-call counts and process peak memory for 5, 10 and 20 members. All comparisons retain the final complete scan.
 
-### S6. Original CNY representative-day investment scenario
+## S6. Original CNY representative-day investment scenario
 
 In the illustrative annual-cost experiment, extending the outage set shifts the optimal portfolio toward dispatchable CHP rather than battery energy. The optimized CHP input rises from 50.27 to 54.69 kW, battery capacity falls from 9.41 to 6.50 kWh and thermal storage rises from 9.43 to 10.55 kWh. The mechanism is the greater energy and spatial duration of stressed outages: recovered heat and sustained generation complement local thermal flexibility when short-duration electrical storage alone cannot span the interruption. The cost proxy increases by 1.51% (124,787 to 126,665 CNY/year), largely from annualized equipment costs. Figure 9 distinguishes site-level investment from operation; this previous illustrative economy is retained as a sensitivity reference, not a claim about actual procurement cost.
 
@@ -159,7 +168,7 @@ Each portfolio passes all 359 historical feasibility checks; the common operatin
 
 The ±25% investment-price sensitivity shifts the annual objective from 115,686 to 137,530 CNY/year and changes the storage allocation appreciably (battery 9.90 to 5.33 kWh; thermal storage 13.78 to 7.04 kWh). A portfolio with higher conversion capacity and less storage remains optimal at the high-price setting under the prescribed linear cost model. This indicates why the cost assumptions should be documented and sensitivity evaluated, rather than treating a single assumed cost vector as empirically representative.
 
-### S7. Additional seasonal, longer-outage and 2015 stress tests
+## S7. Additional seasonal, longer-outage and 2015 stress tests
 
 The effect of thermal demand variation is visible even before adding outage diversity. Applying constructed seasonal heating increases original Y's reference test failures from one to 17, reflecting competing electric heating demand. Reoptimizing with seasonal heat gives one base-distribution violation; extending the prescribed stress set reduces violation frequency from 25 to one on the 302 subsequent days, and from 21 to eight over the non-overlapping 68-day 2015 hindcast (Table 11 and Fig. 10). These within-distribution comparisons show how the set of binding service constraints changes the resulting portfolio; they are not a statistical guarantee about future events.
 
@@ -182,7 +191,7 @@ Frequency and severity describe complementary outcomes. In the chronological ext
 
 Fig. 10. Matched seasonal-heat risk replays for the chronological and non-overlapping 2015 windows; counts and risk magnitude are assessed against the same member budget. Gas80 denotes 80% rating during outage hours.
 
-### S8. Supplementary exact-cut comparison
+## S8. Supplementary exact-cut comparison
 
 Table S1. Exact dual-separation diagnostics (24 dates; time omitted).
 
@@ -197,7 +206,7 @@ Table S1. Exact dual-separation diagnostics (24 dates; time omitted).
 | 5/radial   | multicut          | 1184        | 56         | 476.018220              |
 | 5/radial   | interval_multicut | 1152        | 64         | 476.018220              |
 
-### S9. Archived 1,000-event active-power audit
+## S9. Archived 1,000-event active-power audit
 
 Of 1,000 fixed-portfolio constructed events, exact active-power recourse identified 41 infeasible events. The pooled necessary bound detected 15 and the enhanced zone/connected-component/thermal bound identified 36 (26 versus five misses). No exact-feasible event can violate a valid necessary condition; the empirical information is detection coverage. The joint 100-event voltage-constrained investments and four-portfolio audit are reported in the main manuscript. An hourly network sensitivity without the documented regulator and capacitor controls produces 17.957 MWh critical ENS at every prescribed battery size in the 36-hour joint event. This case isolates voltage delivery constraints: with the published voltage-control equipment represented, the paired battery-size sweep reveals the separate effect of chronological energy. The no-control case is an equipment-removal sensitivity, not the network model used for the main investment comparison.
 
@@ -323,111 +332,6 @@ Event 19 is the previously limiting type-3 outage. A common dispatch first minim
 
 The V10 reproduction directory includes the four full daily audits (each 661 records), four hourly candidate-set audits (each 100 records), individual capacity plans, stagewise diagnostics, the source-based computation scripts, and a machine-readable verified summary. The original V9 model and data remain unchanged. Run the verification script after extracting the source package to recalculate the results and assert native feasibility, common failure counts and agreement of the two graded daily optima.
 
-## References
-
-\[1\] Panteli M, Mancarella POOL. Influence of extreme weather and climate change on the resilience of power systems: Impacts and possible mitigation strategies. Electric Power Systems Research 2015;127:259--270. https://doi.org/10.1016/j.epsr.2015.06.012
-
-\[2\] Panteli M, Mancarella POOL, Trakas DN, Kyriakides EQ, Hatziargyriou N. Metrics and quantification of operational and infrastructure resilience in power systems. IEEE Transactions on Power Systems 2017. https://doi.org/10.1109/TPWRS.2017.2664141
-
-\[3\] Li Z, Shahidehpour M, Aminifar F, Alabdulwahab A, Al-Turki Y. Networked microgrids for enhancing the power system resilience. Proceedings of the IEEE 2017;105(7). https://doi.org/10.1109/JPROC.2017.2685558
-
-\[4\] Hirsch A, Parag Y, Guerrero J. Microgrids: A review of technologies, key drivers, and outstanding issues. Renewable and Sustainable Energy Reviews 2018;90:402-411. https://doi.org/10.1016/j.rser.2018.03.040
-
-\[5\] Mashayekh S, Stadler M, Cardoso GRAD, Heleno M. A mixed integer linear programming approach for optimal DER portfolio, sizing, and placement in multi-energy microgrids. Applied Energy 2017;187:154-168. https://doi.org/10.1016/j.apenergy.2016.11.020
-
-\[6\] Mashayekh S, Stadler M, Cardoso GRAD, Heleno M, Madathil SC, Nagarajan H, Bent R, Mueller-Stoffels M, Lu X, Wang J. Security-Constrained Design of Isolated Multi-Energy Microgrids. IEEE Transactions on Power Systems 2018;33(3):2452-2462. https://doi.org/10.1109/tpwrs.2017.2748060
-
-\[7\] Wang Z, Hou H, Zhao B, Zhang PROP, Shi Y, Xie C. Risk-averse stochastic capacity planning and P2P trading collaborative optimization for multi-energy microgrids considering carbon emission limitations: An asymmetric Nash bargaining approach. Applied Energy 2024;357:122505. https://doi.org/10.1016/j.apenergy.2023.122505
-
-\[8\] Xu Z, Chen Y, Sang PROP, Qiu H, Wu Z, Ye H. Resilience-oriented planning for microgrid clusters considering P2P energy trading and extreme events. Applied Energy 2025;388:125560. https://doi.org/10.1016/j.apenergy.2025.125560
-
-\[9\] Li T, Guo X. Optimal hydrogen-assisted resilient schedule of networked multi-energy microgrids under flexible responsive load and risk analysis. Energy 2026;345:139938. https://doi.org/10.1016/j.energy.2026.139938
-
-\[10\] Ezzati F, Dong ZS, Lim GRAD, Jiao J. Resilient microgrid planning for socially vulnerable communities. Applied Energy 2026;410:127434. https://doi.org/10.1016/j.apenergy.2026.127434
-
-\[11\] Zhou Y, Zamzam AS, Bernstein A. Networked microgrid topology reconfiguration to promote fairness in proactive load shedding. Electric Power Systems Research 2026;253:112557. https://doi.org/10.1016/j.epsr.2025.112557
-
-\[12\] Shen F, Wu Q, Zhao J, Wei W, Hatziargyriou ND, Liu F. Distributed Risk-Limiting Load Restoration in Unbalanced Distribution Systems With Networked Microgrids. IEEE Transactions on Smart Grid 2020;11(6):4574-4586. https://doi.org/10.1109/tsg.2020.2995099
-
-\[13\] Gholami A, Shekari T, Grijalva S. Proactive Management of Microgrids for Resiliency Enhancement: An Adaptive Robust Approach. IEEE Transactions on Sustainable Energy 2019;10(1):470-480. https://doi.org/10.1109/tste.2017.2740433
-
-\[14\] Nelson J, Johnson NG, Fahy K, Hansen TA. Statistical development of microgrid resilience during islanding operations. Applied Energy 2020;279:115724. https://doi.org/10.1016/j.apenergy.2020.115724
-
-\[15\] Mokhtari A, Heydari Tafreshi AM. Operation of Microgrids Under Uncertainty With Critical Loads. IET Generation, Transmission & Distribution 2026;20(1):e70237. https://doi.org/10.1049/gtd2.70237
-
-\[16\] Cai S, Xie Y, Wu Q, Zhang M, Jin X, Xiang Z. Distributionally robust microgrid formation approach for service restoration under random contingency. IEEE Transactions on Smart Grid 2021;12:4926--4937. https://doi.org/10.1109/TSG.2021.3095485
-
-\[17\] Pecenak ZK, Stadler M, Mathiesen POOL, Fahy K, Kleissl J. Robust design of microgrids using a hybrid minimum investment optimization. Applied Energy 2020;276:115400. https://doi.org/10.1016/j.apenergy.2020.115400
-
-\[18\] Teichgraeber H, Küpper LE, Brandt AR. Designing reliable future energy systems by iteratively including extreme periods in time-series aggregation. Applied Energy 2021;304:117696. https://doi.org/10.1016/j.apenergy.2021.117696
-
-\[19\] Hilbers AP, Brayshaw DJ, Gandy A. Reducing climate risk in energy system planning: A posteriori time series aggregation for models with storage. Applied Energy 2023;334:120624. https://doi.org/10.1016/j.apenergy.2022.120624
-
-\[20\] Brown PR, Cole WJ, Mai T. An interregional optimization approach for time series aggregation in continent-scale electricity system models. Energy 2025;324:135830. https://doi.org/10.1016/j.energy.2025.135830
-
-\[21\] Teichgraeber H, Brandt AR. Clustering methods to find representative periods for the optimization of energy systems: An initial framework and comparison. Applied Energy 2019;239:1283--1293. https://doi.org/10.1016/j.apenergy.2019.02.012
-
-\[22\] Kotzur PROP, Markewitz POOL, Robinius M, Stolten D. Impact of different time series aggregation methods on optimal energy system design. Renewable Energy 2018;117:474--487. https://doi.org/10.1016/j.renene.2017.10.017
-
-\[23\] Kotzur PROP, Markewitz POOL, Robinius M, Stolten D. Time series aggregation for energy system design: Modeling seasonal storage. Applied Energy 2018;213:123--135. https://doi.org/10.1016/j.apenergy.2018.01.023
-
-\[24\] Benders JF. Partitioning procedures for solving mixed-variables programming problems. Numerische Mathematik 1962;4:238--252.
-
-\[25\] Geoffrion AM. Generalized Benders decomposition. Journal of Optimization Theory and Applications 1972;10:237--260. https://doi.org/10.1007/BF00941148
-
-\[26\] Rahmaniani R, Crainic TG, Gendreau M, Rei W. The Benders decomposition algorithm: A literature review. European Journal of Operational Research 2017;259:801--817. https://doi.org/10.1016/j.ejor.2016.12.005
-
-\[27\] Van Slyke RM, Wets R. PROP-shaped linear programs with applications to optimal control and stochastic programming. SIAM Journal on Applied Mathematics 1969;17:638--663. https://doi.org/10.1137/0117061
-
-\[28\] Birge JR, Louveaux FV. A multicut algorithm for two-stage stochastic linear programs. European Journal of Operational Research 1988;34:384--392. https://doi.org/10.1016/0377-2217(88)90159-2
-
-\[29\] Magnanti TL, Wong RT. Accelerating Benders decomposition: Algorithmic enhancement and model selection criteria. Operations Research 1981;29:464--484.
-
-\[30\] Hooker JN, Ottosson GRAD. Logic-based Benders decomposition. Mathematical Programming 2003;96:33--60. https://doi.org/10.1007/s10107-003-0375-9
-
-\[31\] Codato GRAD, Fischetti M. Combinatorial Benders' cuts for mixed-integer linear programming. Operations Research 2006. https://doi.org/10.1287/opre.1060.0286
-
-\[32\] Zeng B, Zhao PROP. Solving two-stage robust optimization problems using a column-and-constraint generation method. Operations Research Letters 2013;41:457--461. https://doi.org/10.1016/j.orl.2013.05.003
-
-\[33\] Masternak C, Meunier S, Brisset S, Reinbold V. Microgrid sizing and energy management using Benders decomposition algorithm. Sustainable Energy, Grids and Networks 2024;38:101314. https://doi.org/10.1016/j.segan.2024.101314
-
-\[34\] Pereira MVF, Pinto LMVG. Stochastic optimization of a multireservoir hydroelectric system: A decomposition approach. Water Resources Research 1985;21:779--792. https://doi.org/10.1029/WR021i006p00779
-
-\[35\] Constante-Flores GE, Conejo AJ. Security-constrained unit commitment: A decomposition approach embodying Kron reduction. European Journal of Operational Research 2024;319:427--441. https://doi.org/10.1016/j.ejor.2023.06.013
-
-\[36\] Jabr RA. Robust transmission network expansion planning with uncertain renewable generation and loads. IEEE Transactions on Power Systems 2013;28:4558--4567. https://doi.org/10.1109/TPWRS.2013.2267058
-
-\[37\] Rockafellar RT, Uryasev S. Optimization of conditional value-at-risk. The Journal of Risk 2000;2(3):21-41. https://doi.org/10.21314/jor.2000.038
-
-\[38\] Rockafellar R, Uryasev S. Conditional value-at-risk for general loss distributions. Journal of Banking & Finance 2002;26(7):1443-1471. https://doi.org/10.1016/s0378-4266(02)00271-6
-
-\[39\] Artzner POOL, Delbaen F, Eber J, Heath D. Coherent Measures of Risk. Mathematical Finance 1999;9(3):203-228. https://doi.org/10.1111/1467-9965.00068
-
-\[40\] Wiese F, Schlecht I, Bunke W, Gerbaulet C, Hirth PROP, Jahn M, Kunz F, Lorenz C, Mühlenpfordt J, Reimann J, Schill W. Open Power System Data -- Frictionless data for electricity system modelling. Applied Energy 2019;236:401-409. https://doi.org/10.1016/j.apenergy.2018.11.097
-
-\[41\] OPEN POWER SYSTEM DATA. Data package time series, version 2020-10-06. 2020. https://doi.org/10.25832/time_series/2020-10-06
-
-\[42\] Kersting WH. Radial distribution test feeders. IEEE Power Engineering Society Winter Meeting 2001;2:908--912. https://doi.org/10.1109/PESW.2001.916993
-
-\[43\] EPRI. OpenDSS examples, documentation and IEEE distribution test cases. https://opendss.epri.com/ExamplesDocsandTestCases.html (accessed 17 December 2026).
-
-\[44\] Mostafa HAAM. Zonal Energy Management and Optimization System (ZEMOS) for Smart Grid Applications. PhD thesis, University of Waterloo, 2014, Appendix B, Tables B.1--B.3. https://central.bac-lac.gc.ca/.item?app=Library&id=TC-OWTU-8634&oclc_number=892200163&op=pdf
-
-\[45\] US EPA. Catalog of CHP Technologies, Section 2: Reciprocating Internal Combustion Engines. 2017, reference 100-kW plant cost table. https://www.epa.gov/sites/default/files/2015-07/documents/catalog_of_chp_technologies.pdf
-
-\[46\] National Renewable Energy Laboratory (now National Laboratory of the Rockies). ATB 2024b: Commercial Battery Storage, Table 1. https://atb.nlr.gov/electricity/2024b/2023/commercial_battery_storage.
-
-\[47\] US Energy Information Administration. Electric Power Annual, Table 2.4: Average price of electricity to ultimate customers, 2024 commercial average. https://www.eia.gov/electricity/annual/table.php?t=epa_02_04.html
-
-\[48\] US Energy Information Administration. Natural Gas Summary: Average commercial price, 2024 US annual average. https://www.eia.gov/dnav/ng/ng_sum_lsum_a_epg0_pcs_dmcf_a.htm
-
-\[49\] Cardoso GRAD, Brouhard T, DeForest N, Wang D, Heleno M, Kotzur PROP. Battery aging in multi-energy microgrid design using mixed integer linear programming. Applied Energy 2018;231:1059-1069. https://doi.org/10.1016/j.apenergy.2018.09.185
-
-\[50\] RTE. Données éCO2mix nationales consolidées et définitives. Open Data Réseaux Énergies (ODRÉ). https://reseaux-energies-rte.opendatasoft.com/explore/dataset/eco2mix-national-cons-def/analyze/ (accessed 17 December 2026).
-
-\[51\] Hu Z, He C, Liu X, et al. A two-stage distributionally robust expansion planning model considering dual-fuel units and tie lines for resilience enhancement of integrated electricity and natural gas distribution systems. Proc CSEE 2025;45(20):8011--8023 (in Chinese). https://doi.org/10.13334/j.0258-8013.pcsee.240835
-
-
 ## S15. Load quality control, corrected replay and sensitivity
 
 A deterministic screen identifies a load value only if it exceeds twice both immediately adjacent (contiguous) hourly values. The single flagged record is member 3, 2020-07-07 17:00 UTC; the original record remains stored. Replacement by the neighboring arithmetic mean retains the day, without changing the historical investment window. Previously archived RTE comparisons are retained as a separate cross-source diagnostic, not used as the replacement value.
@@ -534,11 +438,11 @@ The daily counts in Fig. S19 give a second perspective on the distinction. The b
 
 These two effects are logically separate. Converting the confidence level changes which scenario probability mass contributes to the risk functional; imposing local budgets changes the admissible allocation of loss within those scenarios. Under the pooled metric, two units of lost energy can be distributed unevenly across the three members without violating the sum limit. The member-level constraint prevents that trade-off but allows ordinary load, imports and local equipment to be scheduled jointly. The relevant test is therefore whether any schedule satisfies all budgets together, not whether a chosen pooled-optimal schedule happens to satisfy them. A feasible pooled solution is a useful lower-cost benchmark, not a substitute for the local allocation test.
 
-The discrepancy on 18 December is instructive. The bound is formed by maximizing over intervals separately within each scenario, granting the largest admissible initial store contribution and boundary import for those intervals. This relaxation does not represent a particular sequence of charging, CHP operation and exchange choices. The exact recourse LP must choose one sequence for the entire day, including the energy used before and after the interruption. In the neighborhood of the service frontier, optimistic boundary and storage bounds can leave a positive gap between analytical and exact risk. Hence the screening statistic has a one-sided interpretation: large deficits can be acted upon directly, whereas borderline capacities require a trajectory-level check. The scatter in Fig. 6(a) illustrates both properties without attributing a false-rejection rate to a necessary inequality.
+The discrepancy on 18 December is instructive. The bound is formed by maximizing over intervals separately within each scenario, granting the largest admissible initial store contribution and boundary import for those intervals. This relaxation does not represent a particular sequence of charging, CHP operation and exchange choices. The exact recourse LP must choose one sequence for the entire day, including the energy used before and after the interruption. In the neighborhood of the service frontier, optimistic boundary and storage bounds can leave a positive gap between analytical and exact risk. Hence the screening statistic has a one-sided interpretation: large deficits can be acted upon directly, whereas borderline capacities require a trajectory-level check. The scatter in Fig. 4(a) illustrates both properties without attributing a false-rejection rate to a necessary inequality.
 
 **Priority intensity and probability weights.** Keeping the total allowance at 2 kWh and conditional confidence at 0.90, the three member multipliers are set to (0.25, 0.625, 1), (0.50, 0.75, 1) and (0.75, 0.875, 1). The high-priority allowances are 0.171, 0.300 and 0.401 kWh; the corresponding optimized objectives are 300.4249, 300.4209 and 300.4243 CU. Each optimized portfolio passes its own 302-date replay. To vary the scenario distribution while retaining the 6% total outage probability, the conditional probability mass of both six-hour compound states is halved or doubled, redistributing the remaining mass between the two shorter states in their original proportions. Reoptimization changes the objective from 297.1074 to 303.2561 CU (reference 300.4209 CU); both portfolios pass the later dates, with respective maximum optimal allowance ratios of 0.398 and 0.000. The fixed reference GRAD portfolio also passes under all four perturbations, with maximum ratios between 0.0035 and 0.0106. The priority and probability experiments therefore probe how local service requirements change capacity decisions over the tested parameter range, rather than comparing only one priority assignment. Fig. S20(a–c) reports these results; Supplement S15 records the full vectors, investments and date-level audits.
 
-**Conversion and storage substitution.** CHP contributes both electrical energy (0.35 kWh per unit of fuel) and recovered heat (0.45 kWh per unit), whereas battery discharge contributes only electricity; heat-pump substitution requires electric input. Under the adopted fuel price, CHP and annual battery charge, CHP can therefore relieve both constraints in a long interruption. This explains the zero-storage base feeder solution as an economic corner, rather than an imposed absence of storage. In the same 100-event three-hour feeder model, halving the annual battery charge changes installed electrical storage from 0 to 1,365.8 kWh and CHP input from 10,093.7 to 9,622.9 kW. The revised portfolio passes all 100 exact three-hour checks (Fig. S20d). The hourly controlled storage experiment (Fig. 11) then isolates the value of retaining charge across midnight, independently of this price-driven investment substitution. Fuel continuity (Fig. 8b) and storage economics act through different physical restrictions; a robust supply strategy must consider both. Earlier confidence, daily battery-price and representative-day investment sensitivities are retained in the supplement, with their original economic bases and original-data replay conventions identified.
+**Conversion and storage substitution.** CHP contributes both electrical energy (0.35 kWh per unit of fuel) and recovered heat (0.45 kWh per unit), whereas battery discharge contributes only electricity; heat-pump substitution requires electric input. Under the adopted fuel price, CHP and annual battery charge, CHP can therefore relieve both constraints in a long interruption. This explains the zero-storage base feeder solution as an economic corner, rather than an imposed absence of storage. In the same 100-event three-hour feeder model, halving the annual battery charge changes installed electrical storage from 0 to 1,365.8 kWh and CHP input from 10,093.7 to 9,622.9 kW. The revised portfolio passes all 100 exact three-hour checks (Fig. S20d). The hourly controlled storage experiment (Fig. 9) then isolates the value of retaining charge across midnight, independently of this price-driven investment substitution. Fuel continuity (Fig. 6b) and storage economics act through different physical restrictions; a robust supply strategy must consider both. Earlier confidence, daily battery-price and representative-day investment sensitivities are retained in the supplement, with their original economic bases and original-data replay conventions identified.
 
 **Numerical resolution of objective differences.** The hourly restricted masters for POOL, EQ, PROP, GRAD are rebuilt with primal and dual feasibility tolerances of 10⁻⁹ and an interior-point optimality tolerance of 10⁻¹⁰. Dual objectives are reconstructed from the inequality, equality and finite-bound multipliers. Across the re-solved portfolios, the largest absolute primal–dual objective gap is USD 4.66e-10, the maximum deviation from the original objectives is USD 7.45e-09, and the largest primal and stationarity residuals are 2.62e-10 and 7.11e-14, respectively. The POOL–GRAD difference of USD 185.54 is distinguishable at this numerical scale for the stated linear model and coefficients. This numerical comparison is distinct from sensitivity to the underlying economic assumptions. Supplement S16 details the diagnostics.
 
@@ -546,11 +450,11 @@ The discrepancy on 18 December is instructive. The bound is formed by maximizing
 
 **Scale extension and a direct optimization control.** Using the same monthly medoid/extreme-date selection rule, anchor objective, member budgets and radial construction, the larger replicated-profile networks are compared with ranked C&CG and the direct deterministic equivalent: 10 members: ranked/energy-balance exact calls 27/22, blocks 2/2, objectives 970.9183/970.9183 CU; direct deterministic equivalent objective 970.9183 CU with 364,796 variables versus 48,128 in the final screened master; 20 members: ranked/energy-balance exact calls 27/22, blocks 2/2, objectives 1972.0627/1972.0627 CU; direct deterministic equivalent objective 1972.0627 CU with 732,016 variables versus 96,568 in the final screened master. All reported designs satisfy the independent exact 24-candidate audit. For both sizes the energy-balance ordering reduces exact calls by 18.5%. The direct LP imposes every candidate recourse block without screening and serves as an independent optimization control. The new single runs are reported by dimensions, objective and exact calls, separately from the repeated serial timing benchmarks. Supplement S17 provides the complete records.
 
-The important areas in this constructed assignment are zones 1, 4 and 7. The corresponding changes in CHP fuel-input ratings from PROP to GRAD are +47.83, +7.91, +18.77 kW (Fig. 15). The comparison traces the effect of local service standards to the location of dispatchable capacity rather than an aggregate supply increase alone. Equal absolute allowances imply very different service obligations per unit of zone load. Normalizing by reference critical demand separates this load-size effect from the relative priority effect. This is why the investment objective and failure counts have to be interpreted together with the allocation of allowances. Event 19, the limiting 36-hour type-3 interruption in the earlier pooled/member comparison, illustrates the physical implications. For the four installed portfolios, a lexicographic redispatch first minimizes the maximum GRAD budget ratio, then minimizes total critical ENS at that optimum (within a numerical tolerance of 1e-7). The optimal ratios are 1.191, 3.200, 1.320 and 1.000. Zone 4, a small high-priority zone, has only 98.17 kWh of graded allowance; its ENS is 116.96, 314.10, 129.60 and 98.17 kWh across POOL, EQ, PROP and GRAD. An equal absolute allowance of 314.10 kWh permits much greater loss in this area. The GRAD design reduces its loss while other zones can use their respective allowances; the cumulative trajectory shows when the shortfall develops (Fig. 15e–f). This diagnostic measures a common dispatch, not an independent optimization for each zone. The event pool contains deterministic stress trajectories under the declared priority assignment and economic model.
+The important areas in this constructed assignment are zones 1, 4 and 7. The corresponding changes in CHP fuel-input ratings from PROP to GRAD are +47.83, +7.91, +18.77 kW (Fig. 12). The comparison traces the effect of local service standards to the location of dispatchable capacity rather than an aggregate supply increase alone. Equal absolute allowances imply very different service obligations per unit of zone load. Normalizing by reference critical demand separates this load-size effect from the relative priority effect. This is why the investment objective and failure counts have to be interpreted together with the allocation of allowances. Event 19, the limiting 36-hour type-3 interruption in the earlier pooled/member comparison, illustrates the physical implications. For the four installed portfolios, a lexicographic redispatch first minimizes the maximum GRAD budget ratio, then minimizes total critical ENS at that optimum (within a numerical tolerance of 1e-7). The optimal ratios are 1.191, 3.200, 1.320 and 1.000. Zone 4, a small high-priority zone, has only 98.17 kWh of graded allowance; its ENS is 116.96, 314.10, 129.60 and 98.17 kWh across POOL, EQ, PROP and GRAD. An equal absolute allowance of 314.10 kWh permits much greater loss in this area. The GRAD design reduces its loss while other zones can use their respective allowances; the cumulative trajectory shows when the shortfall develops (Fig. 12e–f). This diagnostic measures a common dispatch, not an independent optimization for each zone. The event pool contains deterministic stress trajectories under the declared priority assignment and economic model.
 
 The active-power pilot's enhanced bound detects 36 of 41 infeasible events (87.8%), while the three fixed voltage-constrained portfolios with failures have capture fractions 2/4, 7/18 and 3/16 (50.0%, 38.9% and 18.8%). They refer to different dispatch models and installed capacities. The lower capture in some voltage-constrained designs is consistent with an analytical relaxation that omits electrical delivery restrictions; a capacity vector that satisfies aggregate energy balance may still be unable to deliver it. These fractions are conditional on the particular fixed portfolios, while the validity of a rejection follows from the necessary conditions. A feasible optimized portfolio has no failures to capture.
 
-Figure 11 isolates the chronology mechanism using the recorded hourly SOC and critical ENS. The midnight checkpoints require both stores to be at half charge during the event even if drawing down the store would support critical load. Linking states permits energy to be used at the hour of scarcity and restores the initial charge at the end of the same 72-hour window. The energy capacity determines how restrictive the checkpoint is. In the controlled 36-hour joint event, relaxing it gives a 23.5% reduction at 2 kWh/kW and a reduction of 54.5% at 4 kWh/kW. These are paired replays of prescribed portfolios, not optimized annual storage ratings or differences averaged over the candidate pool.
+Figure 9 isolates the chronology mechanism using the recorded hourly SOC and critical ENS. The midnight checkpoints require both stores to be at half charge during the event even if drawing down the store would support critical load. Linking states permits energy to be used at the hour of scarcity and restores the initial charge at the end of the same 72-hour window. The energy capacity determines how restrictive the checkpoint is. In the controlled 36-hour joint event, relaxing it gives a 23.5% reduction at 2 kWh/kW and a reduction of 54.5% at 4 kWh/kW. These are paired replays of prescribed portfolios, not optimized annual storage ratings or differences averaged over the candidate pool.
 
 The primary planning decision is the allocation of protection, not the aggregate amount of loss that the system can tolerate. Equal absolute limits can give small critical-service areas a much weaker standard per unit of demand than larger areas. A graded allowance makes that asymmetry explicit and changes the capacity required near the relevant load. The corrected daily replay isolates this effect from a data artifact; the 123-node model shows its consequences when delivery is restricted by line flows and voltage. In the limiting feeder event, zone 4 incurs 314.10 kWh under equal budgeting versus its 98.17 kWh graded standard. Evaluating only the feeder total would conceal the difference.
 
@@ -694,3 +598,215 @@ The candidate indices are selected by rounding 72 evenly spaced positions from t
 
 Fig. S25. Exact separator-call counts, full recourse block counts and final master variables on the identical 72-candidate problem. All three final objectives agree to better than $10^{-7}$ CU, and the full-set audit meets the same 2/3 kWh member-risk target. The guided method reduces final master variables by 64.2% relative to chronological and 23.0% relative to ranked generation. Its reduction in calls against ranked generation is 2.8%. The benefit depends on the master construction and candidate order; all procedures still verify the entire set.
 
+## S27. Daily investment under a common service test
+
+Changing the total allowance has a different effect from changing the shares. We hold the priority multipliers at 0.50, 0.75 and 1.00 and reoptimize the daily investment at five total allowances. For each portfolio, we repeat the 302-day dispatch test twice, first under its own allowances and then under the original 2 kWh allocation. The common test keeps the denominator fixed. Any difference in that column consequently reflects the investment response.
+
+| Total allowance (kWh) | Optimized objective (CU) | Highest ratio under the design limits | Highest ratio under the common 2 kWh allocation | Common failures in 302 days |
+|---|---:|---:|---:|---:|
+| 1.0 | 302.0951 | 0.000 | 0.000 | 0 |
+| 1.5 | 301.2432 | 0.000 | 0.000 | 0 |
+| 2.0 | 300.4209 | 0.007 | 0.007 | 0 |
+| 2.5 | 299.7071 | 0.206 | 0.257 | 0 |
+| 3.0 | 299.0781 | 0.310 | 0.465 | 0 |
+
+All five portfolios meet the common limits on every replay date. Yet the largest ratio rises from less than 0.001 for the two tightest designs to 0.465 at 3 kWh. The objective falls by 3.0170 CU over the range. Counting failures alone would miss the change in the remaining service margin. These results describe the observed replay window. They provide no estimate of the annual probability of interruption.
+
+Values of 0.000 are rounded to three decimals. The two sets of date-level results are recorded separately in the native and common CSV files in the revision_v15 directory.
+
+## S28. Heat demand and the annual charge on CHP
+
+To separate equipment substitution from a change in the selected events, we reoptimize the three-hour PROP master with the original normal block and the two retained stress events, 19 and 23. Each run varies one coefficient and holds all other inputs fixed. The reference case reproduces the 100-event optimum. The perturbed runs test the restricted master only.
+
+| Perturbation | Total CHP fuel input (kW) | Battery (kWh) | Annual benchmark objective (USD) |
+|---|---:|---:|---:|
+| Reference | 10,093.69 | 0 | 2,829,036.84 |
+| Heat demand ×0.50 | 10,093.62 | 0 | 2,832,986.34 |
+| Heat demand ×1.50 | 10,094.09 | 0 | 2,825,126.39 |
+| CHP capital charge ×0.70 | 10,093.69 | 0 | 2,484,234.46 |
+| CHP capital charge ×1.30 | 10,093.69 | 0 | 3,173,839.22 |
+
+The total input rating changes by less than 0.5 kW across the heat cases, although its distribution changes materially. Hub 1 carries 3,579.76 kW at half the thermal demand and 3,400.01 kW at one and a half times that demand. The lower objective at higher heat demand is consistent with a feature of the cost model. Electricity-led CHP operation produces heat that can be rejected at a penalty. More useful heat demand can absorb that output and reduce the rejection charge. The sign of this effect depends on that modelling choice.
+
+## S29. Seasonal operation and capital price vintages
+
+### S29.1. Fixed hourly investments
+
+The original annual operating term uses a single three-day window beginning 9 November 2018. To vary the representation of normal operation, we form 72-hour windows lying wholly within each season. For each season we choose the window closest to the median of total electrical demand minus available renewable energy. A window with weight D/3 represents D calendar days. Each plan keeps its original installed capacities and policy. The operating cost in the last column is for POOL.
+
+| Season | Start | Days | Normal cost over 72 h (USD) |
+|---|---|---:|---:|
+| DJF | 2018-12-26 | 90 | 16,844.44 |
+| MAM | 2019-04-12 | 92 | 13,146.83 |
+| JJA | 2019-07-05 | 92 | 11,986.89 |
+| SON | 2019-09-23 | 91 | 13,300.77 |
+
+| Policy | Annual equipment (USD) | Seasonal operating term (USD/yr) | Total (USD/yr) | Change (USD/yr) |
+|---|---:|---:|---:|---:|
+| POOL | 1,149,306.04 | 1,679,557.14 | 2,828,863.18 | -138.42 |
+| EQ | 1,149,995.65 | 1,679,557.14 | 2,829,552.79 | -138.42 |
+| PROP | 1,149,406.88 | 1,679,557.14 | 2,828,964.02 | -138.42 |
+| GRAD | 1,149,491.58 | 1,679,557.14 | 2,829,048.72 | -138.42 |
+
+The seasonal adjustment is common to all four designs at cent precision. The annual benchmark ranking is therefore unchanged. Totals use unrounded inputs.
+
+### S29.2. Repricing fixed portfolios
+
+For a common-year check, the US annual all-items CPI-U values for 2013, 2022 and 2024 are 232.957, 292.655 and 313.689, respectively (main article, Ref. 55). Multiplying each quoted capital cost by the ratio of the 2024 index to the source-year index gives USD 3,905.00/kW of CHP electrical output, USD 230.45/kWh for the pack and USD 104.51/kW for the inverter.
+
+The annual premium is sensitive to the price year. At the baseline optima, the annualized CHP charges for POOL and GRAD are USD 1,149,306.04 and USD 1,149,491.58. These account for the entire difference to the nearest cent. Repricing the CHP component of the two fixed portfolios with the 2013–2024 CPI-U ratio raises the difference to USD 249.84 per year and the corresponding one-event threshold to USD 13.30/kWh. The comparison holds dispatch, installed equipment and all other coefficients fixed. It gives the effect of repricing existing portfolios, with no inference about which portfolio a new optimization would select.
+
+### S29.3. Joint change in annualization and prices
+
+We then reoptimize the three-hour model with all four seasonal windows and the stress constraints for events 19 and 23. We update the CHP, pack and inverter prices and the pack-related throughput charge. The remaining inputs, including the balance-of-system allowance, are held at their benchmark values. This calculation combines changes to temporal sampling and prices. It uses the two retained events and does not certify all 100 candidates.
+
+| Policy | CHP fuel input (kW) | Annual capital (USD) | Total (USD/yr) | Difference from POOL (USD/yr) |
+|---|---:|---:|---:|---:|
+| POOL | 10,092.63 | 1,547,487.50 | 3,227,044.64 | 0.00 |
+| PROP | 10,093.69 | 1,547,649.20 | 3,227,206.34 | 161.70 |
+| GRAD | 10,093.98 | 1,547,694.49 | 3,227,251.63 | 206.99 |
+
+Screening and reoptimization in the full 100-event problem use the original benchmark prices throughout the main comparison. The estimates above are sensitivity cases.
+
+## S30. Balanced AC replay and the choice among equivalent schedules
+
+### S30.1. Selection and dispatch
+
+We select event 19, which binds the graded investment, and events 22 and 11, which attain the lowest and highest recorded voltage respectively in the earlier hourly check of pooled capacity under proportional limits. We use the recorded voltage extrema among rows with finite voltages. All three events are replayed for 72 hours under the common graded criterion. These are targeted checks. Their frequency of violations cannot be extrapolated to the remaining events.
+
+We examined how the linear feeder schedules translate into complex branch flows for the 72 hours of each event. For POOL and GRAD, we fixed the bus injections implied by the common graded dispatch and solved each connected radial component by backward and forward sweeps. Series impedances were those of the balanced equivalent. For a regulator we converted the scheduled squared-voltage increment into an ideal tap ratio at the scheduled sending voltage. One reference bus per connected component absorbed the difference between the scheduled and recalculated losses. During islanding we used a hub in that component. We recorded the reference adjustment explicitly.
+
+The first LP minimizes the maximum local fraction of allowance used. The second minimizes total critical energy not served with a tolerance of 10⁻⁷ on that fraction. Splitting active flow into two nonnegative directions permits simultaneous sending in both directions. The linear loss charge then increases without a corresponding increase in net delivery. A third LP minimizes the sum of gross directional transfers, allowing at most 10⁻⁵ kWh above the second optimum. We compare both sets of schedules at the same capacities.
+
+### S30.2. Reference injections and voltage limits
+
+The calculated loss is the sum of series resistance times squared current. The adjustment is the largest absolute active-power change at any reference bus in any hour. Loading is the larger end apparent power divided by the scheduled branch limit. A bus-hour is counted when the voltage is outside 0.95–1.05 p.u. by more than 10⁻⁶ p.u. Values near a limit are shown to six decimals.
+
+| Schedule | Event | Policy | Minimum (p.u.) | Maximum (p.u.) | Outside (bus-h) | Peak adjustment (kW) | Peak loading (%) |
+|:---|---:|---|---:|---:|---:|---:|---:|
+| Two LPs | 19 | POOL | 0.994108 | 1.010846 | 0 | 315.92 | 16.61 |
+| Two LPs | 19 | GRAD | 0.994190 | 1.010340 | 0 | 322.58 | 16.38 |
+| Two LPs | 22 | POOL | 0.996954 | 1.013937 | 0 | 346.35 | 23.24 |
+| Two LPs | 22 | GRAD | 0.992799 | 1.013231 | 0 | 356.27 | 22.47 |
+| Two LPs | 11 | POOL | 0.989443 | 1.017813 | 0 | 358.98 | 17.66 |
+| Two LPs | 11 | GRAD | 0.998115 | 1.010595 | 0 | 349.87 | 17.09 |
+| Min. transfer | 19 | POOL | 0.949966 | 1.050029 | 203 | 10.85 | 18.14 |
+| Min. transfer | 19 | GRAD | 0.994189 | 1.009520 | 0 | 9.20 | 16.17 |
+| Min. transfer | 22 | POOL | 0.995426 | 1.015731 | 0 | 10.60 | 18.30 |
+| Min. transfer | 22 | GRAD | 0.989534 | 1.010094 | 0 | 10.52 | 18.03 |
+| Min. transfer | 11 | POOL | 0.991527 | 1.011039 | 0 | 9.22 | 18.30 |
+| Min. transfer | 11 | GRAD | 0.995227 | 1.008588 | 0 | 8.92 | 17.03 |
+| Guard band | 19 | POOL | 0.950957 | 1.048932 | 0 | 7.80 | 18.40 |
+| Guard band | 19 | GRAD | 0.994120 | 1.008758 | 0 | 9.08 | 16.09 |
+
+The largest active-power correction falls from 358.98 to 10.85 kW when gross transfers break ties. For event 19 the minimum-transfer POOL replay crosses the lower limit by approximately 0.000034 p.u. and the upper limit by 0.000029 p.u. The count records spatial and temporal extent. The voltage magnitudes show how close these excursions are to the prescribed boundary.
+
+### S30.3. Guard band in event 19
+
+For the two event-19 investments we repeat all three scheduling steps using 0.951–1.049 p.u. as the LP limits. We then evaluate the nonlinear voltages against the original 0.95–1.05 p.u. interval. Both schedules remain within that interval. The minimum service ratios are 1.191415 for POOL and 1.000000 for GRAD at six decimals. Peak active adjustments remain 7.80 and 9.08 kW, respectively.
+
+The sweep holds the scheduled reference voltage and absorbs complex-power imbalances at the reference of each component. Source headroom at that reference is unconstrained during the sweep. A three-phase feasibility study would also have to enforce phase loads, explicit generator limits, discrete controls and island operating rules. The hourly records, island adjustments and integrated loss summaries are provided in the AC, slack and pf_summary files.
+
+## References for the archived analyses
+
+\[1\] Panteli M, Mancarella POOL. Influence of extreme weather and climate change on the resilience of power systems: Impacts and possible mitigation strategies. Electric Power Systems Research 2015;127:259--270. https://doi.org/10.1016/j.epsr.2015.06.012
+
+\[2\] Panteli M, Mancarella POOL, Trakas DN, Kyriakides EQ, Hatziargyriou N. Metrics and quantification of operational and infrastructure resilience in power systems. IEEE Transactions on Power Systems 2017. https://doi.org/10.1109/TPWRS.2017.2664141
+
+\[3\] Li Z, Shahidehpour M, Aminifar F, Alabdulwahab A, Al-Turki Y. Networked microgrids for enhancing the power system resilience. Proceedings of the IEEE 2017;105(7). https://doi.org/10.1109/JPROC.2017.2685558
+
+\[4\] Hirsch A, Parag Y, Guerrero J. Microgrids: A review of technologies, key drivers, and outstanding issues. Renewable and Sustainable Energy Reviews 2018;90:402-411. https://doi.org/10.1016/j.rser.2018.03.040
+
+\[5\] Mashayekh S, Stadler M, Cardoso GRAD, Heleno M. A mixed integer linear programming approach for optimal DER portfolio, sizing, and placement in multi-energy microgrids. Applied Energy 2017;187:154-168. https://doi.org/10.1016/j.apenergy.2016.11.020
+
+\[6\] Mashayekh S, Stadler M, Cardoso GRAD, Heleno M, Madathil SC, Nagarajan H, Bent R, Mueller-Stoffels M, Lu X, Wang J. Security-Constrained Design of Isolated Multi-Energy Microgrids. IEEE Transactions on Power Systems 2018;33(3):2452-2462. https://doi.org/10.1109/tpwrs.2017.2748060
+
+\[7\] Wang Z, Hou H, Zhao B, Zhang PROP, Shi Y, Xie C. Risk-averse stochastic capacity planning and P2P trading collaborative optimization for multi-energy microgrids considering carbon emission limitations: An asymmetric Nash bargaining approach. Applied Energy 2024;357:122505. https://doi.org/10.1016/j.apenergy.2023.122505
+
+\[8\] Xu Z, Chen Y, Sang PROP, Qiu H, Wu Z, Ye H. Resilience-oriented planning for microgrid clusters considering P2P energy trading and extreme events. Applied Energy 2025;388:125560. https://doi.org/10.1016/j.apenergy.2025.125560
+
+\[9\] Li T, Guo X. Optimal hydrogen-assisted resilient schedule of networked multi-energy microgrids under flexible responsive load and risk analysis. Energy 2026;345:139938. https://doi.org/10.1016/j.energy.2026.139938
+
+\[10\] Ezzati F, Dong ZS, Lim GRAD, Jiao J. Resilient microgrid planning for socially vulnerable communities. Applied Energy 2026;410:127434. https://doi.org/10.1016/j.apenergy.2026.127434
+
+\[11\] Zhou Y, Zamzam AS, Bernstein A. Networked microgrid topology reconfiguration to promote fairness in proactive load shedding. Electric Power Systems Research 2026;253:112557. https://doi.org/10.1016/j.epsr.2025.112557
+
+\[12\] Shen F, Wu Q, Zhao J, Wei W, Hatziargyriou ND, Liu F. Distributed Risk-Limiting Load Restoration in Unbalanced Distribution Systems With Networked Microgrids. IEEE Transactions on Smart Grid 2020;11(6):4574-4586. https://doi.org/10.1109/tsg.2020.2995099
+
+\[13\] Gholami A, Shekari T, Grijalva S. Proactive Management of Microgrids for Resiliency Enhancement: An Adaptive Robust Approach. IEEE Transactions on Sustainable Energy 2019;10(1):470-480. https://doi.org/10.1109/tste.2017.2740433
+
+\[14\] Nelson J, Johnson NG, Fahy K, Hansen TA. Statistical development of microgrid resilience during islanding operations. Applied Energy 2020;279:115724. https://doi.org/10.1016/j.apenergy.2020.115724
+
+\[15\] Mokhtari A, Heydari Tafreshi AM. Operation of Microgrids Under Uncertainty With Critical Loads. IET Generation, Transmission & Distribution 2026;20(1):e70237. https://doi.org/10.1049/gtd2.70237
+
+\[16\] Cai S, Xie Y, Wu Q, Zhang M, Jin X, Xiang Z. Distributionally robust microgrid formation approach for service restoration under random contingency. IEEE Transactions on Smart Grid 2021;12:4926--4937. https://doi.org/10.1109/TSG.2021.3095485
+
+\[17\] Pecenak ZK, Stadler M, Mathiesen POOL, Fahy K, Kleissl J. Robust design of microgrids using a hybrid minimum investment optimization. Applied Energy 2020;276:115400. https://doi.org/10.1016/j.apenergy.2020.115400
+
+\[18\] Teichgraeber H, Küpper LE, Brandt AR. Designing reliable future energy systems by iteratively including extreme periods in time-series aggregation. Applied Energy 2021;304:117696. https://doi.org/10.1016/j.apenergy.2021.117696
+
+\[19\] Hilbers AP, Brayshaw DJ, Gandy A. Reducing climate risk in energy system planning: A posteriori time series aggregation for models with storage. Applied Energy 2023;334:120624. https://doi.org/10.1016/j.apenergy.2022.120624
+
+\[20\] Brown PR, Cole WJ, Mai T. An interregional optimization approach for time series aggregation in continent-scale electricity system models. Energy 2025;324:135830. https://doi.org/10.1016/j.energy.2025.135830
+
+\[21\] Teichgraeber H, Brandt AR. Clustering methods to find representative periods for the optimization of energy systems: An initial framework and comparison. Applied Energy 2019;239:1283--1293. https://doi.org/10.1016/j.apenergy.2019.02.012
+
+\[22\] Kotzur PROP, Markewitz POOL, Robinius M, Stolten D. Impact of different time series aggregation methods on optimal energy system design. Renewable Energy 2018;117:474--487. https://doi.org/10.1016/j.renene.2017.10.017
+
+\[23\] Kotzur PROP, Markewitz POOL, Robinius M, Stolten D. Time series aggregation for energy system design: Modeling seasonal storage. Applied Energy 2018;213:123--135. https://doi.org/10.1016/j.apenergy.2018.01.023
+
+\[24\] Benders JF. Partitioning procedures for solving mixed-variables programming problems. Numerische Mathematik 1962;4:238--252.
+
+\[25\] Geoffrion AM. Generalized Benders decomposition. Journal of Optimization Theory and Applications 1972;10:237--260. https://doi.org/10.1007/BF00941148
+
+\[26\] Rahmaniani R, Crainic TG, Gendreau M, Rei W. The Benders decomposition algorithm: A literature review. European Journal of Operational Research 2017;259:801--817. https://doi.org/10.1016/j.ejor.2016.12.005
+
+\[27\] Van Slyke RM, Wets R. PROP-shaped linear programs with applications to optimal control and stochastic programming. SIAM Journal on Applied Mathematics 1969;17:638--663. https://doi.org/10.1137/0117061
+
+\[28\] Birge JR, Louveaux FV. A multicut algorithm for two-stage stochastic linear programs. European Journal of Operational Research 1988;34:384--392. https://doi.org/10.1016/0377-2217(88)90159-2
+
+\[29\] Magnanti TL, Wong RT. Accelerating Benders decomposition: Algorithmic enhancement and model selection criteria. Operations Research 1981;29:464--484.
+
+\[30\] Hooker JN, Ottosson GRAD. Logic-based Benders decomposition. Mathematical Programming 2003;96:33--60. https://doi.org/10.1007/s10107-003-0375-9
+
+\[31\] Codato GRAD, Fischetti M. Combinatorial Benders' cuts for mixed-integer linear programming. Operations Research 2006. https://doi.org/10.1287/opre.1060.0286
+
+\[32\] Zeng B, Zhao PROP. Solving two-stage robust optimization problems using a column-and-constraint generation method. Operations Research Letters 2013;41:457--461. https://doi.org/10.1016/j.orl.2013.05.003
+
+\[33\] Masternak C, Meunier S, Brisset S, Reinbold V. Microgrid sizing and energy management using Benders decomposition algorithm. Sustainable Energy, Grids and Networks 2024;38:101314. https://doi.org/10.1016/j.segan.2024.101314
+
+\[34\] Pereira MVF, Pinto LMVG. Stochastic optimization of a multireservoir hydroelectric system: A decomposition approach. Water Resources Research 1985;21:779--792. https://doi.org/10.1029/WR021i006p00779
+
+\[35\] Constante-Flores GE, Conejo AJ. Security-constrained unit commitment: A decomposition approach embodying Kron reduction. European Journal of Operational Research 2024;319:427--441. https://doi.org/10.1016/j.ejor.2023.06.013
+
+\[36\] Jabr RA. Robust transmission network expansion planning with uncertain renewable generation and loads. IEEE Transactions on Power Systems 2013;28:4558--4567. https://doi.org/10.1109/TPWRS.2013.2267058
+
+\[37\] Rockafellar RT, Uryasev S. Optimization of conditional value-at-risk. The Journal of Risk 2000;2(3):21-41. https://doi.org/10.21314/jor.2000.038
+
+\[38\] Rockafellar R, Uryasev S. Conditional value-at-risk for general loss distributions. Journal of Banking & Finance 2002;26(7):1443-1471. https://doi.org/10.1016/s0378-4266(02)00271-6
+
+\[39\] Artzner POOL, Delbaen F, Eber J, Heath D. Coherent Measures of Risk. Mathematical Finance 1999;9(3):203-228. https://doi.org/10.1111/1467-9965.00068
+
+\[40\] Wiese F, Schlecht I, Bunke W, Gerbaulet C, Hirth PROP, Jahn M, Kunz F, Lorenz C, Mühlenpfordt J, Reimann J, Schill W. Open Power System Data -- Frictionless data for electricity system modelling. Applied Energy 2019;236:401-409. https://doi.org/10.1016/j.apenergy.2018.11.097
+
+\[41\] OPEN POWER SYSTEM DATA. Data package time series, version 2020-10-06. 2020. https://doi.org/10.25832/time_series/2020-10-06
+
+\[42\] Kersting WH. Radial distribution test feeders. IEEE Power Engineering Society Winter Meeting 2001;2:908--912. https://doi.org/10.1109/PESW.2001.916993
+
+\[43\] EPRI. OpenDSS examples, documentation and IEEE distribution test cases. https://opendss.epri.com/ExamplesDocsandTestCases.html (accessed 17 December 2026).
+
+\[44\] Mostafa HAAM. Zonal Energy Management and Optimization System (ZEMOS) for Smart Grid Applications. PhD thesis, University of Waterloo, 2014, Appendix B, Tables B.1--B.3. https://central.bac-lac.gc.ca/.item?app=Library&id=TC-OWTU-8634&oclc_number=892200163&op=pdf
+
+\[45\] US EPA. Catalog of CHP Technologies, Section 2: Reciprocating Internal Combustion Engines. 2017, reference 100-kW plant cost table. https://www.epa.gov/sites/default/files/2015-07/documents/catalog_of_chp_technologies.pdf
+
+\[46\] National Renewable Energy Laboratory (now National Laboratory of the Rockies). ATB 2024b: Commercial Battery Storage, Table 1. https://atb.nlr.gov/electricity/2024b/2023/commercial_battery_storage.
+
+\[47\] US Energy Information Administration. Electric Power Annual, Table 2.4: Average price of electricity to ultimate customers, 2024 commercial average. https://www.eia.gov/electricity/annual/table.php?t=epa_02_04.html
+
+\[48\] US Energy Information Administration. Natural Gas Summary: Average commercial price, 2024 US annual average. https://www.eia.gov/dnav/ng/ng_sum_lsum_a_epg0_pcs_dmcf_a.htm
+
+\[49\] Cardoso GRAD, Brouhard T, DeForest N, Wang D, Heleno M, Kotzur PROP. Battery aging in multi-energy microgrid design using mixed integer linear programming. Applied Energy 2018;231:1059-1069. https://doi.org/10.1016/j.apenergy.2018.09.185
+
+\[50\] RTE. Données éCO2mix nationales consolidées et définitives. Open Data Réseaux Énergies (ODRÉ). https://reseaux-energies-rte.opendatasoft.com/explore/dataset/eco2mix-national-cons-def/analyze/ (accessed 17 December 2026).
+
+\[51\] Hu Z, He C, Liu X, et al. A two-stage distributionally robust expansion planning model considering dual-fuel units and tie lines for resilience enhancement of integrated electricity and natural gas distribution systems. Proc CSEE 2025;45(20):8011--8023 (in Chinese). https://doi.org/10.13334/j.0258-8013.pcsee.240835

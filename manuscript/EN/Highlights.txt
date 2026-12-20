@@ -1,7 +1,5 @@
-Highlights
-
-- Pooled adequacy does not establish simultaneous local service.
-- Equal budgeting permits 3.20 times a high-priority zone's graded allowance.
-- Fuel derating increases failing dates from zero to 128 in the daily model.
-- Linked battery states cut critical ENS by up to 54.5% in a controlled event.
-- Energy-balance screening preserves the exact dispatch feasibility test.
+Optimal redispatch leaves eight local failures in 302 days after pooled planning.
+The same CHP addition removes ten failures at one site and none at two others.
+Graded planning meets all local limits in 100 constructed feeder events.
+A 48-hour stress test separates local shortages from system-wide scarcity.
+Energy-balance screening cuts recourse blocks from five to two versus ranking.
