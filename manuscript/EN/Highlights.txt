@@ -1,0 +1,7 @@
+Highlights
+
+- Pooled adequacy does not establish simultaneous local service.
+- Equal budgeting permits 3.20 times a high-priority zone's graded allowance.
+- Fuel derating increases failing dates from zero to 128 in the daily model.
+- Linked battery states cut critical ENS by up to 54.5% in a controlled event.
+- Energy-balance screening preserves the exact dispatch feasibility test.

@@ -619,3 +619,78 @@ The original single-run records use the same candidate set, objective and servic
 | 5/radial | Chronological C&CG | 36 | 4 | 476.018220 | 0.666666667 |
 | 5/radial | Ranked C&CG | 25 | 1 | 476.018220 | 0.666666667 |
 | 5/radial | Energy-balance-guided C&CG | 24 | 1 | 476.018220 | 0.666666667 |
+
+## S23. Nine-point fixed-total priority sweep
+
+The parameter path is $(g,(1+g)/2,1)$ with $g\in\{0.10,0.15,0.25,0.35,0.50,0.65,0.75,0.85,1.00\}$. The total daily allowance is 2 kWh and the reference demand, prices, physical constraints, outage probabilities and training/test windows are unchanged. The nine independently optimized portfolios pass exact verification on the training candidate set. In the common-budget replay all nine are tested under the reference priority vector (0.50, 0.75, 1.00), whose allowance vector is (0.29983087, 0.56012878, 1.14004034) kWh. The maximum optimal common minimax ratio is the maximum across 302 days, not a risk value selected from a pooled-optimal dispatch.
+
+| g | Member 1 allowance (kWh) | Objective (CU) | Member 1 CHP (kW) | Member 1 battery (kWh) | Native max ratio | Common max ratio | Common failing dates |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0.10 | 0.074457 | 300.43276558 | 12.812505 | 1.478148 | 0.053169 | 0.066017 | 0 |
+| 0.15 | 0.108410 | 300.42953012 | 12.812505 | 1.411134 | 0.024570 | 0.029612 | 0 |
+| 0.25 | 0.170676 | 300.42486011 | 12.812505 | 1.288242 | 0.000000 | 0.000000 | 0 |
+| 0.35 | 0.226405 | 300.42217765 | 12.812505 | 1.178250 | 0.000000 | 0.000000 | 0 |
+| 0.50 | 0.299831 | 300.42092826 | 12.769348 | 1.098387 | 0.007066 | 0.007066 | 0 |
+| 0.65 | 0.363268 | 300.42299443 | 12.683569 | 1.098387 | 0.031455 | 0.032247 | 0 |
+| 0.75 | 0.400974 | 300.42429448 | 12.657755 | 1.061648 | 0.045392 | 0.047214 | 0 |
+| 0.85 | 0.435544 | 300.42571129 | 12.657755 | 0.993417 | 0.057822 | 0.060937 | 0 |
+| 1.00 | 0.482326 | 300.42787621 | 12.657755 | 0.901085 | 0.074136 | 0.091579 | 0 |
+
+
+![Fig. S22. Fixed-total priority sweep.](v14_assets/Fig_S22_priority_sweep.png)
+
+Fig. S22. (a) Redistribution of the fixed total allowance; (b) capacity response of the high-priority member; (c) maximum exact minimax ratio under the common reference allowances; (d) observed objective and common-risk trade-off among nine discrete sampled portfolios. One mCU equals 0.001 CU. The nondominated sampled designs ($g=0.35,0.50$) are defined using the two plotted measures and do not establish the continuous Pareto frontier. All 302 dates pass under both native and common allowances at each sampled point. The reference design and the sweep use the same original benchmark objective, not incremental annual investment costs. Exact numeric plans and per-date audit CSVs are included in the new results archive.
+
+## S24. Two-parameter conditional local-loss valuation
+
+Event 19's archived POOL–GRAD zone-4 difference is 18.79062529 kWh, with annual objective premium 185.53885006 USD (S21). Given hypothetical annual repetition $f$ and incremental local loss value $v$, the conditional balance is $18.79062529 f v-185.53885006$ USD/year. The zero level is $v=9.8740/f$ USD/kWh. For example, at 0.5, 1, 2 and 4 events/year the break-even loss values are approximately 19.75, 9.87, 4.94 and 2.47 USD/kWh. The grid is illustrative, not a joint probability distribution and not a measured valuation of critical users' outages. The formula compares only this zone-specific benefit to the annual objective premium; other loss changes and cost-model overlaps must be evaluated in a complete appraisal.
+
+![Fig. S23. Conditional value surface.](v14_assets/Fig_S23_conditional_value.png)
+
+Fig. S23. Conditional annual local value less the modeled annual objective premium as a function of assumed event repetition and incremental value of lost critical energy. The black contour is the break-even threshold.
+
+## S25. Fixed-portfolio duration stress test
+
+The FERC/NERC November 2021 investigation of the February Texas cold-weather event documents firm-load shedding lasting approximately three days (reference 54 in the manuscript). We use that documented time scale to motivate a longer duration sensitivity on the existing IEEE 123-node-derived benchmark. No Texas feeder or hospital load traces enter the optimization.
+
+The source shape is the event-19 profile beginning 9 January 2019 (72 h). All experiments start interruption at zero-based hour 3 and end at hour 3 plus the selected duration, allowing preparation and recovery in the same chronological window. Outside the interruption the unperturbed regional shapes and intact system are used. Within it, load and heat multipliers are 1.15, renewable multiplier is 0.25, fuel availability is 0.60, grid supply is disconnected, and the same preselected inter-zone boundary is failed. The original four portfolios and event allowances are fixed. The exact common minimax LP uses all physical constraints; if its ratio exceeds one, a separate pooled feasibility LP determines collective status. This gives one constructed profile with four durations and four portfolios (16 pairs), not four measured events.
+
+| Duration (h) | Policy | Exact common minimax ratio | Pooled feasibility | Common-local feasibility |
+|---:|:---|---:|:---:|:---:|
+| 36 | POOL | 0.952726 | Pass | Pass |
+| 36 | EQ | 3.154892 | Pass | Fail |
+| 36 | PROP | 1.079609 | Pass | Fail |
+| 36 | GRAD | 0.750654 | Pass | Pass |
+| 48 | POOL | 1.219470 | Pass | Fail |
+| 48 | EQ | 4.043289 | Pass | Fail |
+| 48 | PROP | 1.381111 | Pass | Fail |
+| 48 | GRAD | 0.974772 | Pass | Pass |
+| 60 | POOL | 1.779465 | Fail | Fail |
+| 60 | EQ | 5.433011 | Fail | Fail |
+| 60 | PROP | 1.994616 | Fail | Fail |
+| 60 | GRAD | 1.449514 | Fail | Fail |
+| 66 | POOL | 1.936773 | Fail | Fail |
+| 66 | EQ | 6.107052 | Fail | Fail |
+| 66 | PROP | 2.176998 | Fail | Fail |
+| 66 | GRAD | 1.564196 | Fail | Fail |
+
+
+![Fig. S24. Duration-only fixed-portfolio stress test.](v14_assets/Fig_S24_duration_replay.png)
+
+Fig. S24. (a) Exact optimal common graded ratio under the four simulated durations; (b) paired pooled/local feasibility status. All 16 pairs have physically feasible dispatch when the energy-loss service limits are relaxed. Consequently, the failures in this experiment are service-budget failures rather than a hard heat-balance or voltage-model infeasibility. The exact results for each pair and input-construction script are included in the new archive.
+
+## S26. Matched ten-member, 72-candidate decomposition extension
+
+The candidate indices are selected by rounding 72 evenly spaced positions from the sorted non-anchor training list (independent of the optimized capacity). The replicated ten-member radial system, economic anchor, service target and optimization formulation coincide across methods. Ranked separation uses the same fixed stressed net-demand score as the energy-balance-guided method. Independent final exact audits cover all 72 dates; the calls in this table exclude those audits. Single-run elapsed times are archived for provenance, not compared as controlled hardware measurements.
+
+| Method | Exact separator calls | Full blocks | Final master variables | Rows | Objective (CU) | Audited max member CVaR (kWh) |
+|:---|---:|---:|---:|---:|---:|---:|
+| Chronological | 104 | 8 | 134,492 | 138,470 | 968.161333381 | 0.666666667 |
+| Ranked | 72 | 3 | 62,522 | 65,620 | 968.161333381 | 0.666666667 |
+| Energy-balance | 70 | 2 | 48,128 | 51,050 | 968.161333381 | 0.666666667 |
+
+
+![Fig. S25. Matched scale-extension comparison.](v14_assets/Fig_S25_scale72.png)
+
+Fig. S25. Exact separator-call counts, full recourse block counts and final master variables on the identical 72-candidate problem. All three final objectives agree to better than $10^{-7}$ CU, and the full-set audit meets the same 2/3 kWh member-risk target. The guided method reduces final master variables by 64.2% relative to chronological and 23.0% relative to ranked generation. Its reduction in calls against ranked generation is 2.8%. The benefit depends on the master construction and candidate order; all procedures still verify the entire set.
+
