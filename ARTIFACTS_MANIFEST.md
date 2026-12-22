@@ -1,6 +1,6 @@
 # ARTIFACTS_MANIFEST — 版本产物清单（GitHub Releases）
 
-本文件记录 v1–v15（含 v13.1）、v15.1 修订版以及 IJEPES v16/v17 投稿线的**配套产物**（图件包、复现包、投稿包、审阅包、Cover Letter、Graphical Abstract、修订/核查说明、评估报告等）与版本的对应关系。
+本文件记录 v1–v15（含 v13.1）、v15.1 修订版以及 IJEPES v16–v21 投稿线（v18、v19–v21 为后续两版，其中 v19–v21 为同一版本）的**配套产物**（图件包、复现包、投稿包、审阅包、Cover Letter、Graphical Abstract、修订/核查说明、评估报告等）与版本的对应关系。
 所有产物按版本挂载在 GitHub Release 附件中（GitHub 附件名不支持非 ASCII 字符，中文名文件使用 ASCII 别名，原文件名见「原始文件名」列）；原文件位置未改动、未删除。
 
 仓库：<https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper>（private）
@@ -28,6 +28,8 @@
 | `v15.1` | [v15.1](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v15.1) | 11 | 27.3 MB |
 | `v16` | [v16](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v16) | 15 | 11.9 MB |
 | `v17` | [v17](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v17) | 27 | 39.6 MB |
+| `v18` | [v18](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v18) | 27 | 42.6 MB |
+| `v19-21` | [v19-21](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v19-21) | 84 | 169.6 MB |
 
 ## 文件级清单
 
@@ -271,6 +273,131 @@ IJEPES 投稿线 v17（独立于 v1–v15 主线，正文以本 Release 附件�
 | `IJEPES_v17_Figure_08.pdf` | 图件 | 35 KB | `Figure_08.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_08.pdf` |
 | `IJEPES_v17_Figure_09.pdf` | 图件 | 29 KB | `Figure_09.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_09.pdf` |
 | `IJEPES_v17_Figure_10.pdf` | 图件 | 30 KB | `Figure_10.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_10.pdf` |
+
+### v18（27 个附件）
+
+IJEPES 投稿线 v18（独立于 v1–v15 主线，正文以本 Release 附件为准，未并入 main 稿件树）：主稿 22 页、补充材料 44 页，新增 S31/S32；含完整交付包与 GitHub 复现包。
+
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `IJEPES_v18.docx` | 主稿 | 6.6 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/IJEPES_v18.docx` |
+| `IJEPES_v18.pdf` | 主稿 | 2.7 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/IJEPES_v18.pdf` |
+| `IJEPES_v18_Supplement.docx` | 补充材料 | 1.3 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/IJEPES_v18_Supplement.docx` |
+| `IJEPES_v18_Supplement.pdf` | 补充材料 | 1.9 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/IJEPES_v18_Supplement.pdf` |
+| `IJEPES_v18_All.zip` | 完整交付包（含 Build 与校验清单） | 24.1 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/IJEPES_v18_All.zip` |
+| `IJEPES_v18_GitHub.zip` | GitHub 复现包（ijepes-v18） | 5.1 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/IJEPES_v18_GitHub.zip` |
+| `00_v18_Author_Review_and_Upload_Notes_CN.md` | 作者说明 | 6 KB | `00_作者审阅与上传说明.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/00_作者审阅与上传说明.md` |
+| `IJEPES_v18_Highlights.docx` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Ancillary/IJEPES_v18_Highlights.docx` |
+| `IJEPES_v18_Highlights.pdf` | Ancillary | 24 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Ancillary/IJEPES_v18_Highlights.pdf` |
+| `IJEPES_v18_Cover_Letter_Draft.docx` | Ancillary | 39 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Ancillary/IJEPES_v18_Cover_Letter_Draft.docx` |
+| `IJEPES_v18_Cover_Letter_Draft.pdf` | Ancillary | 41 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Ancillary/IJEPES_v18_Cover_Letter_Draft.pdf` |
+| `IJEPES_v18_Competing_Interest.docx` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Ancillary/IJEPES_v18_Competing_Interest.docx` |
+| `IJEPES_v18_Competing_Interest.pdf` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Ancillary/IJEPES_v18_Competing_Interest.pdf` |
+| `IJEPES_v18_Figure_Captions.docx` | Ancillary | 39 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Ancillary/IJEPES_v18_Figure_Captions.docx` |
+| `IJEPES_v18_Figure_Captions.pdf` | Ancillary | 31 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Ancillary/IJEPES_v18_Figure_Captions.pdf` |
+| `IJEPES_v18_Graphical_Abstract.pdf` | Ancillary | 43 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Ancillary/IJEPES_v18_Graphical_Abstract.pdf` |
+| `IJEPES_v18_Figure_01.pdf` | 图件 | 72 KB | `Figure_01.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Figures/Figure_01.pdf` |
+| `IJEPES_v18_Figure_02.pdf` | 图件 | 93 KB | `Figure_02.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Figures/Figure_02.pdf` |
+| `IJEPES_v18_Figure_03.pdf` | 图件 | 104 KB | `Figure_03.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Figures/Figure_03.pdf` |
+| `IJEPES_v18_Figure_04.pdf` | 图件 | 48 KB | `Figure_04.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Figures/Figure_04.pdf` |
+| `IJEPES_v18_Figure_05.pdf` | 图件 | 28 KB | `Figure_05.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Figures/Figure_05.pdf` |
+| `IJEPES_v18_Figure_06.pdf` | 图件 | 28 KB | `Figure_06.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Figures/Figure_06.pdf` |
+| `IJEPES_v18_Figure_07.pdf` | 图件 | 34 KB | `Figure_07.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Figures/Figure_07.pdf` |
+| `IJEPES_v18_Figure_08.pdf` | 图件 | 35 KB | `Figure_08.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Figures/Figure_08.pdf` |
+| `IJEPES_v18_Figure_09.pdf` | 图件 | 29 KB | `Figure_09.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Figures/Figure_09.pdf` |
+| `IJEPES_v18_Figure_10.pdf` | 图件 | 30 KB | `Figure_10.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Figures/Figure_10.pdf` |
+| `IJEPES_v18_Figure_11.pdf` | 图件 | 30 KB | `Figure_11.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18/Figures/Figure_11.pdf` |
+
+### v19-21（84 个附件）
+
+v19、v20、v21 为同一版本（同一数值发布，独立于 v1–v15 主线，正文以本 Release 附件为准，未并入 main 稿件树）：v19 保存数值分析基线（S33–S36），v20 修订表达与图注，v21 为当前推荐稿；合并档案 投稿v19-21.zip 含三版全部文件与 GitHub 复现包。
+
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `IJEPES_v19.docx` | v19 主稿 | 7.2 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/IJEPES_v19.docx` |
+| `IJEPES_v19.pdf` | v19 主稿 | 2.8 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/IJEPES_v19.pdf` |
+| `IJEPES_v19_Supplement.docx` | v19 补充材料 | 1.3 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/IJEPES_v19_Supplement.docx` |
+| `IJEPES_v19_Supplement.pdf` | v19 补充材料 | 1.9 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/IJEPES_v19_Supplement.pdf` |
+| `IJEPES_v19_All.zip` | v19 完整交付包（含 Build 与校验清单） | 26.6 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/IJEPES_v19_All.zip` |
+| `IJEPES_v19_GitHub.zip` | GitHub 复现包（ijepes-v19） | 5.2 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/IJEPES_v19_GitHub.zip` |
+| `00_v19_Academic_Revision_and_Review_Notes_CN.md` | v19 学术修订与审阅说明 | 4 KB | `00_学术修订与审阅说明.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/00_学术修订与审阅说明.md` |
+| `01_v19_Author_Internal_Record_CN.md` | v19 作者内部记录（含邮箱，仅私有库） | 1 KB | `01_作者内部记录_请勿公开.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/01_作者内部记录_请勿公开.md` |
+| `IJEPES_v19_Highlights.docx` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Ancillary/IJEPES_v19_Highlights.docx` |
+| `IJEPES_v19_Highlights.pdf` | Ancillary | 25 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Ancillary/IJEPES_v19_Highlights.pdf` |
+| `IJEPES_v19_Cover_Letter_Draft.docx` | Ancillary | 39 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Ancillary/IJEPES_v19_Cover_Letter_Draft.docx` |
+| `IJEPES_v19_Cover_Letter_Draft.pdf` | Ancillary | 40 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Ancillary/IJEPES_v19_Cover_Letter_Draft.pdf` |
+| `IJEPES_v19_Competing_Interest.docx` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Ancillary/IJEPES_v19_Competing_Interest.docx` |
+| `IJEPES_v19_Competing_Interest.pdf` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Ancillary/IJEPES_v19_Competing_Interest.pdf` |
+| `IJEPES_v19_Figure_Captions.docx` | Ancillary | 39 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Ancillary/IJEPES_v19_Figure_Captions.docx` |
+| `IJEPES_v19_Figure_Captions.pdf` | Ancillary | 24 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Ancillary/IJEPES_v19_Figure_Captions.pdf` |
+| `IJEPES_v19_Graphical_Abstract.pdf` | Ancillary | 35 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Ancillary/IJEPES_v19_Graphical_Abstract.pdf` |
+| `IJEPES_v19_Figure_01.pdf` | 图件 | 72 KB | `Figure_01.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Figures/Figure_01.pdf` |
+| `IJEPES_v19_Figure_02.pdf` | 图件 | 93 KB | `Figure_02.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Figures/Figure_02.pdf` |
+| `IJEPES_v19_Figure_03.pdf` | 图件 | 104 KB | `Figure_03.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Figures/Figure_03.pdf` |
+| `IJEPES_v19_Figure_04.pdf` | 图件 | 48 KB | `Figure_04.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Figures/Figure_04.pdf` |
+| `IJEPES_v19_Figure_05.pdf` | 图件 | 28 KB | `Figure_05.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Figures/Figure_05.pdf` |
+| `IJEPES_v19_Figure_06.pdf` | 图件 | 29 KB | `Figure_06.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Figures/Figure_06.pdf` |
+| `IJEPES_v19_Figure_07.pdf` | 图件 | 34 KB | `Figure_07.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Figures/Figure_07.pdf` |
+| `IJEPES_v19_Figure_08.pdf` | 图件 | 35 KB | `Figure_08.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Figures/Figure_08.pdf` |
+| `IJEPES_v19_Figure_09.pdf` | 图件 | 29 KB | `Figure_09.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Figures/Figure_09.pdf` |
+| `IJEPES_v19_Figure_10.pdf` | 图件 | 30 KB | `Figure_10.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Figures/Figure_10.pdf` |
+| `IJEPES_v19_Figure_11.pdf` | 图件 | 30 KB | `Figure_11.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19/Figures/Figure_11.pdf` |
+| `IJEPES_v20.docx` | v20 主稿 | 7.2 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/IJEPES_v20.docx` |
+| `IJEPES_v20.pdf` | v20 主稿 | 2.8 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/IJEPES_v20.pdf` |
+| `IJEPES_v20_Supplement.docx` | v20 补充材料 | 1.3 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/IJEPES_v20_Supplement.docx` |
+| `IJEPES_v20_Supplement.pdf` | v20 补充材料 | 1.9 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/IJEPES_v20_Supplement.pdf` |
+| `IJEPES_v20_Submission.zip` | v20 投稿包 | 9.5 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/IJEPES_v20_Submission.zip` |
+| `IJEPES_v20_Author_Review.zip` | v20 作者审阅包 | 18.6 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/IJEPES_v20_Author_Review.zip` |
+| `00_v20_Submission_Files_and_Author_Confirmation_CN.md` | v20 投稿文件与作者确认 | 5 KB | `00_投稿文件与作者确认.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/00_投稿文件与作者确认.md` |
+| `IJEPES_v20_Highlights.docx` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Ancillary/IJEPES_v20_Highlights.docx` |
+| `IJEPES_v20_Highlights.pdf` | Ancillary | 26 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Ancillary/IJEPES_v20_Highlights.pdf` |
+| `IJEPES_v20_Cover_Letter_Draft.docx` | Ancillary | 39 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Ancillary/IJEPES_v20_Cover_Letter_Draft.docx` |
+| `IJEPES_v20_Cover_Letter_Draft.pdf` | Ancillary | 58 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Ancillary/IJEPES_v20_Cover_Letter_Draft.pdf` |
+| `IJEPES_v20_Competing_Interest.docx` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Ancillary/IJEPES_v20_Competing_Interest.docx` |
+| `IJEPES_v20_Competing_Interest.pdf` | Ancillary | 38 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Ancillary/IJEPES_v20_Competing_Interest.pdf` |
+| `IJEPES_v20_Figure_Captions.docx` | Ancillary | 39 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Ancillary/IJEPES_v20_Figure_Captions.docx` |
+| `IJEPES_v20_Figure_Captions.pdf` | Ancillary | 38 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Ancillary/IJEPES_v20_Figure_Captions.pdf` |
+| `IJEPES_v20_Graphical_Abstract.pdf` | Ancillary | 35 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Ancillary/IJEPES_v20_Graphical_Abstract.pdf` |
+| `IJEPES_v20_Figure_01.pdf` | 图件 | 72 KB | `Figure_01.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Figures/Figure_01.pdf` |
+| `IJEPES_v20_Figure_02.pdf` | 图件 | 93 KB | `Figure_02.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Figures/Figure_02.pdf` |
+| `IJEPES_v20_Figure_03.pdf` | 图件 | 104 KB | `Figure_03.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Figures/Figure_03.pdf` |
+| `IJEPES_v20_Figure_04.pdf` | 图件 | 48 KB | `Figure_04.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Figures/Figure_04.pdf` |
+| `IJEPES_v20_Figure_05.pdf` | 图件 | 28 KB | `Figure_05.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Figures/Figure_05.pdf` |
+| `IJEPES_v20_Figure_06.pdf` | 图件 | 29 KB | `Figure_06.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Figures/Figure_06.pdf` |
+| `IJEPES_v20_Figure_07.pdf` | 图件 | 34 KB | `Figure_07.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Figures/Figure_07.pdf` |
+| `IJEPES_v20_Figure_08.pdf` | 图件 | 35 KB | `Figure_08.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Figures/Figure_08.pdf` |
+| `IJEPES_v20_Figure_09.pdf` | 图件 | 29 KB | `Figure_09.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Figures/Figure_09.pdf` |
+| `IJEPES_v20_Figure_10.pdf` | 图件 | 30 KB | `Figure_10.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Figures/Figure_10.pdf` |
+| `IJEPES_v20_Figure_11.pdf` | 图件 | 30 KB | `Figure_11.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20/Figures/Figure_11.pdf` |
+| `IJEPES_v21.docx` | v21 主稿（当前推荐稿） | 7.2 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/IJEPES_v21.docx` |
+| `IJEPES_v21.pdf` | v21 主稿（当前推荐稿） | 2.8 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/IJEPES_v21.pdf` |
+| `IJEPES_v21_Supplement.docx` | v21 补充材料 | 4.2 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/IJEPES_v21_Supplement.docx` |
+| `IJEPES_v21_Supplement.pdf` | v21 补充材料 | 3.0 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/IJEPES_v21_Supplement.pdf` |
+| `IJEPES_v21_Submission.zip` | v21 投稿包 | 10.4 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/IJEPES_v21_Submission.zip` |
+| `Submission_v19-21_Archive.zip` | 合并档案（v19+v20+v21+Figures+GitHub，原 投稿v19-21.zip） | 48.0 MB | `投稿v19-21.zip` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/投稿v19-21.zip` |
+| `Submission_v19-21_GitHub.zip` | 合并 GitHub 复现包（原 投稿v19-21_GitHub.zip） | 5.1 MB | `投稿v19-21_GitHub.zip` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/投稿v19-21_GitHub.zip` |
+| `00_v19-21_Archive_Index_CN.md` | 合并档案索引（原 index.md） | 3 KB | `index.md` | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v21/index.md` |
+| `00_v19-21_Replication_README_EN.md` | 复现包 README（原 public.md） | 2 KB | `public.md` | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v21/public.md` |
+| `IJEPES_v21_Highlights.docx` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Ancillary/IJEPES_v21_Highlights.docx` |
+| `IJEPES_v21_Highlights.pdf` | Ancillary | 26 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Ancillary/IJEPES_v21_Highlights.pdf` |
+| `IJEPES_v21_Cover_Letter_Draft.docx` | Ancillary | 39 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Ancillary/IJEPES_v21_Cover_Letter_Draft.docx` |
+| `IJEPES_v21_Cover_Letter_Draft.pdf` | Ancillary | 58 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Ancillary/IJEPES_v21_Cover_Letter_Draft.pdf` |
+| `IJEPES_v21_Competing_Interest.docx` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Ancillary/IJEPES_v21_Competing_Interest.docx` |
+| `IJEPES_v21_Competing_Interest.pdf` | Ancillary | 38 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Ancillary/IJEPES_v21_Competing_Interest.pdf` |
+| `IJEPES_v21_Figure_Captions.docx` | Ancillary | 39 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Ancillary/IJEPES_v21_Figure_Captions.docx` |
+| `IJEPES_v21_Figure_Captions.pdf` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Ancillary/IJEPES_v21_Figure_Captions.pdf` |
+| `IJEPES_v21_Graphical_Abstract.pdf` | Ancillary | 35 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Ancillary/IJEPES_v21_Graphical_Abstract.pdf` |
+| `IJEPES_v21_Figure_01.pdf` | 图件 | 72 KB | `Figure_01.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Figures/Figure_01.pdf` |
+| `IJEPES_v21_Figure_02.pdf` | 图件 | 93 KB | `Figure_02.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Figures/Figure_02.pdf` |
+| `IJEPES_v21_Figure_03.pdf` | 图件 | 104 KB | `Figure_03.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Figures/Figure_03.pdf` |
+| `IJEPES_v21_Figure_04.pdf` | 图件 | 48 KB | `Figure_04.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Figures/Figure_04.pdf` |
+| `IJEPES_v21_Figure_05.pdf` | 图件 | 28 KB | `Figure_05.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Figures/Figure_05.pdf` |
+| `IJEPES_v21_Figure_06.pdf` | 图件 | 29 KB | `Figure_06.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Figures/Figure_06.pdf` |
+| `IJEPES_v21_Figure_07.pdf` | 图件 | 34 KB | `Figure_07.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Figures/Figure_07.pdf` |
+| `IJEPES_v21_Figure_08.pdf` | 图件 | 35 KB | `Figure_08.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Figures/Figure_08.pdf` |
+| `IJEPES_v21_Figure_09.pdf` | 图件 | 29 KB | `Figure_09.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Figures/Figure_09.pdf` |
+| `IJEPES_v21_Figure_10.pdf` | 图件 | 30 KB | `Figure_10.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Figures/Figure_10.pdf` |
+| `IJEPES_v21_Figure_11.pdf` | 图件 | 30 KB | `Figure_11.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Figures/Figure_11.pdf` |
 
 ## 重复件与未上传材料
 
