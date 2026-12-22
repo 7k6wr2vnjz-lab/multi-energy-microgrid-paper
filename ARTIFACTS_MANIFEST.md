@@ -1,7 +1,7 @@
 # ARTIFACTS_MANIFEST — 版本产物清单（GitHub Releases）
 
 本文件记录 v1–v15（含 v13.1）、v15.1 修订版以及 IJEPES v16/v17 投稿线的**配套产物**（图件包、复现包、投稿包、审阅包、Cover Letter、Graphical Abstract、修订/核查说明、评估报告等）与版本的对应关系。
-所有产物均以原始文件名挂载在对应版本的 GitHub Release 附件中，原文件位置未改动、未删除。
+所有产物按版本挂载在 GitHub Release 附件中（GitHub 附件名不支持非 ASCII 字符，中文名文件使用 ASCII 别名，原文件名见「原始文件名」列）；原文件位置未改动、未删除。
 
 仓库：<https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper>（private）
 
@@ -35,240 +35,242 @@
 
 初版稿件（CN 修订稿、EN 稿）的原始数据/代码/实验复现包。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `04_原始数据代码与新增实验复现包.zip` | 复现包 | 11.9 MB | `~/Documents/Codex/2026-12-16/microgrid-paper-v2/work/v1/04_原始数据代码与新增实验复现包.zip` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `04_Reproducibility_Code_and_New_Experiments.zip` | 复现包 | 11.9 MB | `04_原始数据代码与新增实验复现包.zip` | `~/Documents/Codex/2026-12-16/microgrid-paper-v2/work/v1/04_原始数据代码与新增实验复现包.zip` |
 
 ### v2（1 个附件）
 
 第二版中英文稿的复算数据与双语图件。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `04_第二版复算数据与双语图件.zip` | 复现包/图件 | 3.5 MB | `~/Documents/Codex/2026-12-16/microgrid-paper-v2/outputs/04_第二版复算数据与双语图件.zip` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `04_v2_Recomputed_Data_and_Bilingual_Figures.zip` | 复现包/图件 | 3.5 MB | `04_第二版复算数据与双语图件.zip` | `~/Documents/Codex/2026-12-16/microgrid-paper-v2/outputs/04_第二版复算数据与双语图件.zip` |
 
 ### v3（2 个附件）
 
 英文主稿 v3 的图件包与复现包。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `Multi_Energy_Microgrid_Figures_v3.zip` | 图件包 | 3.8 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Figures_v3.zip` |
-| `Multi_Energy_Microgrid_Reproducibility_v3.zip` | 复现包 | 6.1 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Reproducibility_v3.zip` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `Multi_Energy_Microgrid_Figures_v3.zip` | 图件包 | 3.8 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Figures_v3.zip` |
+| `Multi_Energy_Microgrid_Reproducibility_v3.zip` | 复现包 | 6.1 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Reproducibility_v3.zip` |
 
 ### v4（2 个附件）
 
 英文主稿 v4 的图件包与重设计图件 PDF。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `Multi_Energy_Microgrid_Figures_v4.zip` | 图件包 | 5.5 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Figures_v4.zip` |
-| `Multi_Energy_Microgrid_Redesigned_Figures_v4.pdf` | 图件预览 | 179 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Redesigned_Figures_v4.pdf` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `Multi_Energy_Microgrid_Figures_v4.zip` | 图件包 | 5.5 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Figures_v4.zip` |
+| `Multi_Energy_Microgrid_Redesigned_Figures_v4.pdf` | 图件预览 | 179 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Redesigned_Figures_v4.pdf` |
 
 ### v5（3 个附件）
 
 英文主稿 v5 的图件包、复现包与新图 PDF。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `Multi_Energy_Microgrid_Figures_v5.zip` | 图件包 | 6.7 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Figures_v5.zip` |
-| `Multi_Energy_Microgrid_Reproducibility_v5.zip` | 复现包 | 15.8 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Reproducibility_v5.zip` |
-| `Multi_Energy_Microgrid_New_Figures_v5.pdf` | 图件预览 | 75 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_New_Figures_v5.pdf` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `Multi_Energy_Microgrid_Figures_v5.zip` | 图件包 | 6.7 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Figures_v5.zip` |
+| `Multi_Energy_Microgrid_Reproducibility_v5.zip` | 复现包 | 15.8 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Reproducibility_v5.zip` |
+| `Multi_Energy_Microgrid_New_Figures_v5.pdf` | 图件预览 | 75 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_New_Figures_v5.pdf` |
 
 ### v6（4 个附件）
 
 英文主稿 v6 与补充材料 v6 的图件包、复现包、Markdown 打包与复现说明。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `Multi_Energy_Microgrid_Figures_v6.zip` | 图件包 | 6.4 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Figures_v6.zip` |
-| `Multi_Energy_Microgrid_Reproducibility_v6.zip` | 复现包 | 37.9 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Reproducibility_v6.zip` |
-| `Multi_Energy_Microgrid_Markdown_v6.zip` | Markdown 打包 | 5.8 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Markdown_v6.zip` |
-| `Multi_Energy_Microgrid_Reproduction_Notes_v6.md` | 复现说明 | 4 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Reproduction_Notes_v6.md` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `Multi_Energy_Microgrid_Figures_v6.zip` | 图件包 | 6.4 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Figures_v6.zip` |
+| `Multi_Energy_Microgrid_Reproducibility_v6.zip` | 复现包 | 37.9 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Reproducibility_v6.zip` |
+| `Multi_Energy_Microgrid_Markdown_v6.zip` | Markdown 打包 | 5.8 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Markdown_v6.zip` |
+| `Multi_Energy_Microgrid_Reproduction_Notes_v6.md` | 复现说明 | 4 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Reproduction_Notes_v6.md` |
 
 ### v7（1 个附件）
 
 中英文主稿 v7 的 Markdown 打包。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `Multi_Energy_Microgrid_Markdown_v7.zip` | Markdown 打包 | 4.3 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Markdown_v7.zip` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `Multi_Energy_Microgrid_Markdown_v7.zip` | Markdown 打包 | 4.3 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_Markdown_v7.zip` |
 
 ### v8（2 个附件）
 
 中英文主稿 v8 的源数据与结果包、投稿前核查清单。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `Multi_Energy_Microgrid_V8_Source_and_Results.zip` | 源数据与结果 | 47.8 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V8_Source_and_Results.zip` |
-| `V8_投稿前核查清单_CN.md` | 核查清单 | 3 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V8_投稿前核查清单_CN.md` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `Multi_Energy_Microgrid_V8_Source_and_Results.zip` | 源数据与结果 | 47.8 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V8_Source_and_Results.zip` |
+| `V8_PreSubmission_Checklist_CN.md` | 核查清单 | 3 KB | `V8_投稿前核查清单_CN.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/V8_投稿前核查清单_CN.md` |
 
 ### v9（4 个附件）
 
 中英文主稿 v9 的源数据与结果包、Markdown+图件包、投稿前核查清单、过程数据 zip。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `Multi_Energy_Microgrid_V9_Source_and_Results.zip` | 源数据与结果 | 58.1 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V9_Source_and_Results.zip` |
-| `Multi_Energy_Microgrid_V9_Markdown_and_Figures.zip` | Markdown+图件 | 10.3 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V9_Markdown_and_Figures.zip` |
-| `V9_投稿前核查清单_CN.md` | 核查清单 | 3 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V9_投稿前核查清单_CN.md` |
-| `revision_v9.zip` | 过程数据（hourly 审计探针） | 25 KB | `~/Desktop/revision_v9.zip` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `Multi_Energy_Microgrid_V9_Source_and_Results.zip` | 源数据与结果 | 58.1 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V9_Source_and_Results.zip` |
+| `Multi_Energy_Microgrid_V9_Markdown_and_Figures.zip` | Markdown+图件 | 10.3 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V9_Markdown_and_Figures.zip` |
+| `V9_PreSubmission_Checklist_CN.md` | 核查清单 | 3 KB | `V9_投稿前核查清单_CN.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/V9_投稿前核查清单_CN.md` |
+| `revision_v9.zip` | 过程数据（hourly 审计探针） | 25 KB | 同左 | `~/Desktop/revision_v9.zip` |
 
 ### v10（3 个附件）
 
 v10 的源数据与结果包、Markdown+图件包、导师审阅与投稿前核查。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `Multi_Energy_Microgrid_V10_Source_and_Results.zip` | 源数据与结果 | 69.7 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V10_Source_and_Results.zip` |
-| `Multi_Energy_Microgrid_V10_Markdown_and_Figures.zip` | Markdown+图件 | 10.0 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V10_Markdown_and_Figures.zip` |
-| `V10_导师审阅与投稿前核查_CN.md` | 核查清单 | 3 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V10_导师审阅与投稿前核查_CN.md` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `Multi_Energy_Microgrid_V10_Source_and_Results.zip` | 源数据与结果 | 69.7 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V10_Source_and_Results.zip` |
+| `Multi_Energy_Microgrid_V10_Markdown_and_Figures.zip` | Markdown+图件 | 10.0 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V10_Markdown_and_Figures.zip` |
+| `V10_Advisor_Review_and_PreSubmission_Checklist_CN.md` | 核查清单 | 3 KB | `V10_导师审阅与投稿前核查_CN.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/V10_导师审阅与投稿前核查_CN.md` |
 
 ### v11（2 个附件）
 
 v11 的修订与结果包、导师审阅修改核查。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `Multi_Energy_Microgrid_V11_Revisions_and_Results.zip` | 修订与结果 | 13.4 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V11_Revisions_and_Results.zip` |
-| `V11_导师审阅_修改结果与核查.md` | 审阅核查 | 4 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V11_导师审阅_修改结果与核查.md` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `Multi_Energy_Microgrid_V11_Revisions_and_Results.zip` | 修订与结果 | 13.4 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V11_Revisions_and_Results.zip` |
+| `V11_Advisor_Review_Revisions_and_Check_CN.md` | 审阅核查 | 4 KB | `V11_导师审阅_修改结果与核查.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/V11_导师审阅_修改结果与核查.md` |
 
 ### v12（5 个附件）
 
 v12 的稿件与投稿包、Cover Letter、Highlights、修订说明与导师确认单。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `Multi_Energy_Microgrid_V12_Manuscript_and_Submission_Pack.zip` | 投稿包 | 30.3 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V12_Manuscript_and_Submission_Pack.zip` |
-| `Cover_Letter_v12_AUTHOR_REVIEW.docx` | Cover Letter | 37 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Cover_Letter_v12_AUTHOR_REVIEW.docx` |
-| `Highlights_v12.docx` | Highlights | 37 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Highlights_v12.docx` |
-| `V12_修订说明.md` | 修订说明 | 2 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V12_修订说明.md` |
-| `V12_导师确认与投稿检查.md` | 核查清单 | 2 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V12_导师确认与投稿检查.md` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `Multi_Energy_Microgrid_V12_Manuscript_and_Submission_Pack.zip` | 投稿包 | 30.3 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V12_Manuscript_and_Submission_Pack.zip` |
+| `Cover_Letter_v12_AUTHOR_REVIEW.docx` | Cover Letter | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Cover_Letter_v12_AUTHOR_REVIEW.docx` |
+| `Highlights_v12.docx` | Highlights | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Highlights_v12.docx` |
+| `V12_Revision_Notes_CN.md` | 修订说明 | 2 KB | `V12_修订说明.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/V12_修订说明.md` |
+| `V12_Advisor_Confirmation_and_Submission_Check_CN.md` | 核查清单 | 2 KB | `V12_导师确认与投稿检查.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/V12_导师确认与投稿检查.md` |
 
 ### v13（7 个附件）
 
 v13 的 Energy 投稿包、Cover Letter、Graphical Abstract、投稿清单、验收说明与投稿评估。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `Multi_Energy_Microgrid_V13_Energy_Submission_Pack.zip` | 投稿包 | 57.1 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V13_Energy_Submission_Pack.zip` |
-| `Cover_Letter_v13_Energy_AUTHOR_REVIEW.docx` | Cover Letter | 38 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Cover_Letter_v13_Energy_AUTHOR_REVIEW.docx` |
-| `Graphical_Abstract_v13.png` | Graphical Abstract | 224 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Graphical_Abstract_v13.png` |
-| `Graphical_Abstract_v13.pdf` | Graphical Abstract | 52 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Graphical_Abstract_v13.pdf` |
-| `V13_作者确认与Energy投稿清单.md` | 投稿清单 | 2 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V13_作者确认与Energy投稿清单.md` |
-| `V13_修订与验收说明.md` | 验收说明 | 2 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V13_修订与验收说明.md` |
-| `微网论文_v13_投稿评估与期刊建议_20261219.md` | 投稿评估报告 | 38 KB | `~/WorkBuddy/2026-12-19-02-58-32/交付/微网论文_v13_投稿评估与期刊建议_20261219.md` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `Multi_Energy_Microgrid_V13_Energy_Submission_Pack.zip` | 投稿包 | 57.1 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V13_Energy_Submission_Pack.zip` |
+| `Cover_Letter_v13_Energy_AUTHOR_REVIEW.docx` | Cover Letter | 38 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Cover_Letter_v13_Energy_AUTHOR_REVIEW.docx` |
+| `Graphical_Abstract_v13.png` | Graphical Abstract | 224 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Graphical_Abstract_v13.png` |
+| `Graphical_Abstract_v13.pdf` | Graphical Abstract | 52 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Graphical_Abstract_v13.pdf` |
+| `V13_Author_Confirmation_and_Energy_Submission_Checklist_CN.md` | 投稿清单 | 2 KB | `V13_作者确认与Energy投稿清单.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/V13_作者确认与Energy投稿清单.md` |
+| `V13_Revision_and_Acceptance_Notes_CN.md` | 验收说明 | 2 KB | `V13_修订与验收说明.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/V13_修订与验收说明.md` |
+| `V13_Submission_Evaluation_and_Journal_Advice_20261219.md` | 投稿评估报告 | 38 KB | `微网论文_v13_投稿评估与期刊建议_20261219.md` | `~/WorkBuddy/2026-12-19-02-58-32/交付/微网论文_v13_投稿评估与期刊建议_20261219.md` |
 
 ### v13.1（0 个附件）
 
 仅覆盖 EN docx/pdf 的 patch 版本，无额外配套产物（正文见仓库 tag v13.1）。
 
+无额外配套产物。
+
 ### v14（3 个附件）
 
 v14 的投稿审阅包、修订验收说明与投稿评估报告。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `Multi_Energy_Microgrid_V14_Submission_Review_Pack.zip` | 投稿审阅包 | 34.0 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V14_Submission_Review_Pack.zip` |
-| `V14_修订与验收说明.md` | 验收说明 | 4 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V14_修订与验收说明.md` |
-| `微网论文_v14_投稿评估报告_2026-12-21.md` | 投稿评估报告 | 71 KB | `~/WorkBuddy/2026-12-21-00-22-18/交付/微网论文_v14_投稿评估报告_2026-12-21.md` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `Multi_Energy_Microgrid_V14_Submission_Review_Pack.zip` | 投稿审阅包 | 34.0 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V14_Submission_Review_Pack.zip` |
+| `V14_Revision_and_Acceptance_Notes_CN.md` | 验收说明 | 4 KB | `V14_修订与验收说明.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/V14_修订与验收说明.md` |
+| `V14_Submission_Evaluation_Report_20261221.md` | 投稿评估报告 | 71 KB | `微网论文_v14_投稿评估报告_2026-12-21.md` | `~/WorkBuddy/2026-12-21-00-22-18/交付/微网论文_v14_投稿评估报告_2026-12-21.md` |
 
 ### v15（16 个附件）
 
 v15 的审阅包、作者材料、数值验证、Review 副本、Graphical Abstract、修订核对、中文稿审校、中文单栏初版与组会讲解稿。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `Multi_Energy_Microgrid_V15_Review_Pack.zip` | 审阅包 | 26.9 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V15_Review_Pack.zip` |
-| `V15_Author_Materials.zip` | 作者材料包 | 249 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_Author_Materials.zip` |
-| `V15_Numerical_Verification.zip` | 数值验证包 | 2.1 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_Numerical_Verification.zip` |
-| `V15_Review_Copy.docx` | 审阅副本 | 2.0 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_Review_Copy.docx` |
-| `V15_Supplement_Review.html` | 补充材料审阅页 | 2.1 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_Supplement_Review.html` |
-| `Graphical_Abstract_v15.png` | Graphical Abstract | 224 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Graphical_Abstract_v15.png` |
-| `Graphical_Abstract_v15.pdf` | Graphical Abstract | 52 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/Graphical_Abstract_v15.pdf` |
-| `V15_修订与投稿核对.md` | 修订核对 | 6 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_修订与投稿核对.md` |
-| `V15_CN_Editing_Log.docx` | 中文稿审校记录 | 122 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_CN_Editing_Log.docx` |
-| `V15_CN_Review.docx` | 中文稿审阅副本 | 905 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_CN_Review.docx` |
-| `V15_CN_Review.pdf` | 中文稿审阅副本 | 1.6 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_CN_Review.pdf` |
-| `多能微电网_v15_中文版_2026-12-21.zip` | 中文单栏初版（docx/pdf/md 打包） | 9.1 MB | `~/WorkBuddy/2026-12-21-10-40-54/交付/多能微电网_v15_中文版_2026-12-21.zip` |
-| `Multi_Energy_Microgrid_Manuscript_v15_CN_单栏初版.md` | 中文单栏初版（md） | 87 KB | `~/WorkBuddy/2026-12-21-10-40-54/交付/Multi_Energy_Microgrid_Manuscript_v15_CN.md` |
-| `张源凯包头论文_v15_EN.pdf` | v15 EN 重渲染发送版 | 3.0 MB | `~/Documents/Codex/Multi_Energy_Microgrid_Manuscript_v15_EN.pdf` |
-| `组会汇报_论文讲解稿与PPT结构_20261221.md` | 组会讲解稿 | 73 KB | `~/WorkBuddy/2026-12-21-11-33-23/组会汇报_论文讲解稿与PPT结构.md` |
-| `微网论文_v15中文稿_复审报告_20261221.md` | 复审报告 | 24 KB | `~/WorkBuddy/2026-12-19-02-58-32/交付/微网论文_v15中文稿_复审报告_20261221.md` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `Multi_Energy_Microgrid_V15_Review_Pack.zip` | 审阅包 | 26.9 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Multi_Energy_Microgrid_V15_Review_Pack.zip` |
+| `V15_Author_Materials.zip` | 作者材料包 | 249 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_Author_Materials.zip` |
+| `V15_Numerical_Verification.zip` | 数值验证包 | 2.1 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_Numerical_Verification.zip` |
+| `V15_Review_Copy.docx` | 审阅副本 | 2.0 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_Review_Copy.docx` |
+| `V15_Supplement_Review.html` | 补充材料审阅页 | 2.1 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_Supplement_Review.html` |
+| `Graphical_Abstract_v15.png` | Graphical Abstract | 224 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Graphical_Abstract_v15.png` |
+| `Graphical_Abstract_v15.pdf` | Graphical Abstract | 52 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/Graphical_Abstract_v15.pdf` |
+| `V15_Revision_and_Submission_Check_CN.md` | 修订核对 | 6 KB | `V15_修订与投稿核对.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_修订与投稿核对.md` |
+| `V15_CN_Editing_Log.docx` | 中文稿审校记录 | 122 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_CN_Editing_Log.docx` |
+| `V15_CN_Review.docx` | 中文稿审阅副本 | 905 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_CN_Review.docx` |
+| `V15_CN_Review.pdf` | 中文稿审阅副本 | 1.6 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/V15_CN_Review.pdf` |
+| `V15_CN_SingleColumn_Draft_20261221.zip` | 中文单栏初版（docx/pdf/md 打包） | 9.1 MB | `多能微电网_v15_中文版_2026-12-21.zip` | `~/WorkBuddy/2026-12-21-10-40-54/交付/多能微电网_v15_中文版_2026-12-21.zip` |
+| `Multi_Energy_Microgrid_Manuscript_v15_CN_single_column_draft.md` | 中文单栏初版（md） | 87 KB | `Multi_Energy_Microgrid_Manuscript_v15_CN.md` | `~/WorkBuddy/2026-12-21-10-40-54/交付/Multi_Energy_Microgrid_Manuscript_v15_CN.md` |
+| `Zhang_Yuankai_Baotou_v15_EN.pdf` | v15 EN 重渲染发送版 | 3.0 MB | `Multi_Energy_Microgrid_Manuscript_v15_EN.pdf` | `~/Documents/Codex/Multi_Energy_Microgrid_Manuscript_v15_EN.pdf` |
+| `Group_Meeting_Presentation_Script_20261221.md` | 组会讲解稿 | 73 KB | `组会汇报_论文讲解稿与PPT结构.md` | `~/WorkBuddy/2026-12-21-11-33-23/组会汇报_论文讲解稿与PPT结构.md` |
+| `V15_CN_Review_Report_20261221.md` | 复审报告 | 24 KB | `微网论文_v15中文稿_复审报告_20261221.md` | `~/WorkBuddy/2026-12-19-02-58-32/交付/微网论文_v15中文稿_复审报告_20261221.md` |
 
 ### v15.1（11 个附件）
 
 v15 之后的正文修订：英文标题改为 Resilience planning of networked multi-energy microgrids with zonal critical load service constraints，摘要与关键词重写，CN 与补充材料同步。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `Multi_Energy_Microgrid_Manuscript_v15_EN.docx` | 修订版主稿 EN | 6.2 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/Multi_Energy_Microgrid_Manuscript_v15_EN.docx` |
-| `Multi_Energy_Microgrid_Manuscript_v15_EN.pdf` | 修订版主稿 EN | 1.3 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/Multi_Energy_Microgrid_Manuscript_v15_EN.pdf` |
-| `Multi_Energy_Microgrid_Manuscript_v15_EN.md` | 修订版主稿 EN | 97 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/Multi_Energy_Microgrid_Manuscript_v15_EN.md` |
-| `Multi_Energy_Microgrid_Manuscript_v15_CN.docx` | 修订版主稿 CN | 6.2 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/Multi_Energy_Microgrid_Manuscript_v15_CN.docx` |
-| `Multi_Energy_Microgrid_Manuscript_v15_CN.pdf` | 修订版主稿 CN | 1.7 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/Multi_Energy_Microgrid_Manuscript_v15_CN.pdf` |
-| `Multi_Energy_Microgrid_Supplement_v15.md` | 修订版补充材料 | 100 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/Multi_Energy_Microgrid_Supplement_v15.md` |
-| `Multi_Energy_Microgrid_Supplement_v15.html` | 修订版补充材料 HTML | 6.4 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/Multi_Energy_Microgrid_Supplement_v15.html` |
-| `V15_Review_Copy.docx` | 审阅副本 | 2.0 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/V15_Review_Copy.docx` |
-| `V15_CN_Review.docx` | 中文审阅副本 | 905 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/V15_CN_Review.docx` |
-| `V15_Supplement_Review.html` | 补充材料审阅页 | 2.1 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/V15_Supplement_Review.html` |
-| `V15_Author_Materials.zip` | 作者材料包 | 249 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/V15_Author_Materials.zip` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `Multi_Energy_Microgrid_Manuscript_v15_EN.docx` | 修订版主稿 EN | 6.2 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/Multi_Energy_Microgrid_Manuscript_v15_EN.docx` |
+| `Multi_Energy_Microgrid_Manuscript_v15_EN.pdf` | 修订版主稿 EN | 1.3 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/Multi_Energy_Microgrid_Manuscript_v15_EN.pdf` |
+| `Multi_Energy_Microgrid_Manuscript_v15_EN.md` | 修订版主稿 EN | 97 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/Multi_Energy_Microgrid_Manuscript_v15_EN.md` |
+| `Multi_Energy_Microgrid_Manuscript_v15_CN.docx` | 修订版主稿 CN | 6.2 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/Multi_Energy_Microgrid_Manuscript_v15_CN.docx` |
+| `Multi_Energy_Microgrid_Manuscript_v15_CN.pdf` | 修订版主稿 CN | 1.7 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/Multi_Energy_Microgrid_Manuscript_v15_CN.pdf` |
+| `Multi_Energy_Microgrid_Supplement_v15.md` | 修订版补充材料 | 100 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/Multi_Energy_Microgrid_Supplement_v15.md` |
+| `Multi_Energy_Microgrid_Supplement_v15.html` | 修订版补充材料 HTML | 6.4 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/Multi_Energy_Microgrid_Supplement_v15.html` |
+| `V15_Review_Copy.docx` | 审阅副本 | 2.0 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/V15_Review_Copy.docx` |
+| `V15_CN_Review.docx` | 中文审阅副本 | 905 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/V15_CN_Review.docx` |
+| `V15_Supplement_Review.html` | 补充材料审阅页 | 2.1 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/V15_Supplement_Review.html` |
+| `V15_Author_Materials.zip` | 作者材料包 | 249 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/v15_revised/V15_Author_Materials.zip` |
 
 ### v16（15 个附件）
 
 IJEPES 投稿线 v16（独立于 v1–v15 主线，正文以本 Release 附件为准，未并入 main 稿件树）。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `IJEPES_v16.docx` | 主稿 | 604 KB | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/IJEPES_v16.docx` |
-| `IJEPES_v16.pdf` | 主稿 | 993 KB | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/IJEPES_v16.pdf` |
-| `IJEPES_v16_Highlights.docx` | Ancillary | 37 KB | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Ancillary/IJEPES_v16_Highlights.docx` |
-| `IJEPES_v16_Cover_Letter_Draft.docx` | Ancillary | 39 KB | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Ancillary/IJEPES_v16_Cover_Letter_Draft.docx` |
-| `IJEPES_v16_Competing_Interest.docx` | Ancillary | 37 KB | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Ancillary/IJEPES_v16_Competing_Interest.docx` |
-| `IJEPES_v16_Figure_Captions.docx` | Ancillary | 37 KB | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Ancillary/IJEPES_v16_Figure_Captions.docx` |
-| `IJEPES_v16_Supplement.docx` | 补充材料 | 1.3 MB | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Supplement/IJEPES_v16_Supplement.docx` |
-| `IJEPES_v16_Supplement.pdf` | 补充材料 | 2.3 MB | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Supplement/IJEPES_v16_Supplement.pdf` |
-| `IJEPES_v16_作者核对单.docx` | 作者核对单 | 42 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v16/IJEPES_v16_作者核对单.docx` |
-| `IJEPES_v16_Numerical_Audit.zip` | 数值审计包 | 2.0 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v16/IJEPES_v16_Numerical_Audit.zip` |
-| `IJEPES_v16_Author_Review.zip` | 作者审阅包 | 4.4 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v16/IJEPES_v16_Author_Review.zip` |
-| `IJEPES_v16_Figure_01.pdf` | 图件 | 44 KB | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Figures/Figure_01.pdf` |
-| `IJEPES_v16_Figure_02.pdf` | 图件 | 23 KB | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Figures/Figure_02.pdf` |
-| `IJEPES_v16_Figure_03.pdf` | 图件 | 24 KB | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Figures/Figure_03.pdf` |
-| `IJEPES_v16_Figure_04.pdf` | 图件 | 23 KB | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Figures/Figure_04.pdf` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `IJEPES_v16.docx` | 主稿 | 604 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/IJEPES_v16.docx` |
+| `IJEPES_v16.pdf` | 主稿 | 993 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/IJEPES_v16.pdf` |
+| `IJEPES_v16_Highlights.docx` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Ancillary/IJEPES_v16_Highlights.docx` |
+| `IJEPES_v16_Cover_Letter_Draft.docx` | Ancillary | 39 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Ancillary/IJEPES_v16_Cover_Letter_Draft.docx` |
+| `IJEPES_v16_Competing_Interest.docx` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Ancillary/IJEPES_v16_Competing_Interest.docx` |
+| `IJEPES_v16_Figure_Captions.docx` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Ancillary/IJEPES_v16_Figure_Captions.docx` |
+| `IJEPES_v16_Supplement.docx` | 补充材料 | 1.3 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Supplement/IJEPES_v16_Supplement.docx` |
+| `IJEPES_v16_Supplement.pdf` | 补充材料 | 2.3 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Supplement/IJEPES_v16_Supplement.pdf` |
+| `IJEPES_v16_Author_Checklist.docx` | 作者核对单 | 42 KB | `IJEPES_v16_作者核对单.docx` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v16/IJEPES_v16_作者核对单.docx` |
+| `IJEPES_v16_Numerical_Audit.zip` | 数值审计包 | 2.0 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v16/IJEPES_v16_Numerical_Audit.zip` |
+| `IJEPES_v16_Author_Review.zip` | 作者审阅包 | 4.4 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v16/IJEPES_v16_Author_Review.zip` |
+| `IJEPES_v16_Figure_01.pdf` | 图件 | 44 KB | `Figure_01.pdf` | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Figures/Figure_01.pdf` |
+| `IJEPES_v16_Figure_02.pdf` | 图件 | 23 KB | `Figure_02.pdf` | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Figures/Figure_02.pdf` |
+| `IJEPES_v16_Figure_03.pdf` | 图件 | 24 KB | `Figure_03.pdf` | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Figures/Figure_03.pdf` |
+| `IJEPES_v16_Figure_04.pdf` | 图件 | 23 KB | `Figure_04.pdf` | `~/Documents/Codex/2026-12-17/new-chat/work/ijepes_v17/base/Figures/Figure_04.pdf` |
 
 ### v17（27 个附件）
 
 IJEPES 投稿线 v17（独立于 v1–v15 主线，正文以本 Release 附件为准，未并入 main 稿件树）。
 
-| Release 附件 | 类别 | 大小 | 原始位置 |
-|---|---|---|---|
-| `00_作者审阅说明.md` | 说明 | 4 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/00_作者审阅说明.md` |
-| `IJEPES_v17.docx` | 主稿 | 4.8 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17.docx` |
-| `IJEPES_v17.pdf` | 主稿 | 2.2 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17.pdf` |
-| `IJEPES_v17_Supplement.docx` | 补充材料 | 1.3 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17_Supplement.docx` |
-| `IJEPES_v17_Supplement.pdf` | 补充材料 | 1.8 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17_Supplement.pdf` |
-| `IJEPES_v17_Author_Review.zip` | 作者审阅包 | 17.4 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17_Author_Review.zip` |
-| `IJEPES_v17_Replication.zip` | 复现包 | 4.1 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17_Replication.zip` |
-| `IJEPES_v17_Extended.docx` | 扩展版 | 4.8 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Extended/IJEPES_v17_Extended.docx` |
-| `IJEPES_v17_Extended.pdf` | 扩展版 | 2.6 MB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Extended/IJEPES_v17_Extended.pdf` |
-| `IJEPES_v17_Highlights.docx` | Ancillary | 37 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Highlights.docx` |
-| `IJEPES_v17_Highlights.pdf` | Ancillary | 25 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Highlights.pdf` |
-| `IJEPES_v17_Cover_Letter_Draft.docx` | Ancillary | 39 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Cover_Letter_Draft.docx` |
-| `IJEPES_v17_Cover_Letter_Draft.pdf` | Ancillary | 40 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Cover_Letter_Draft.pdf` |
-| `IJEPES_v17_Competing_Interest.docx` | Ancillary | 37 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Competing_Interest.docx` |
-| `IJEPES_v17_Competing_Interest.pdf` | Ancillary | 37 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Competing_Interest.pdf` |
-| `IJEPES_v17_Figure_Captions.docx` | Ancillary | 38 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Figure_Captions.docx` |
-| `IJEPES_v17_Figure_Captions.pdf` | Ancillary | 41 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Figure_Captions.pdf` |
-| `IJEPES_v17_Figure_01.pdf` | 图件 | 72 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_01.pdf` |
-| `IJEPES_v17_Figure_02.pdf` | 图件 | 93 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_02.pdf` |
-| `IJEPES_v17_Figure_03.pdf` | 图件 | 104 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_03.pdf` |
-| `IJEPES_v17_Figure_04.pdf` | 图件 | 48 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_04.pdf` |
-| `IJEPES_v17_Figure_05.pdf` | 图件 | 28 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_05.pdf` |
-| `IJEPES_v17_Figure_06.pdf` | 图件 | 28 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_06.pdf` |
-| `IJEPES_v17_Figure_07.pdf` | 图件 | 34 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_07.pdf` |
-| `IJEPES_v17_Figure_08.pdf` | 图件 | 35 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_08.pdf` |
-| `IJEPES_v17_Figure_09.pdf` | 图件 | 29 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_09.pdf` |
-| `IJEPES_v17_Figure_10.pdf` | 图件 | 30 KB | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_10.pdf` |
+| Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
+|---|---|---|---|---|
+| `00_作者审阅说明.md` | 说明 | 4 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/00_作者审阅说明.md` |
+| `IJEPES_v17.docx` | 主稿 | 4.8 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17.docx` |
+| `IJEPES_v17.pdf` | 主稿 | 2.2 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17.pdf` |
+| `IJEPES_v17_Supplement.docx` | 补充材料 | 1.3 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17_Supplement.docx` |
+| `IJEPES_v17_Supplement.pdf` | 补充材料 | 1.8 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17_Supplement.pdf` |
+| `IJEPES_v17_Author_Review.zip` | 作者审阅包 | 17.4 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17_Author_Review.zip` |
+| `IJEPES_v17_Replication.zip` | 复现包 | 4.1 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17_Replication.zip` |
+| `IJEPES_v17_Extended.docx` | 扩展版 | 4.8 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Extended/IJEPES_v17_Extended.docx` |
+| `IJEPES_v17_Extended.pdf` | 扩展版 | 2.6 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Extended/IJEPES_v17_Extended.pdf` |
+| `IJEPES_v17_Highlights.docx` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Highlights.docx` |
+| `IJEPES_v17_Highlights.pdf` | Ancillary | 25 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Highlights.pdf` |
+| `IJEPES_v17_Cover_Letter_Draft.docx` | Ancillary | 39 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Cover_Letter_Draft.docx` |
+| `IJEPES_v17_Cover_Letter_Draft.pdf` | Ancillary | 40 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Cover_Letter_Draft.pdf` |
+| `IJEPES_v17_Competing_Interest.docx` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Competing_Interest.docx` |
+| `IJEPES_v17_Competing_Interest.pdf` | Ancillary | 37 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Competing_Interest.pdf` |
+| `IJEPES_v17_Figure_Captions.docx` | Ancillary | 38 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Figure_Captions.docx` |
+| `IJEPES_v17_Figure_Captions.pdf` | Ancillary | 41 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Ancillary/IJEPES_v17_Figure_Captions.pdf` |
+| `IJEPES_v17_Figure_01.pdf` | 图件 | 72 KB | `Figure_01.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_01.pdf` |
+| `IJEPES_v17_Figure_02.pdf` | 图件 | 93 KB | `Figure_02.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_02.pdf` |
+| `IJEPES_v17_Figure_03.pdf` | 图件 | 104 KB | `Figure_03.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_03.pdf` |
+| `IJEPES_v17_Figure_04.pdf` | 图件 | 48 KB | `Figure_04.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_04.pdf` |
+| `IJEPES_v17_Figure_05.pdf` | 图件 | 28 KB | `Figure_05.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_05.pdf` |
+| `IJEPES_v17_Figure_06.pdf` | 图件 | 28 KB | `Figure_06.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_06.pdf` |
+| `IJEPES_v17_Figure_07.pdf` | 图件 | 34 KB | `Figure_07.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_07.pdf` |
+| `IJEPES_v17_Figure_08.pdf` | 图件 | 35 KB | `Figure_08.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_08.pdf` |
+| `IJEPES_v17_Figure_09.pdf` | 图件 | 29 KB | `Figure_09.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_09.pdf` |
+| `IJEPES_v17_Figure_10.pdf` | 图件 | 30 KB | `Figure_10.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/Figures/Figure_10.pdf` |
 
 ## 重复件与未上传材料
 
