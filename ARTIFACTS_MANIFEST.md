@@ -244,7 +244,7 @@ IJEPES 投稿线 v17（独立于 v1–v15 主线，正文以本 Release 附件�
 
 | Release 附件 | 类别 | 大小 | 原始文件名 | 原始位置 |
 |---|---|---|---|---|
-| `00_作者审阅说明.md` | 说明 | 4 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/00_作者审阅说明.md` |
+| `00_Author_Review_Notes.md` | 说明 | 4 KB | `00_作者审阅说明.md` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/00_作者审阅说明.md` |
 | `IJEPES_v17.docx` | 主稿 | 4.8 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17.docx` |
 | `IJEPES_v17.pdf` | 主稿 | 2.2 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17.pdf` |
 | `IJEPES_v17_Supplement.docx` | 补充材料 | 1.3 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17/IJEPES_v17_Supplement.docx` |
