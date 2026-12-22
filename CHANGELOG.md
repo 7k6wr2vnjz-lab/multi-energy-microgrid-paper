@@ -20,6 +20,7 @@
 | `v13.1` | 2026-12-20 12:54 | v13 英文稿小版本（仅覆盖 EN docx/pdf，其余同 v13）（2 个文件，9.0 MB） |
 | `v14` | 2026-12-20 22:48 | 英文主稿 v14（md/docx/pdf）+ 补充材料 v14.md + Highlights（5 个文件，9.2 MB） |
 | `v15` | 2026-12-21 01:08 | 英文主稿 v15（md/docx/pdf）+ 中文稿 v15（docx/pdf）+ 补充材料 v15.md + Highlights；按 v13 评估意见重写摘要/引言/贡献结构，新增 rho* 判据、持续时间试验、价格与季节敏感性、AC 回代等（7 个文件，18.3 MB） |
+| `v15.1` | 2026-12-21 14:34 | 标题/摘要/关键词修订：EN 标题改为 Resilience planning of networked multi-energy microgrids with zonal critical load service constraints，摘要与关键词重写；CN 与补充材料同步（更新 6 个文件） |
 
 ## 说明
 

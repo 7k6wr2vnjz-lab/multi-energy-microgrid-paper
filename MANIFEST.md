@@ -181,15 +181,14 @@
 | `manuscript/supplement/Multi_Energy_Microgrid_Supplement.md` | `Multi_Energy_Microgrid_Supplement_v15.md` | 97 KB |
 | `manuscript/EN/Highlights.txt` | `Highlights_v15.txt` | 0 KB |
 
-## 未纳入仓库的关联材料
+## 配套产物与 GitHub Releases
 
-以下为过程/分发产物，未入库（原位置保持不变）：
+图件包、复现包、投稿包、审阅包、Cover Letter、Graphical Abstract、修订/核查说明、评估报告等**配套产物**不入 git 历史，而是按版本挂载在 GitHub Release 附件中，完整文件级映射见 `ARTIFACTS_MANIFEST.md`。
 
-| 类别 | 示例 | 原因 |
-|---|---|---|
-| 图件/复现/投稿打包 zip | `Figures_v3..v6.zip`、`Reproducibility_v3/5/6.zip`、`V10_Source_and_Results.zip` … `V15_Author_Materials.zip`、`V15_Review_Pack.zip` | 压缩包，二进制重复，可挂 GitHub Release |
-| 审阅包/审阅副本 | `V14_Submission_Review_Pack.zip`、`V15_Review_Copy.docx`、`v15_revised/` | 审阅过程文件，非稿件本体 |
-| 派生渲染 | `Multi_Energy_Microgrid_Supplement_v15.html` | 由 supplement v15.md 渲染 |
-| 另一条修订线 / 开题材料 | `05_IJEPES_英文投稿稿.docx`（2026-12-20 11:35）、`03/07/09` 开题报告与登记表 | 不属本论文 v1–v15 主线 |
-| 评估/复审报告 | `微网论文_v13_投稿评估与期刊建议_20261219.md`、`微网论文_v15中文稿_复审报告_20261221.md` | 位于 `~/WorkBuddy/2026-12-19-02-58-32/交付/`，可按需另存 |
-| 桌面/下载/微信副本 | `~/Desktop/张源凯包头论文V15_CN.pdf`、`~/Downloads/Multi_Energy_Microgrid_Manuscript_v15_EN.md` 等 | 重复副本 |
+| Tag | Release 内容 |
+|---|---|
+| v1–v15（含 v13.1） | 各版本图件/复现/投稿/审阅包、核查清单、评估报告等 |
+| v15.1 | v15 标题/摘要/关键词修订版正文与配套材料（源 `outputs/v15_revised/`，实为正文修订，非审阅副本） |
+| v16 / v17 | IJEPES 投稿线（独立于 v1–v15 主线，正文以 Release 附件为准） |
+
+未上传材料（开题报告系列、术语表维护记录、工作目录中间文件、桌面/下载重复副本）见 `ARTIFACTS_MANIFEST.md` 末尾。
