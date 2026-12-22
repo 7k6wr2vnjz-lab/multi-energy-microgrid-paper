@@ -2,6 +2,8 @@
 
 《面向关键负荷分区保障的互联多能微电网韧性规划》（张源凯，中国科学院大学工程科学学院）的稿件版本档案。
 
+远端：<https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper>（private）
+
 - 收录范围：**v1 → v15**（含 v13.1），中英文主稿 + 补充材料 + Highlights，共 16 个版本快照
 - 版本方式：`main` 上按时间顺序每版一次 commit，每版一个 annotated tag（`v1` … `v15`）；文件名固定去版本号，便于跨版本 `git diff` 文本
 - 仓库性质：**private**（未发表稿件）；原始文件仍留在 `~/Documents/Codex/...` 未做任何移动或删除
