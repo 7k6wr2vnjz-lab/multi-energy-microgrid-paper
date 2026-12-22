@@ -201,23 +201,31 @@ def main():
         print(f"  {tag:<6} {fmt_ts(ts)}  {mode:<5} {len(files):>2} files {human_size(total):>8}  {summary[:60]}")
     if dry:
         return
-    if os.path.exists(os.path.join(REPO, ".git")):
-        sys.exit("refusing: .git already exists")
 
-    run(["git", "init", "-b", "main", "-q"])
-    with open(os.path.join(REPO, ".gitignore"), "w") as f:
-        f.write(GITIGNORE)
-    with open(os.path.join(REPO, ".gitattributes"), "w") as f:
-        f.write(GITATTRIBUTES)
+    have_git = os.path.exists(os.path.join(REPO, ".git"))
+    if have_git:
+        existing = set(run(["git", "tag"]).stdout.split())
+        if not existing:
+            sys.exit("refusing: .git exists but no tags found; inspect repo manually")
+    else:
+        existing = set()
+        run(["git", "init", "-b", "main", "-q"])
+        with open(os.path.join(REPO, ".gitignore"), "w") as f:
+            f.write(GITIGNORE)
+        with open(os.path.join(REPO, ".gitattributes"), "w") as f:
+            f.write(GITATTRIBUTES)
 
-    # initial infra commit (30 min before v1)
-    v1_ts = version_time(VERSIONS[0][3])
-    init_date = fmt_ts(v1_ts - 1800)
-    run(["git", "add", ".gitignore", ".gitattributes", "README.md", "docs", "tools", "CHANGELOG.md", "MANIFEST.md"])
-    run(["git", "commit", "-q", "-m", "chore: 初始化论文版本仓库（导入工具、版本规范、README）"], date=init_date)
+        # initial infra commit (30 min before v1)
+        v1_ts = version_time(VERSIONS[0][3])
+        init_date = fmt_ts(v1_ts - 1800)
+        run(["git", "add", ".gitignore", ".gitattributes", "README.md", "docs", "tools", "CHANGELOG.md", "MANIFEST.md"])
+        run(["git", "commit", "-q", "-m", "chore: 初始化论文版本仓库（导入工具、版本规范、README）"], date=init_date)
 
     ms = os.path.join(REPO, "manuscript")
     for tag, mode, summary, files in VERSIONS:
+        if tag in existing:
+            print(f"skip {tag} (already tagged)")
+            continue
         ts = version_time(files)
         date = fmt_ts(ts)
         if mode == "full" and os.path.isdir(ms):
