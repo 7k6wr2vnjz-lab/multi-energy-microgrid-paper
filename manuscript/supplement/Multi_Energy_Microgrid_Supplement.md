@@ -1,6 +1,6 @@
 # Supplementary material
 
-**When system-wide resilience targets mask local shortfalls in multi-energy microgrids**
+**Resilience planning of networked multi-energy microgrids with zonal critical load service constraints**
 
 Yuankai Zhang · School of Engineering Science, University of Chinese Academy of Sciences
 

@@ -1,4 +1,4 @@
-# When system-wide resilience targets mask local shortfalls in multi-energy microgrids
+# Resilience planning of networked multi-energy microgrids with zonal critical load service constraints
 
 Yuankai Zhang
 
@@ -14,9 +14,9 @@ School of Engineering Science, University of Chinese Academy of Sciences, Beijin
 
 ## Abstract
 
-A microgrid operator can redistribute electricity during an outage only while the surviving network connects spare capacity to the loads that need it. We ask when redispatch can meet local service limits after investment has been planned against a system-wide target. For each portfolio, we independently minimize aggregate loss and the largest fraction of any area's loss allowance used by a common dispatch. The two tests distinguish a poor operating schedule from a shortage that persists under optimal redispatch. In a three-microgrid benchmark, the portfolio planned against aggregate risk meets the system limit on all 302 quality-controlled test days. Even with perfect foresight, it breaches local limits on eight days. In a separate siting experiment, adding 1.053 kW of combined heat and power fuel-input capacity at the isolated microgrid removes all ten failures of a net-demand-based design. The same addition at either neighbouring site removes none. On a linearized 123-bus feeder, all four portfolios meet the aggregate limit during a constructed 48-hour interruption. Only the portfolio planned with priority-weighted limits serves every zone within its allowance. Planners can use the redispatch test to identify where additional capacity must remain accessible during an outage.
+A fault can leave a microgrid short of power even when neighbouring units have spare capacity. We investigate whether redispatch can meet critical load requirements in every zone when investment decisions are based on a system-wide resilience target. For each capacity portfolio, we solve two dispatch problems under identical operating constraints. One minimizes aggregate loss. The other minimizes the largest fraction of any zone’s loss allowance used under a common dispatch. In a three-microgrid benchmark, the portfolio planned against aggregate risk meets the system-wide limit on all 302 quality-controlled test days. Even with perfect foresight, no dispatch meets all zonal limits on eight of those days. In a separate siting experiment, adding 1.053 kW of combined heat and power fuel-input capacity at the isolated microgrid eliminates all ten failures of a design based on net demand. The same addition at either neighbouring site eliminates none. On a linearized 123-bus feeder, all four portfolios meet the system-wide limit during a simulated 48-hour interruption. Only the portfolio planned with priority-weighted zonal limits meets every local requirement. Testing whether redispatch can close a local shortfall helps planners identify where additional capacity must remain accessible during an outage.
 
-**Keywords:** Multi-energy microgrids; resilience planning; critical loads; conditional value-at-risk; capacity siting; distribution networks
+**Keywords:** Networked multi-energy microgrids; resilience planning; critical loads; zonal service constraints; conditional value-at-risk; capacity siting
 
 ## Nomenclature
 
