@@ -1,6 +1,6 @@
 # ARTIFACTS_MANIFEST — 版本产物清单（GitHub Releases）
 
-本文件记录 v1–v15（含 v13.1）、v15.1 修订版以及 IJEPES v16–v21 投稿线（v18、v19–v21 为后续两版，其中 v19–v21 为同一版本）的**配套产物**（图件包、复现包、投稿包、审阅包、Cover Letter、Graphical Abstract、修订/核查说明、评估报告等）与版本的对应关系。
+本文件记录 v1–v15（含 v13.1）、v15.1 修订版以及 IJEPES v16–v24 投稿线（v18、v19–v21 为后续两版，其中 v19–v21 为同一版本；v22–v24 为 2026-12-23 新增版本）的**配套产物**（图件包、复现包、投稿包、审阅包、Cover Letter、Graphical Abstract、修订/核查说明、评估报告等）与版本的对应关系。
 所有产物按版本挂载在 GitHub Release 附件中（GitHub 附件名不支持非 ASCII 字符，中文名文件使用 ASCII 别名，原文件名见「原始文件名」列）；原文件位置未改动、未删除。
 
 仓库：<https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper>（private）
@@ -30,6 +30,9 @@
 | `v17` | [v17](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v17) | 27 | 39.6 MB |
 | `v18` | [v18](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v18) | 27 | 42.6 MB |
 | `v19-21` | [v19-21](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v19-21) | 84 | 169.6 MB |
+| `v22` | [v22](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v22) | 2 | 27.3 MB |
+| `v23` | [v23](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v23) | 2 | 22.3 MB |
+| `v24` | [v24](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v24) | 2 | 28.0 MB |
 
 ## 文件级清单
 
@@ -398,6 +401,33 @@ v19、v20、v21 为同一版本（同一数值发布，独立于 v1–v15 主线
 | `IJEPES_v21_Figure_09.pdf` | 图件 | 29 KB | `Figure_09.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Figures/Figure_09.pdf` |
 | `IJEPES_v21_Figure_10.pdf` | 图件 | 30 KB | `Figure_10.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Figures/Figure_10.pdf` |
 | `IJEPES_v21_Figure_11.pdf` | 图件 | 30 KB | `Figure_11.pdf` | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v21/Figures/Figure_11.pdf` |
+
+### v22（2 个附件）
+
+v22 定稿采用 `v22_P0` 重建版（23 页，可编辑公式/图表）；快照见 `ijepes/v22/`。
+
+| 附件名 | 类型 | 大小 | 原始文件名 | 来源 |
+|---|---|---|---|---|
+| `IJEPES_v22_P0_Files.zip` | 完整投稿文件集 | 22.2 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v22_P0/IJEPES_v22_P0_Files.zip` |
+| `IJEPES_v22_P0_Replication.zip` | 数值复现包 | 5.1 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v22_P0/IJEPES_v22_P0_Replication.zip` |
+
+### v23（2 个附件）
+
+v23 为 55 处压缩/改写后的 22 页版本；快照见 `ijepes/v23/`。
+
+| 附件名 | 类型 | 大小 | 原始文件名 | 来源 |
+|---|---|---|---|---|
+| `IJEPES_v23_Files.zip` | 完整投稿文件集 | 22.2 MB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v23/IJEPES_v23_Files.zip` |
+| `IJEPES_v23_Changes.md` | 变更清单 | 58 KB | 同左 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v23/IJEPES_v23_Changes.md` |
+
+### v24（2 个附件）
+
+v24 为 20 页、10 图、69 篇文献、补充 S1–S39 的版本；快照见 `ijepes/v24/`（含 2026-12-23 P0 清理）。`IJEPES_v24_Files.zip` 已按 P0 清理后的文件重新打包。
+
+| 附件名 | 类型 | 大小 | 原始文件名 | 来源 |
+|---|---|---|---|---|
+| `IJEPES_v24_Files.zip` | 完整投稿文件集 | 22.1 MB | 同左 | 由 `~/Documents/Trae-CN/temp_20261223_02/paper_v24/IJEPES_v24/` 重新打包 |
+| `IJEPES_v24_Replication.zip` | 数值复现包 | 5.8 MB | 同左 | `~/Documents/Trae-CN/temp_20261223_02/paper_v24/IJEPES_v24/GitHub/IJEPES_v24_Replication.zip` |
 
 ## 重复件与未上传材料
 

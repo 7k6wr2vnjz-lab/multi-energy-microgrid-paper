@@ -21,6 +21,15 @@
 | `v13.1` | 2026-12-20 12:54 | patch | 2 | `~/Documents/Codex/2026-12-17/new-chat/outputs` |
 | `v14` | 2026-12-20 22:48 | full | 5 | `~/Documents/Codex/2026-12-17/new-chat/outputs` |
 | `v15` | 2026-12-21 01:08 | full | 7 | `~/Documents/Codex/2026-12-17/new-chat/outputs` |
+| `v16` | 2026-12-21 01:06 | full | 12 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v16`（Author_Review.zip） |
+| `v17` | 2026-12-22 11:37 | full | 17 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v17` |
+| `v18` | 2026-12-22 15:48 | full | 18 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v18` |
+| `v19` | 2026-12-22 16:32 | full | 18 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v19` |
+| `v20` | 2026-12-22 16:59 | full | 18 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v20` |
+| `v21` | 2026-12-22 18:08 | full | 19 | `~/Documents/Trae-CN/temp_20261222_06/IJEPES_v21_revision`（最终 P0 修订版） |
+| `v22` | 2026-12-22 22:12 | full | 20 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v22_P0`（v22_P0 定稿） |
+| `v23` | 2026-12-23 11:11 | full | 19 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v23` |
+| `v24` | 2026-12-23 14:47 | full | 18 | `~/Documents/Trae-CN/temp_20261223_02/paper_v24/IJEPES_v24`（含 2026-12-23 P0 清理） |
 
 ## 文件级映射
 
@@ -181,6 +190,22 @@
 | `manuscript/supplement/Multi_Energy_Microgrid_Supplement.md` | `Multi_Energy_Microgrid_Supplement_v15.md` | 97 KB |
 | `manuscript/EN/Highlights.txt` | `Highlights_v15.txt` | 0 KB |
 
+## IJEPES 线文件级映射（v16–v24，`ijepes/`）
+
+每版快照的入库内容一致：主稿 `IJEPES_vN*.docx/.pdf`、补充材料 `IJEPES_vN*_Supplement.pdf`、`Ancillary/*.docx`（4–5 件）、`Figures/*.pdf`（v16 为 4 幅，v17–v23 为 11 幅，v24 为 10 幅）。v16 的补充材料在 `Supplement/` 子目录；v17–v24 在版本根目录。完整投稿包、补充材料 docx、复现包与 Extended/审阅说明见对应 Release（`ARTIFACTS_MANIFEST.md`）。
+
+| 版本 | 入库目录 | 主稿文件 | 补充材料 PDF | 源目录 |
+|---|---|---|---|---|
+| `v16` | `ijepes/v16/` | `IJEPES_v16.docx/.pdf` | `Supplement/IJEPES_v16_Supplement.pdf` | `outputs/IJEPES_v16/IJEPES_v16_Author_Review.zip` 解压 |
+| `v17` | `ijepes/v17/` | `IJEPES_v17.docx/.pdf` | `IJEPES_v17_Supplement.pdf` | `outputs/IJEPES_v17/` |
+| `v18` | `ijepes/v18/` | `IJEPES_v18.docx/.pdf` | `IJEPES_v18_Supplement.pdf` | `outputs/IJEPES_v18/` |
+| `v19` | `ijepes/v19/` | `IJEPES_v19.docx/.pdf` | `IJEPES_v19_Supplement.pdf` | `outputs/IJEPES_v19/` |
+| `v20` | `ijepes/v20/` | `IJEPES_v20.docx/.pdf` | `IJEPES_v20_Supplement.pdf` | `outputs/IJEPES_v20/` |
+| `v21` | `ijepes/v21/` | `IJEPES_v21.docx/.pdf` | `IJEPES_v21_Supplement.pdf` | `IJEPES_v21_revision/`（最终 P0 修订版） |
+| `v22` | `ijepes/v22/` | `IJEPES_v22_P0.docx/.pdf` | `IJEPES_v22_P0_Supplement.pdf` | `outputs/IJEPES_v22_P0/` |
+| `v23` | `ijepes/v23/` | `IJEPES_v23.docx/.pdf` | `IJEPES_v23_Supplement.pdf` | `outputs/IJEPES_v23/` |
+| `v24` | `ijepes/v24/` | `IJEPES_v24.docx/.pdf` | `IJEPES_v24_Supplement.pdf` | `paper_v24/IJEPES_v24/`（含 P0 清理） |
+
 ## 配套产物与 GitHub Releases
 
 图件包、复现包、投稿包、审阅包、Cover Letter、Graphical Abstract、修订/核查说明、评估报告等**配套产物**不入 git 历史，而是按版本挂载在 GitHub Release 附件中，完整文件级映射见 `ARTIFACTS_MANIFEST.md`。
@@ -189,6 +214,6 @@
 |---|---|
 | v1–v15（含 v13.1） | 各版本图件/复现/投稿/审阅包、核查清单、评估报告等 |
 | v15.1 | v15 标题/摘要/关键词修订版正文与配套材料（源 `outputs/v15_revised/`，实为正文修订，非审阅副本） |
-| v16–v21 | IJEPES 投稿线（独立于 v1–v15 主线，正文以 Release 附件为准）；`v18` 为 v18 修订版，`v19-21` 为同一版本的合并档案（v19 数值基线 / v20 表达修订 / v21 当前推荐稿） |
+| v16–v24 | IJEPES 投稿线（独立于 v1–v15 主线）；`v18` 为 v18 修订版，`v19-21` 为同一版本的合并档案（v19 数值基线 / v20 表达修订 / v21 推荐稿）；v22、v23、v24 为 2026-12-23 新增 Release；v16–v24 稿件快照同时入 `main` 的 `ijepes/` 树 |
 
 未上传材料（开题报告系列、术语表维护记录、工作目录中间文件、桌面/下载重复副本）见 `ARTIFACTS_MANIFEST.md` 末尾。
