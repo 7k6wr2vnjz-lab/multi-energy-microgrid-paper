@@ -30,6 +30,7 @@
 | `v22` | 2026-12-22 22:12 | full | 20 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v22_P0`（v22_P0 定稿） |
 | `v23` | 2026-12-23 11:11 | full | 19 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v23` |
 | `v24` | 2026-12-23 14:47 | full | 18 | `~/Documents/Trae-CN/temp_20261223_02/paper_v24/IJEPES_v24`（含 2026-12-23 P0 清理） |
+| `v25` | 2026-12-23 18:25 | full | 10 | `~/Documents/Trae-CN/temp_20261223_05/multi-energy-microgrid-paper/ijepes/v25`（含 v25 重构） |
 
 ## 文件级映射
 
@@ -190,9 +191,9 @@
 | `manuscript/supplement/Multi_Energy_Microgrid_Supplement.md` | `Multi_Energy_Microgrid_Supplement_v15.md` | 97 KB |
 | `manuscript/EN/Highlights.txt` | `Highlights_v15.txt` | 0 KB |
 
-## IJEPES 线文件级映射（v16–v24，`ijepes/`）
+## IJEPES 线文件级映射（v16–v25，`ijepes/`）
 
-每版快照的入库内容一致：主稿 `IJEPES_vN*.docx/.pdf`、补充材料 `IJEPES_vN*_Supplement.pdf`、`Ancillary/*.docx`（4–5 件）、`Figures/*.pdf`（v16 为 4 幅，v17–v23 为 11 幅，v24 为 10 幅）。v16 的补充材料在 `Supplement/` 子目录；v17–v24 在版本根目录。完整投稿包、补充材料 docx、复现包与 Extended/审阅说明见对应 Release（`ARTIFACTS_MANIFEST.md`）。
+每版快照的入库内容一致：主稿 `IJEPES_vN*.docx/.pdf`、补充材料 `IJEPES_vN*_Supplement.pdf`、`Ancillary/*.docx`（4–5 件）、`Figures/*.pdf`（v16 为 4 幅，v17–v23 为 11 幅，v24、v25 为 10 幅 + 图形摘要）。v16 的补充材料在 `Supplement/` 子目录；v17–v25 在版本根目录；v25 另含补充材料 docx。完整投稿包、补充材料 docx、复现包与 Extended/审阅说明见对应 Release（`ARTIFACTS_MANIFEST.md`）。
 
 | 版本 | 入库目录 | 主稿文件 | 补充材料 PDF | 源目录 |
 |---|---|---|---|---|
@@ -205,6 +206,7 @@
 | `v22` | `ijepes/v22/` | `IJEPES_v22_P0.docx/.pdf` | `IJEPES_v22_P0_Supplement.pdf` | `outputs/IJEPES_v22_P0/` |
 | `v23` | `ijepes/v23/` | `IJEPES_v23.docx/.pdf` | `IJEPES_v23_Supplement.pdf` | `outputs/IJEPES_v23/` |
 | `v24` | `ijepes/v24/` | `IJEPES_v24.docx/.pdf` | `IJEPES_v24_Supplement.pdf` | `paper_v24/IJEPES_v24/`（含 P0 清理） |
+| `v25` | `ijepes/v25/` | `IJEPES_v25.docx/.pdf` | `IJEPES_v25_Supplement.pdf`（另含 docx） | `temp_20261223_05/.../ijepes/v25/`（本地 v25 重构） |
 
 ## 配套产物与 GitHub Releases
 

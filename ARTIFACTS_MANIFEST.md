@@ -1,7 +1,7 @@
 # ARTIFACTS_MANIFEST — 版本产物清单（GitHub Releases）
 
-本文件记录 v1–v15（含 v13.1）、v15.1 修订版以及 IJEPES v16–v24 投稿线（v18、v19–v21 为后续两版，其中 v19–v21 为同一版本；v22–v24 为 2026-12-23 新增版本）的**配套产物**（图件包、复现包、投稿包、审阅包、Cover Letter、Graphical Abstract、修订/核查说明、评估报告等）与版本的对应关系。
-所有产物按版本挂载在 GitHub Release 附件中（GitHub 附件名不支持非 ASCII 字符，中文名文件使用 ASCII 别名，原文件名见「原始文件名」列）；原文件位置未改动、未删除。
+本文件记录 v1–v15（含 v13.1）、v15.1 修订版以及 IJEPES v16–v25 投稿线（v18、v19–v21 为后续两版，其中 v19–v21 为同一版本；v22–v25 为 2026-12-23 新增版本）的**配套产物**（图件包、复现包、投稿包、审阅包、Cover Letter、Graphical Abstract、修订/核查说明、评估报告等）与版本的对应关系。
+所有已发布产物按版本挂载在 GitHub Release 附件中（GitHub 附件名不支持非 ASCII 字符，中文名文件使用 ASCII 别名，原文件名见「原始文件名」列）；原文件位置未改动、未删除。
 
 仓库：<https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper>（private）
 
@@ -33,6 +33,7 @@
 | `v22` | [v22](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v22) | 2 | 27.3 MB |
 | `v23` | [v23](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v23) | 2 | 22.3 MB |
 | `v24` | [v24](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v24) | 2 | 28.0 MB |
+| `v25` | [v25](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v25) | 2 | 22.2 MB |
 
 ## 文件级清单
 
@@ -428,6 +429,15 @@ v24 为 20 页、10 图、69 篇文献、补充 S1–S39 的版本；快照见 `
 |---|---|---|---|---|
 | `IJEPES_v24_Files.zip` | 完整投稿文件集 | 22.1 MB | 同左 | 由 `~/Documents/Trae-CN/temp_20261223_02/paper_v24/IJEPES_v24/` 重新打包 |
 | `IJEPES_v24_Replication.zip` | 数值复现包 | 5.8 MB | 同左 | `~/Documents/Trae-CN/temp_20261223_02/paper_v24/IJEPES_v24/GitHub/IJEPES_v24_Replication.zip` |
+
+### v25（2 个附件）
+
+v25 为 22 页、摘要 200 词、补充 S1–S41 的版本（多事件/起始时刻/训练日重构）；快照见 `ijepes/v25/`。
+
+| 附件名 | 类型 | 大小 | 原始文件名 | 来源 |
+|---|---|---|---|---|
+| `IJEPES_v25_Files.zip` | 完整投稿文件集 | 16.3 MB | 同左 | `~/Documents/Trae-CN/temp_20261223_05/release_v25/IJEPES_v25_Files.zip` |
+| `IJEPES_v25_Replication.zip` | 数值复现包 | 5.9 MB | 同左 | `~/Documents/Trae-CN/temp_20261223_05/release_v25/IJEPES_v25_Replication.zip` |
 
 ## 重复件与未上传材料
 
