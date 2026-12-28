@@ -1,5 +1,6 @@
 """Minimum total budget with free shares. Every feasibility test uses joint dispatch."""
 from daily26 import em,dr,dp,sy,A,pd,np,json,Path
+dp.sy=sy
 import time
 def free(k,dates):
  lp=em.LP();K=lp.var(k.shape,lo=k,hi=k);b=lp.var(3,cost=1)
@@ -31,7 +32,7 @@ if __name__=='__main__':
    rows=[]
    for d in ds:
     b,res=free(k,[d]);a=dp.oracle(k,d,None)[0]*dp.TOTAL;c=dp.oracle(k,d,dp.B0 if hasattr(dp,'B0') else dp.B['G'])[0]*dp.TOTAL
-    assert np.isfinite([a,c]).all() and a<=sum(b)+1e-6 and sum(b)<=c+1.e-5
+    assert np.isfinite([a,c]).all() and a<=sum(b)+1e-6 and sum(b)<=c+1.e-5,(pol,d,a,b,c)
     rows.append(dict(day=str(em.DATES[d]),pooled=a,free=float(sum(b)),fixed=c,b1=b[0],b2=b[1],b3=b[2],res=res))
    tab=pd.DataFrame(rows);tab.to_csv(out,index=False)
    hist=common(k,ds,ds[tab.free.argmax()]);path.write_text(json.dumps(hist,indent=2))

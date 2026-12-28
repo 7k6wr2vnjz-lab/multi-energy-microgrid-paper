@@ -5,6 +5,17 @@ sys.path.insert(0,str(Path('verification/work/revision_v15').resolve()))
 import guard as g
 v=g.v
 out=Path('analysis26/ac');out.mkdir(exist_ok=True,parents=True);g.W=out
+# Retry numerically inaccurate interior solutions by crossover, then simplex.
+raw=g.p.solve
+def robust(lp):
+ r,res=raw(lp)
+ if not r.success or res>1e-6:
+  try:r=v.solve_ipm(lp)
+  except RuntimeError:r=lp.solve()
+  res=lp.last_residual
+  if res>1e-6:r=lp.solve();res=lp.last_residual
+ return r,res
+g.p.solve=robust
 dispatch=g.dispatch
 def capture(k,ev):
  global x
