@@ -122,6 +122,8 @@ s={
 461:"The largest absolute active correction among the twelve cases required EQ to reduce CHP output by 11.4094 kW at bus 76 in hour 41 of event 22. For profile 19 we also tested a reserve that varies by hour and location. At each island reference we reserved the magnitude of the first reactive correction plus 0.05 kvar in its observed direction. We then solved the tightened linear dispatch once more and repeated the balanced AC sweep with the same reference buses.",
 463:"For the original 36-hour event starting at hour 24, the GRAD ratio rose above one after the reserve adjustment. The second sweep met the reference limits. The change in service follows from holding reactive capacity back when dispatching the generators.",
 464:"The investment sensitivity uses events 19 and 23 at three-hour resolution and prices normal operation on the original middle-ranked window. We changed one input at a time. The fuel case multiplies outage fuel availability by 0.8, the gas-price case multiplies normal fuel price by 1.5, and the battery case halves the annual capacity charge while retaining the throughput charge."}
+from supplement_edits import refine
+refine(p,s)
 for i,t in s.items():put(p[i],t)
 save(d,'IJEPES_v27_Supplement.docx')
 print('supp',len(s),flush=True)

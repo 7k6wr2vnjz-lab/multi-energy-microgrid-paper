@@ -30,5 +30,5 @@ PDF 17 pages, figure pages [(3, 1, ['Fig. 1', 'Fig. 1']), (4, 1, ['Fig. 2', 'Fig
 Word _CN 31 math 7 tables 10 pictures
 PDF 14 pages, figure pages [(3, 1, ['图1', '图1', '图2']), (4, 1, ['图2', '图3']), (5, 1, ['图3']), (7, 1, ['图4', '图1', '图5']), (8, 1, ['图3', '图5', '图6']), (9, 2, ['图6', '图7', '图8', '图8']), (10, 1, ['图8']), (11, 2, ['图9', '图10'])]
 Word _Supplement 143 math 61 tables 13 pictures
-PDF 41 pages, figure pages [(13, 1, ['Fig. S1', 'Fig. S1']), (14, 1, ['Fig. S2']), (15, 1, ['Fig. S3', 'Fig. S4']), (16, 1, ['Fig. S4']), (18, 1, ['Fig. S5']), (21, 1, ['Fig. S6']), (22, 1, ['Fig. S7', 'Fig. S6']), (26, 1, ['Fig. S8']), (27, 1, ['Fig. S9']), (28, 1, ['Fig. S10']), (29, 2, ['Fig. S11', 'Fig. S12']), (36, 1, ['Fig. S13', 'Fig. S13'])]
+PDF 40 pages, figure pages [(13, 1, ['Fig. S1', 'Fig. S1']), (14, 1, ['Fig. S2', 'Fig. S3']), (15, 1, ['Fig. S3', 'Fig. S4']), (16, 1, ['Fig. S4']), (17, 1, ['Fig. S5']), (21, 2, ['Fig. S6', 'Fig. S7', 'Fig. S6']), (25, 1, ['Fig. S8']), (26, 1, ['Fig. S9']), (27, 1, ['Fig. S10']), (28, 2, ['Fig. S11', 'Fig. S12']), (35, 1, ['Fig. S13', 'Fig. S13'])]
 All checks passed
