@@ -11,4 +11,5 @@ a.set_xticks([.1,.25,.5,1,2,4],['0.1','0.25','0.5','1','2','4']);a.set_yticks([1
 a.minorticks_off()
 a.annotate('Break-even at USD 9.87/kWh\nfor one event per year',xy=(1,r.premium/r.difference),xytext=(.29,2.6),arrowprops=dict(arrowstyle='->',lw=.85,color=NAV),weight='bold',fontsize=8.2)
 cb=f.colorbar(cm,cax=f.add_axes([.798,.16,.028,.799]),ticks=[-185,-100,0,300,600,900,1200,1500]);cb.set_label('Net annual value (USD/year)');cb.outline.set_visible(False)
+cb.solids.set_rasterized(False)
 save(f,'S10')

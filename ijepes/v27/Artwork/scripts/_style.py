@@ -38,7 +38,7 @@ def matrix(b,m):
   for j in range(4):
    v=m[i,j];c='#D9ECEA' if v<=1.000005 else '#FBE1C9'
    b.add_patch(pat.Rectangle((j-.5,i-.5),1,1,fc=c,ec=WH,lw=1.4))
-   b.text(j,i,f'{v:.2f}',va='center',ha='center',fontsize=8.05,color=NAV if v<=1.000005 else '#933D15',weight='bold' if i==j else 'normal')
+   b.text(j,i,f'{v:.3f}' if 0 < v < .01 else f'{v:.2f}',va='center',ha='center',fontsize=8.05,color=NAV if v<=1.000005 else '#933D15',weight='bold' if i==j else 'normal')
  b.set(xlim=(-.5,3.5),ylim=(3.5,-.5));b.set_xticks(range(4),P,fontsize=7.2);b.set_yticks(range(4),P,fontsize=7.6)
  b.tick_params(length=0);b.spines[:].set_visible(False);b.xaxis.tick_top()
 def four(labels,h=4.65):
