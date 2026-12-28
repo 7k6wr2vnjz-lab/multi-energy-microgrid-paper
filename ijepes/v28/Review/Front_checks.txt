@@ -1,0 +1,10 @@
+Title consistent across front pages, English metadata, supplement and letter.
+Introduction citations 1–47 present in both languages.
+Minimum budget: 2 vs 3.581 kWh. Planning days: 359.
+Objective: 298.5067 300.4209 0.64126 %
+Graded test over 302 days: 8 vs 0 failures.
+Same 895 passes over 900 additional window/disturbance pairs.
+POOL first violation under graded limits 39 hours
+GRAD first violation under graded limits 53 hours
+Crossref title sample: Counter({'2026': 93, '2024': 91, '2025': 67}) without question marks.
+Abstract word count 227 Highlights characters [67, 78, 70, 83, 76]
