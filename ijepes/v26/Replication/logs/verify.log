@@ -1,0 +1,18 @@
+S35c, S40 numerical checks passed
+manifest checks passed
+train A B C D 2.0000000000000036 2.000000000000004 3.581284664743741 6.487259982489561 ['2019-01-24', '2019-01-15']
+later A B C D 1.1068003027399154 1.1068003027399154 1.1068003027399154 3.951949384711544 ['2020-01-22']
+2015 A B C D 4.677289895284614 4.677289895284613 4.745897941571393 8.215179987034931 ['2015-01-20', '2015-02-03']
+increment {'day': '2019-01-15', 'delta': '1.077879983797354', 'residual': '2.6645352591003757e-15'}
+common history 7770
+bridge 72 LP or heat checks
+sweep 100 LP or heat checks
+duration verification 1812 Counter({'pass': 1479, 'aggregate': 142, 'heat': 118, 'masked': 73})
+balanced sweep ac 20
+balanced sweep acReserve 12
+balanced sweep acMapped 10
+S18 {'P': {'pass': 89, 'aggregate': 1}, 'G': {'pass': 89, 'aggregate': 1}}
+new {'P': {'pass': 806, 'heat': 4}, 'G': {'pass': 806, 'heat': 4}}
+held 900 {'P': {'pass': 895, 'aggregate': 1, 'heat': 4}, 'G': {'pass': 895, 'aggregate': 1, 'heat': 4}} closest distance to unit threshold 0.12423702970046824
+hind 66 {'P': {'pass': 64, 'aggregate': 1, 'heat': 1}, 'G': {'pass': 64, 'aggregate': 1, 'heat': 1}} closest distance to unit threshold 0.021954874595450313
+PASS []

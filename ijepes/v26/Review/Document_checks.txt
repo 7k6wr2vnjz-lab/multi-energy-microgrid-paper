@@ -1,0 +1,15 @@
+IJEPES_v26_Author_Checklist.docx paragraphs 8 tables 0 images 0 native math 0
+IJEPES_v26_Competing_Interest.docx paragraphs 2 tables 0 images 0 native math 0
+IJEPES_v26_Cover_Letter.docx paragraphs 9 tables 0 images 0 native math 0
+IJEPES_v26_Declarations_Worksheet.docx paragraphs 13 tables 0 images 0 native math 0
+IJEPES_v26_Figure_Captions.docx paragraphs 11 tables 0 images 0 native math 0
+IJEPES_v26_Highlights.docx paragraphs 5 tables 0 images 0 native math 0
+Highlights lengths 75 72 66 73 64
+IJEPES_v26.docx paragraphs 294 tables 7 images 10 native math 40
+Abstract word count 224 keywords 6
+English article first paragraph style Normal spacing 2.0
+PDF 16 pages, image count matches. Nonempty pages, text bounds and replacement character checks passed.
+IJEPES_v26_CN.docx paragraphs 294 tables 7 images 10 native math 31
+PDF 13 pages, image count matches. Nonempty pages, text bounds and replacement character checks passed.
+IJEPES_v26_Supplement.docx paragraphs 522 tables 61 images 13 native math 143
+PDF 40 pages, image count matches. Nonempty pages, text bounds and replacement character checks passed.
