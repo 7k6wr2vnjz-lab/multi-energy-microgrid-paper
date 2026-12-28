@@ -1,0 +1,524 @@
+{
+  "prepared": [
+    [
+      "Policy",
+      "P",
+      "G",
+      "L*",
+      "P / G CU"
+    ],
+    [
+      "Foresight",
+      "1.976 / 4.108",
+      "0.007 / 1.597",
+      "0.000 / 1.726",
+      "—"
+    ],
+    [
+      "Time of use",
+      "1.976 / 4.108",
+      "0.007 / 1.597",
+      "4.370 / 1.726",
+      "192.164 / 192.102"
+    ],
+    [
+      "Flat",
+      "2.699 / 4.831",
+      "0.658 / 2.468",
+      "26.605 / 29.253",
+      "225.645 / 225.617"
+    ],
+    [
+      "50%",
+      "2.699 / 4.831",
+      "0.658 / 2.468",
+      "26.605 / 29.253",
+      "225.645 / 225.617"
+    ],
+    [
+      "70%",
+      "2.410 / 4.541",
+      "0.287 / 2.104",
+      "15.479 / 18.127",
+      "225.651 / 225.624"
+    ],
+    [
+      "80%",
+      "2.265 / 4.397",
+      "0.118 / 1.935",
+      "9.916 / 12.564",
+      "225.655 / 225.628"
+    ],
+    [
+      "90%",
+      "2.121 / 4.252",
+      "0.007 / 1.766",
+      "4.428 / 7.000",
+      "225.660 / 225.632"
+    ]
+  ],
+  "budtable": [
+    [
+      "Plan",
+      "Dates",
+      "A pooled",
+      "B by day",
+      "C common",
+      "D graded"
+    ],
+    [
+      "POOL",
+      "Planning",
+      "2.0000",
+      "2.0000",
+      "3.5813",
+      "6.4873"
+    ],
+    [
+      "POOL",
+      "Replay",
+      "1.1068",
+      "1.1068",
+      "1.1068",
+      "3.9519"
+    ],
+    [
+      "POOL",
+      "2015",
+      "4.6773",
+      "4.6773",
+      "4.7459",
+      "8.2152"
+    ],
+    [
+      "GRAD",
+      "Planning",
+      "1.4399",
+      "1.4399",
+      "2.0000",
+      "2.0000"
+    ],
+    [
+      "GRAD",
+      "Replay",
+      "0.0040",
+      "0.0040",
+      "0.0040",
+      "0.0141"
+    ],
+    [
+      "GRAD",
+      "2015",
+      "2.3678",
+      "2.3678",
+      "2.4147",
+      "3.1931"
+    ],
+    [
+      "EQ",
+      "Planning",
+      "1.3333",
+      "1.3333",
+      "2.0000",
+      "4.4470"
+    ],
+    [
+      "EQ",
+      "Replay",
+      "0.2028",
+      "0.2028",
+      "0.3133",
+      "1.3526"
+    ],
+    [
+      "EQ",
+      "2015",
+      "2.0507",
+      "2.0507",
+      "2.2554",
+      "3.5735"
+    ]
+  ],
+  "preptable": [
+    [
+      "Policy",
+      "P",
+      "G",
+      "L*",
+      "L* CU/day"
+    ],
+    [
+      "Foresight",
+      "8 / 14",
+      "0 / 4",
+      "0 / 4",
+      "—"
+    ],
+    [
+      "Time of use",
+      "8 / 14",
+      "0 / 4",
+      "3 / 4",
+      "173.708"
+    ],
+    [
+      "Flat",
+      "11 / 16",
+      "0 / 12",
+      "155 / 68",
+      "231.341"
+    ],
+    [
+      "50%",
+      "11 / 16",
+      "0 / 12",
+      "155 / 68",
+      "231.341"
+    ],
+    [
+      "70%",
+      "11 / 16",
+      "0 / 9",
+      "156 / 68",
+      "232.301"
+    ],
+    [
+      "80%",
+      "9 / 16",
+      "0 / 6",
+      "96 / 57",
+      "232.837"
+    ],
+    [
+      "90%",
+      "8 / 16",
+      "0 / 4",
+      "35 / 32",
+      "233.406"
+    ]
+  ],
+  "joint": "We also minimized the original anchor cost over capacities and a common nonnegative allocation summing to 2 kWh. The restricted master retained the anchor, 15 and 24 January and added any date with a positive slack above tolerance. An exact 359-date check gave an objective of 300.4207 CU and allowances (0.2984, 0.6517, 1.0500) kWh. On the 359 planning days this plan failed its own contract on 0 days and the prescribed graded test on 1 days. On the 302 later days this plan failed its own contract on 0 days and the prescribed graded test on 0 days. On the 68 earlier days this plan failed its own contract on 4 days and the prescribed graded test on 2 days. ",
+  "mix": [
+    [
+      "Case",
+      "Plan",
+      "USD/yr",
+      "CHP",
+      "Boiler",
+      "Pump",
+      "Battery",
+      "Thermal"
+    ],
+    [
+      "base",
+      "P",
+      "2,828,917",
+      "10092.63",
+      "0.00",
+      "0.00",
+      "0.00",
+      "0.00"
+    ],
+    [
+      "base",
+      "G",
+      "2,829,070",
+      "10093.98",
+      "0.00",
+      "0.00",
+      "0.00",
+      "0.00"
+    ],
+    [
+      "gas150",
+      "P",
+      "3,508,560",
+      "10092.63",
+      "0.00",
+      "0.00",
+      "0.00",
+      "0.00"
+    ],
+    [
+      "gas150",
+      "G",
+      "3,508,714",
+      "10093.98",
+      "0.00",
+      "0.00",
+      "0.00",
+      "0.00"
+    ],
+    [
+      "fuel80",
+      "P",
+      "3,116,222",
+      "12615.79",
+      "0.00",
+      "0.00",
+      "0.00",
+      "0.00"
+    ],
+    [
+      "fuel80",
+      "G",
+      "3,116,414",
+      "12617.48",
+      "0.00",
+      "0.00",
+      "0.00",
+      "0.00"
+    ],
+    [
+      "bat50",
+      "P",
+      "2,812,136",
+      "9607.20",
+      "0.00",
+      "0.00",
+      "1410.77",
+      "0.00"
+    ],
+    [
+      "bat50",
+      "G",
+      "2,812,849",
+      "9626.15",
+      "0.00",
+      "0.00",
+      "1357.79",
+      "0.00"
+    ]
+  ],
+  "shares": "For these same assets, the minimum common budget fell from 3.581 kWh in planning to 1.107 kWh on replay. Only microgrid 2 required a positive allowance in the replay minimizer. Under the prescribed graded shares the replay instead required 3.952 kWh (Fig. 1).",
+  "cnshares": "同一套资产在规划期需要3.581 kWh的跨日通用预算，在后续回放期只需1.107 kWh，后者集中在第2区。按规定分级份额，回放则需要3.952 kWh。",
+  "prep": "Under common pre-outage schedules, flat pricing raised POOL failures from eight to eleven, while GRAD passed all 302 days. In 68 earlier days, GRAD failed on twelve days under flat pricing and four with a 90% reserve floor (Fig. 3). With low-cost batteries and equal limits, a 90% reserve floor reduced failures from 155 to 35 on the later dates at an additional 2.065 CU per intact day (S43).",
+  "cnprep": "故障前统一调度下，平电价使总量方案从8天失效增至11天，分级方案仍全部通过。在2015年的68天中，分级方案在平电价下失守12天，加90%储能下限后为4天（图3）。 在低价电池和均等限额下，平电价时90%储备下限使后续超限日从155天降至35天，正常日平均多付2.065 CU（S43）。",
+  "end": "For the pooled assets, every planning date could meet a total allowance of 2 kWh. Even with complete freedom to set local priorities, committing to a single allocation across dates required 3.581 kWh. Two dates established the lower bound. This distinction matters when a utility must promise service before the location of a shortage is known.",
+  "cnend": "总量方案的每个规划日均能满足2 kWh总预算。若需预先承诺一套全年共用的分区额度，即使自由选择份额也至少需要3.581 kWh。两个日期共同确定该下界。",
+  "sweep": "With a common start at hour 3, only 9 and 30 January showed masked failure within 66 h. On 30 January it began at 40 h and persisted through 66 h. On 23 January a heat shortage precluded dispatch from 8 h. The other seven profiles passed. Moving the start on 9 January shifted the first local failure from 36 to 44 h (Table 6).",
+  "cnsweep": "起点固定为第3小时时，仅1月9日和30日出现总量达标而分区失守。30日从40小时持续至66小时。23日从8小时起受供热能力限制。其余七个日期通过。1月9日改变起点使局部失效阈值在36至44小时之间变化。",
+  "ac": "Tightening linear voltage limits to 0.951–1.049 p.u. removed voltage breaches in all twelve replays. Yet assigning the AC mismatch to the island reference CHP exceeded its reactive limit by up to 10.19 kvar for POOL in event 19. Hence the duration results describe linear recourse. They do not certify AC operation (S46). In a second dispatch we set aside reactive headroom by bus and hour using the first AC replay. All ten replays of profile 19 then respected the checked island limits. At 38 h the resulting graded ratios were 1.123 for POOL and 0.884 for GRAD. Even the POOL schedule at 38 h is therefore sensitive to the balancing rule.",
+  "cnac": "线性电压限制收紧至0.951–1.049标幺后，12次交流回放均无电压越限。但将平衡需求交给孤岛参考 CHP 后，事件19中 POOL 的无功越限最高10.19 kvar。时长结果只能解释为线性调度边界。 按首次回放结果逐节点、逐小时预留无功后，曲线19的十次复查均通过所检验的孤岛物理限值。38小时下，POOL 和 GRAD 的分级比率分别为1.123和0.884，说明阈值受平衡策略影响。",
+  "acext": "The largest excess over the reference CHP reactive limit was 10.19 kvar for POOL in event 19. The corresponding GRAD excess was 0.247 kvar. This concerns a particular reference and dispatch tie-break. It does not establish that all AC redispatches fail. As a stress test we withheld 15 kvar at each island reference during the outage, a deliberately conservative allowance above the largest observed excess. For event 19, the graded ratios rose to 9.573 and 9.189 for POOL and GRAD. This restriction removes scarce local reactive support. It is neither an estimated requirement nor an AC feasibility certificate. The EQ schedule still has a heat deficit of 0.222 kW after active correction. Full hourly margins appear in summaryAC.csv.",
+  "bridge": "For the two CHP-only portfolios we verified monotonicity rather than assuming it. At the last outage hour t the input f lies between 1.15 H(t)/0.45 and 0.60 K, with H denoting normal heat demand. We solved for a normal 72-hour dispatch with zero critical curtailment and the additional bounds 0.10 K ≤ f⁰(t+1) ≤ 0.50 K + 1.15 H(t)/0.45 for every possible restoration hour. All twenty profile–portfolio problems passed. These bounds enforce the 0.50 K ramp in either direction for any feasible preceding outage input. Other variables have no inter-hour coupling because installed storage is zero. Any feasible longer interruption can therefore be shortened by retaining the common prefix and appending this normal schedule. Componentwise losses cannot increase. This proves the ordering for these portfolios only. We re-solved endpoints and both sides of each transition, checked the heat bound at every hour and classified all 1,812 integer duration–portfolio combinations across 14 distinct profile–onset pairs. A separate pointwise audit agreed on every checked combination. On 23 January the first physical failure is at 8 h. No electrical threshold is inferred from an empty dispatch set. The separate audit contains 100 directly checked combinations.",
+  "heldtable": [
+    [
+      "Pairs",
+      "Plan",
+      "Pass",
+      "Heat",
+      "Total",
+      "Masked",
+      "Max R",
+      "Σ excess"
+    ],
+    [
+      "90",
+      "P",
+      "89",
+      "0",
+      "1",
+      "0",
+      "1.3336",
+      "0.3336"
+    ],
+    [
+      "90",
+      "G",
+      "89",
+      "0",
+      "1",
+      "0",
+      "1.1709",
+      "0.1709"
+    ],
+    [
+      "810",
+      "P",
+      "806",
+      "4",
+      "0",
+      "0",
+      "0.8758",
+      "0.0000"
+    ],
+    [
+      "810",
+      "G",
+      "806",
+      "4",
+      "0",
+      "0",
+      "0.6993",
+      "0.0000"
+    ],
+    [
+      "900",
+      "P",
+      "895",
+      "4",
+      "1",
+      "0",
+      "1.3336",
+      "0.3336"
+    ],
+    [
+      "900",
+      "G",
+      "895",
+      "4",
+      "1",
+      "0",
+      "1.1709",
+      "0.1709"
+    ]
+  ],
+  "held": "Across 900 window–disturbance pairs excluded from investment optimization, the pooled and priority-based investments failed on the same 5 cases. Heat supply was insufficient in 4 and total unserved energy exceeded the limit in 1. Neither design exhibited a local failure with aggregate compliance.",
+  "cnheld": "在未用于投资优化的900个窗口与扰动组合中，总量方案和分级方案在相同的5例中失效，其中4例供热不可行，1例总失供量超限。两方案均未出现总量达标而分区失守。",
+  "pairtext": "Both investments passed in 895 pairs. GRAD alone passed in 0, POOL alone in 0, and neither passed in 5. In S18 the same pair failed the total limit for both plans, with no masked failures. Max R and the sum of positive ratio excesses use physically feasible pairs for each plan. These are dimensionless diagnostics. Unresolved cases: 0.",
+  "mapped": [
+    [
+      "Test",
+      "POOL",
+      "GRAD",
+      "Voltage",
+      "P, Q, heat, ramp"
+    ],
+    [
+      "Original",
+      "1.3175",
+      "1.0985",
+      "0",
+      "0"
+    ],
+    [
+      "38 h",
+      "1.1230",
+      "0.8844",
+      "0",
+      "0"
+    ],
+    [
+      "39 h",
+      "1.2138",
+      "0.9642",
+      "0",
+      "0"
+    ],
+    [
+      "52 h",
+      "1.4066",
+      "1.1201",
+      "0",
+      "0"
+    ],
+    [
+      "53 h",
+      "1.4946",
+      "1.1974",
+      "0",
+      "0"
+    ]
+  ],
+  "ens": [
+    [
+      "Set",
+      "Plan",
+      "Pass",
+      "Heat",
+      "Total",
+      "Masked",
+      "Σ min ENS",
+      "Max R"
+    ],
+    [
+      "S18",
+      "P",
+      "89",
+      "0",
+      "1",
+      "0",
+      "3593.51",
+      "1.3336"
+    ],
+    [
+      "S18",
+      "G",
+      "89",
+      "0",
+      "1",
+      "0",
+      "3590.74",
+      "1.1709"
+    ],
+    [
+      "New",
+      "P",
+      "806",
+      "4",
+      "0",
+      "0",
+      "20009.37",
+      "0.8758"
+    ],
+    [
+      "New",
+      "G",
+      "806",
+      "4",
+      "0",
+      "0",
+      "19967.11",
+      "0.6993"
+    ],
+    [
+      "All",
+      "P",
+      "895",
+      "4",
+      "1",
+      "0",
+      "23602.87",
+      "1.3336"
+    ],
+    [
+      "All",
+      "G",
+      "895",
+      "4",
+      "1",
+      "0",
+      "23557.85",
+      "1.1709"
+    ],
+    [
+      "2015",
+      "P",
+      "64",
+      "1",
+      "1",
+      "0",
+      "11422.38",
+      "1.1059"
+    ],
+    [
+      "2015",
+      "G",
+      "64",
+      "1",
+      "1",
+      "0",
+      "11411.96",
+      "1.0276"
+    ]
+  ],
+  "severity": "Across the 896 pairs with physical recourse for both investments in the complement, GRAD lowered the optimized local ratio in 27, raised it in 16 and changed it by at most 0.000005 in 853. For index 233 (23 January, onset 24 h), both plans failed the aggregate test. The respective aggregate ratios were 1.1691 and 1.1671, whereas the local ratios were 1.3336 and 1.1709. The physical heat deficit for a different start on this date is a separate result (S45).",
+  "hind": "In an earlier 2015 hindcast using 22 non-overlapping three-day windows and three disturbances per window, POOL and GRAD failed in 2 and 2 of 66 cases, respectively (S44).",
+  "cnhind": "2015年以22个互不重叠的三日窗口各配三种扰动，POOL 和 GRAD 分别有2和2例未通过，共66例（S44）。",
+  "hindnote": "Using the same feeder normalization and installed assets, we grouped the 68 available 2015 dates chronologically into the earliest non-overlapping complete 72-hour windows. The two remaining days, 26–27 February, did not form a complete triple. The three disturbances on a given window share the same weather. This hindcast uses an earlier period with limited seasonal coverage. Of 65 pairs with physical recourse for both plans, GRAD lowered the local ratio in 5, raised it in 7 and changed it by at most 0.000005 in 53.",
+  "interpret": "Both designs had identical classifications on all 900 pairs. The additional 14 h of service for the graded design on 9 January therefore did not translate into fewer failures in this test population.",
+  "cninterpret": "900对事件的分类逐一相同。因此，1月9日压力试验中延长的时长不能说明其余事件中失效次数下降。",
+  "abstract": "A feeder-wide limit on unserved energy does not specify which districts can rely on service. We quantify the cost of promising local service before the location of a shortfall is known. Holding capacities fixed, we compare the least loss budget with daily adjustment of local allowances, a single allocation across dates, and prescribed priority shares. In three interconnected electricity–heat microgrids, the pooled investment met a 2 kWh risk limit on each of 359 planning days. A single allocation required at least 3.581 kWh, even with freely chosen shares. Two dates determined this lower bound. On 302 later days the minimum common budget fell to 1.107 kWh, yet prescribed priority shares required 3.952 kWh. We also tested an eight-zone network derived from the IEEE 123-node feeder. Across 900 window–disturbance pairs excluded from investment optimization, the pooled and priority-based investments failed on the same 5 cases. Heat supply was insufficient in 4 and total unserved energy exceeded the limit in 1. Neither design exhibited a local failure with aggregate compliance. On a separate stressed profile, the pooled design first failed locally at 39 h while total loss remained acceptable through 52 h under linear dispatch. These thresholds were sensitive to reactive reserve requirements. The value of local limits depends on when their allocation must be fixed, how the system is prepared and which disruptions are tested.",
+  "cnabstract": "馈线总失供预算无法说明各区能获得怎样的保障。固定容量，比较逐日调整、跨日共用和预设优先份额三种局部额度。在三个互联电热微电网的359个规划日上，总量投资逐日满足2 kWh风险预算，但固定一套额度至少需要3.581 kWh，两个日期共同确定下界。后续302天的最低共用预算为1.107 kWh，预设分级份额则需要3.952 kWh。进一步采用IEEE 123节点衍生的八区馈线。在未用于投资优化的900个窗口与扰动组合中，总量方案和分级方案在相同的5例中失效，其中4例供热不可行，1例总失供量超限。两方案均未出现总量达标而分区失守。在另设的一条压力曲线上，线性模型下总量方案从39小时起分区失守，总量至52小时仍达标。阈值受无功预留影响。保障效果取决于确定份额的时间、故障准备和所选情景。"
+}

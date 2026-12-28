@@ -93,11 +93,13 @@ def main(z,cn=False):
   en[52]='固定容量，记 A 为所有日期所需的最低总量预算，B 允许逐日改变分区额度，C 在全部日期共用一套自由选择的额度，D 预先规定分配比例。正额度同时放大ρ倍时最优比率缩小到原来的1/ρ，最坏日期决定所需的放大系数。'
   en[54]='命题1a　A≤B≤C≤D。由次可加性，先对逐日调度取最小，再对各日取最大，得 A≤B。跨日向量须在每一日可行，故 B≤C。预设份额进一步限制选择，故 C≤D。C−B 为提前承诺带来的额外预算，D−C 则来自规定的优先份额。算法与证明见 S42。'
   en[142]='规划期 A 和 B 均为2 kWh，而 C 为3.581 kWh，D 为6.487 kWh。1月15日与24日共同决定 C。'+en[142]
+ en[140]+= (' 主图1至3与图形摘要使用 Matplotlib 3.11.2 绘制。OpenAI Codex（GPT-6）辅助编写分析、核验与绘图代码，数值图读取归档结果。' if cn else ' Figures 1–3 and the graphical abstract were rendered with Matplotlib 3.11.2. OpenAI Codex (GPT-6) assisted in writing the analysis, verification and plotting scripts. Numerical plots read the archived results directly.')
+ en[65]+= (' 示意图由 OpenAI Codex（GPT-6）辅助编写的 Matplotlib 代码绘制。' if cn else ' OpenAI Codex (GPT-6) assisted with the Matplotlib code for this schematic.')
  if 'hind' in z:
   en[172]+= ('原先检验的90个组合中，两方案均仅有一次总量超限。' if cn else ' In the 90 previously examined pairs, both plans failed the total limit once, on the same pair (S18).')
   en[172]+=('' if cn else ' ')+z['cnhind' if cn else 'hind']
-  en[205]=z['cninterpret' if cn else 'interpret']
-  en[214]=('配对回放中未见稳定的失效次数优势。' if cn else 'The paired replays did not establish a consistent reduction in the number of failures. ')+en[214]
+  en[205]=z['cninterpret' if cn else 'interpret']+(' 在两套方案均物理可行的896对中，分级投资降低最坏分区比率27次，升高16次，其余853次差值在容差内。' if cn else ' Of the 896 pairs with feasible dispatch for both plans, the graded investment lowered the worst local ratio in 27, raised it in 16 and left it within tolerance in 853.')
+  en[214]=('馈线两种投资在900对事件中恰有相同的5对未通过。' if cn else 'The two feeder investments failed on the same five of 900 pairs. ')+en[214]
  for j in (1,2,3):d.tables[5].cell(3,j).text='8*'
  d.tables[5].cell(3,5).text='供热不足' if cn else 'Heat deficit'
  en[175]=en.get(175,p[175].text).replace('Values are the first duration at which the ratio exceeds 1 + 5 × 10⁻⁶.', 'For physically feasible dispatch, the first ratio above 1.000005 defines failure.') + (  ' * 第8小时起供热不足。' if cn else ' * Heat infeasibility begins at 8 h, before an electrical threshold can be identified (S45).')
@@ -367,7 +369,7 @@ def ancillary(z,caps):
   d.save(out/('IJEPES_v26_'+key+'.docx'))
  hi=['A total loss limit can hide local shortfalls even after optimal redispatch.','One shared set of zonal limits needs 3.581 kWh across 359 planning days.','The same pooled assets need 2 kWh when limits can change each day.','The net-peak plan needs 1.078 kW of extra local CHP fuel input at site 2.','A common pre-outage schedule changes the value of stored energy.']
  assert max(map(len,hi))<=85
- write('Highlights',hi);write('Figure_Captions',caps)
+ write('Highlights',hi);write('Figure_Captions',caps+['Graphical abstract. The four daily service tests use the same pooled investment. The feeder curves refer to one profile and onset under linear dispatch. Plotted in Matplotlib 3.11.2 from archived records with coding assistance from OpenAI Codex (GPT-6).'])
  assert len(caps)==10 and all(t.startswith('Fig. '+str(n)+'.') for n,t in enumerate(caps,1)),[(n,t[:16]) for n,t in enumerate(caps,1)]
  write('Cover_Letter',['Dear Editor-in-Chief,',f'Please consider our original research article “{title}” for the International Journal of Electrical Power & Energy Systems.',
  'Utilities often specify local service commitments before they know which district an outage will isolate. Our study determines whether the same installed assets can meet these commitments through redispatch. It separates the effects of measuring risk locally, fixing allowances across dates and prescribing their shares.',

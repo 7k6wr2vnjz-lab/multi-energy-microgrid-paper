@@ -1,0 +1,50 @@
+verification/work/revision_v9/feasibility_probe.py:17: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim.
+  rr=linprog(c,A_ub=A,b_ub=b,A_eq=E,b_eq=h,bounds=box,method='highs-ipm',options={'primal_feasibility_tolerance':1e-8,'dual_feasibility_tolerance':1e-8,'ipm_optimality_tolerance':1e-9,'threads':1,'run_crossover':'off'})
+ENS 2526.141974172033 2526.1419841721076 opp 1.6914795399917657e-07
+P 19 1.3174991070053732
+P 19 max {'hour': 71.0, 'lp_min': 0.9987715226869287, 'lp_max': 1.010032744364227, 'ac_min': 0.9987706856796171, 'ac_max': 1.0099711451697924, 'max_vdiff': 6.654657882876336e-05, 'outside': 0.0, 'loss_lin': 15.206296129809994, 'loss_ac': 5.7479716718506575, 'max_loading': 0.16723913699694465, 'max_balance_kw': 9.266052313095088, 'max_balance_kvar': 8.9135800561628, 'residual': 2.293434133164436e-09} min 0.9942374201364156 outside 0
+verification/work/revision_v9/feasibility_probe.py:17: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim.
+  rr=linprog(c,A_ub=A,b_ub=b,A_eq=E,b_eq=h,bounds=box,method='highs-ipm',options={'primal_feasibility_tolerance':1e-8,'dual_feasibility_tolerance':1e-8,'ipm_optimality_tolerance':1e-9,'threads':1,'run_crossover':'off'})
+ENS 2521.0494385268116 2521.049448526791 opp 1.7363271709255652e-07
+G 19 1.098527594331749
+G 19 max {'hour': 71.0, 'lp_min': 0.9985757806757672, 'lp_max': 1.00947915887906, 'ac_min': 0.9985785093739432, 'ac_max': 1.0094161644907966, 'max_vdiff': 6.454157417046247e-05, 'outside': 0.0, 'loss_lin': 15.196982179075547, 'loss_ac': 5.726532173539051, 'max_loading': 0.16385622022630947, 'max_balance_kw': 9.36970235692263, 'max_balance_kvar': 9.322677364042988, 'residual': 2.6489766125855764e-09} min 0.9942427443651222 outside 0
+verification/work/revision_v9/feasibility_probe.py:17: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim.
+  rr=linprog(c,A_ub=A,b_ub=b,A_eq=E,b_eq=h,bounds=box,method='highs-ipm',options={'primal_feasibility_tolerance':1e-8,'dual_feasibility_tolerance':1e-8,'ipm_optimality_tolerance':1e-9,'threads':1,'run_crossover':'off'})
+ENS 1748.922427694134 1748.9224376943098 opp 2.0496754079114967e-07
+P 19 1.1230232970929979
+P 19 max {'hour': 71.0, 'lp_min': 0.9985524239158202, 'lp_max': 1.0092782668617832, 'ac_min': 0.9985572136558692, 'ac_max': 1.009214257404065, 'max_vdiff': 7.007872380038194e-05, 'outside': 0.0, 'loss_lin': 15.206296129819004, 'loss_ac': 6.350267334264603, 'max_loading': 0.1670840420786398, 'max_balance_kw': 9.309930491288299, 'max_balance_kvar': 9.558262972083753, 'residual': 2.150100351885906e-09} min 0.99425497637263 outside 0
+verification/work/revision_v9/feasibility_probe.py:17: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim.
+  rr=linprog(c,A_ub=A,b_ub=b,A_eq=E,b_eq=h,bounds=box,method='highs-ipm',options={'primal_feasibility_tolerance':1e-8,'dual_feasibility_tolerance':1e-8,'ipm_optimality_tolerance':1e-9,'threads':1,'run_crossover':'off'})
+ENS 1740.262267438106 1740.2622774383208 opp 2.552464722447679e-07
+G 19 0.8843937648571546
+G 19 max {'hour': 71.0, 'lp_min': 0.9989070847103102, 'lp_max': 1.0098987548934917, 'ac_min': 0.998912497904666, 'ac_max': 1.0098333358016671, 'max_vdiff': 6.601452823806753e-05, 'outside': 0.0, 'loss_lin': 15.196982179101076, 'loss_ac': 6.141953548693421, 'max_loading': 0.16144335860938877, 'max_balance_kw': 9.03811502726137, 'max_balance_kvar': 9.118966761346655, 'residual': 1.978780580826138e-09} min 0.9941934523858135 outside 0
+verification/work/revision_v9/feasibility_probe.py:17: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim.
+  rr=linprog(c,A_ub=A,b_ub=b,A_eq=E,b_eq=h,bounds=box,method='highs-ipm',options={'primal_feasibility_tolerance':1e-8,'dual_feasibility_tolerance':1e-8,'ipm_optimality_tolerance':1e-9,'threads':1,'run_crossover':'off'})
+ENS 1956.7628803195596 1956.76289031956 opp 1.7284942158325073e-08
+P 19 1.213795637429025
+P 19 max {'hour': 71.0, 'lp_min': 0.9991676473336593, 'lp_max': 1.009940579938531, 'ac_min': 0.9991696244115175, 'ac_max': 1.0098718723636502, 'max_vdiff': 6.870757488086632e-05, 'outside': 0.0, 'loss_lin': 15.206296129777785, 'loss_ac': 6.23131565057733, 'max_loading': 0.16647328415641705, 'max_balance_kw': 9.18785347283017, 'max_balance_kvar': 9.278914119889578, 'residual': 1.8605412574424257e-09} min 0.9942024935786007 outside 0
+verification/work/revision_v9/feasibility_probe.py:17: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim.
+  rr=linprog(c,A_ub=A,b_ub=b,A_eq=E,b_eq=h,bounds=box,method='highs-ipm',options={'primal_feasibility_tolerance':1e-8,'dual_feasibility_tolerance':1e-8,'ipm_optimality_tolerance':1e-9,'threads':1,'run_crossover':'off'})
+ENS 1947.797539430822 1947.7975494309471 opp 1.0866078234688427e-06
+G 19 0.9641842466478016
+G 19 max {'hour': 71.0, 'lp_min': 0.9987937958706279, 'lp_max': 1.0100282302135006, 'ac_min': 0.9987991589975765, 'ac_max': 1.0099621131693506, 'max_vdiff': 6.641945293961449e-05, 'outside': 0.0, 'loss_lin': 15.196982179275423, 'loss_ac': 6.162290985021842, 'max_loading': 0.16135817568414623, 'max_balance_kw': 9.140793806735473, 'max_balance_kvar': 9.163540549146205, 'residual': 2.001753012210642e-09} min 0.9941332536077389 outside 0
+verification/work/revision_v9/feasibility_probe.py:17: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim.
+  rr=linprog(c,A_ub=A,b_ub=b,A_eq=E,b_eq=h,bounds=box,method='highs-ipm',options={'primal_feasibility_tolerance':1e-8,'dual_feasibility_tolerance':1e-8,'ipm_optimality_tolerance':1e-9,'threads':1,'run_crossover':'off'})
+ENS 2472.0172573072755 2472.0172673074194 opp 1.1613356425083434e-08
+P 19 1.4065542145350742
+P 19 max {'hour': 71.0, 'lp_min': 0.9990702668514213, 'lp_max': 1.009116599467625, 'ac_min': 0.9990762258667496, 'ac_max': 1.0090474110021992, 'max_vdiff': 6.924473309188883e-05, 'outside': 0.0, 'loss_lin': 15.206296129776552, 'loss_ac': 6.298224620415283, 'max_loading': 0.16627859230096792, 'max_balance_kw': 9.309793619063612, 'max_balance_kvar': 9.388400483240048, 'residual': 1.924474524261402e-09} min 0.994184500946381 outside 0
+verification/work/revision_v9/feasibility_probe.py:17: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim.
+  rr=linprog(c,A_ub=A,b_ub=b,A_eq=E,b_eq=h,bounds=box,method='highs-ipm',options={'primal_feasibility_tolerance':1e-8,'dual_feasibility_tolerance':1e-8,'ipm_optimality_tolerance':1e-9,'threads':1,'run_crossover':'off'})
+ENS 2463.1537359969893 2463.1537459969654 opp 3.3047633369098397e-08
+G 19 1.120108561284112
+G 19 max {'hour': 71.0, 'lp_min': 0.9989351905684951, 'lp_max': 1.0099474623617786, 'ac_min': 0.998940837860922, 'ac_max': 1.009882164154014, 'max_vdiff': 6.705440096688164e-05, 'outside': 0.0, 'loss_lin': 15.196982179054569, 'loss_ac': 6.2514853772274614, 'max_loading': 0.16147151777151317, 'max_balance_kw': 9.121153571659875, 'max_balance_kvar': 9.350578124597746, 'residual': 1.8061228056759961e-09} min 0.9941774676847418 outside 0
+verification/work/revision_v9/feasibility_probe.py:17: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim.
+  rr=linprog(c,A_ub=A,b_ub=b,A_eq=E,b_eq=h,bounds=box,method='highs-ipm',options={'primal_feasibility_tolerance':1e-8,'dual_feasibility_tolerance':1e-8,'ipm_optimality_tolerance':1e-9,'threads':1,'run_crossover':'off'})
+ENS 2669.3378612769093 2669.337871276914 opp 7.33518367453077e-08
+P 19 1.4946439708034684
+P 19 max {'hour': 71.0, 'lp_min': 0.998107126361815, 'lp_max': 1.0099505494542846, 'ac_min': 0.9981082859284078, 'ac_max': 1.0098838229103722, 'max_vdiff': 6.755033204486338e-05, 'outside': 0.0, 'loss_lin': 15.206296129785036, 'loss_ac': 6.128765342046975, 'max_loading': 0.16665796352016837, 'max_balance_kw': 9.197735665895152, 'max_balance_kvar': 9.04149791494035, 'residual': 1.8437207354580936e-09} min 0.9941705228809538 outside 0
+verification/work/revision_v9/feasibility_probe.py:17: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim.
+  rr=linprog(c,A_ub=A,b_ub=b,A_eq=E,b_eq=h,bounds=box,method='highs-ipm',options={'primal_feasibility_tolerance':1e-8,'dual_feasibility_tolerance':1e-8,'ipm_optimality_tolerance':1e-9,'threads':1,'run_crossover':'off'})
+ENS 2660.4065399552956 2660.406549955517 opp 1.1096798613908163e-07
+G 19 1.1974272159637336
+G 19 max {'hour': 71.0, 'lp_min': 0.9990405435801496, 'lp_max': 1.0126431185086773, 'ac_min': 0.9990245289783771, 'ac_max': 1.0125797923786715, 'max_vdiff': 6.512364869304399e-05, 'outside': 0.0, 'loss_lin': 15.196982179071577, 'loss_ac': 5.839535302442525, 'max_loading': 0.16228200662414263, 'max_balance_kw': 9.280081762331008, 'max_balance_kvar': 8.870229802980134, 'residual': 2.22966450894282e-09} min 0.9942416049886172 outside 0
