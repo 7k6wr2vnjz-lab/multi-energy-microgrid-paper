@@ -1,0 +1,34 @@
+~/Documents/Codex/sci-plot/.venv-sci/lib/python3.13/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+findfont: Failed to find font weight normal for Hiragino Sans GB, now using 300.
+findfont: Failed to find font weight normal for Hiragino Sans GB, now using 300.
+findfont: Failed to find font weight normal for Hiragino Sans GB, now using 300.
+Python: 3.13.12  (~/Documents/Codex/sci-plot/.venv-sci/bin/python)
+Platform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+pip: 25.3
+
+库名 | 版本 | 导入结果
+---|---|---
+numpy | 2.5.5 | OK
+pandas | 3.1.2 | OK
+scipy | 1.18.1 | OK
+statsmodels | 0.15.0 | OK
+pingouin | 0.7.0 | OK
+matplotlib | 3.11.2 | OK
+seaborn | 0.13.2 | OK
+sklearn | 1.10.0 | OK
+plotly | 7.2.0 | OK
+kaleido | ? | OK
+PIL | 13.0.0 | OK
+fitz | 2.3 | OK
+adjustText | 1.4.0 | OK
+openpyxl | 3.1.5 | OK
+Bio | - | 缺失/失败: ModuleNotFoundError
+MDAnalysis | - | 缺失/失败: ModuleNotFoundError
+rdkit | - | 缺失/失败: ModuleNotFoundError
+
+matplotlib backend: Agg
+可用中文字体: ['.Hiragino Kaku Gothic Interface', '.Hiragino Sans GB Interface', '.Hiragino Sans GB Interface W3', '.Hiragino Sans GB Interface W6', 'Arial Unicode MS', 'Heiti SC', 'Heiti TC', 'Hiragino Kaku Gothic Pro', 'Hiragino Kaku Gothic Pro W3', 'Hiragino Kaku Gothic Pro W6', 'Hiragino Kaku Gothic ProN', 'Hiragino Kaku Gothic ProN W3', 'Hiragino Kaku Gothic ProN W6', 'Hiragino Kaku Gothic Std', 'Hiragino Kaku Gothic Std W8', 'Hiragino Kaku Gothic StdN', 'Hiragino Kaku Gothic StdN W8', 'Hiragino Maru Gothic Pro', 'Hiragino Maru Gothic Pro W4', 'Hiragino Maru Gothic ProN', 'Hiragino Maru Gothic ProN W4', 'Hiragino Mincho Pro', 'Hiragino Mincho Pro W3', 'Hiragino Mincho Pro W6', 'Hiragino Mincho ProN', 'Hiragino Mincho ProN W3', 'Hiragino Mincho ProN W6', 'Hiragino Sans', 'Hiragino Sans GB', 'Hiragino Sans GB W3', 'Hiragino Sans GB W6', 'Hiragino Sans W0', 'Hiragino Sans W1', 'Hiragino Sans W2', 'Hiragino Sans W3', 'Hiragino Sans W4', 'Hiragino Sans W5', 'Hiragino Sans W6', 'Hiragino Sans W7', 'Hiragino Sans W8', 'Hiragino Sans W9', 'STHeiti', 'Songti SC', 'Songti TC']
+
+样例图已生成: out/test.pdf, out/test.png
+导入成功: 14/17

@@ -1,0 +1,9 @@
+parameter,value,unit
+Grid import per site,20.0,kW
+Exchange per active tie,4.0,kW
+CHP electrical,0.35,ratio
+CHP heat,0.45,ratio
+Boiler,0.9,ratio
+Heat pump,3.0,COP
+Critical fraction,0.6,ratio
+Ordinary fraction,0.4,ratio

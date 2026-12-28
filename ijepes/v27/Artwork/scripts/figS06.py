@@ -1,0 +1,10 @@
+from _style import *
+r=read('S06');f,a,b=two(['Failure counts in 302 days','Cost and worst-member risk'],3.35)
+y=np.arange(9);a.barh(y,r.fail_A,color=BL,height=.6);a.barh(y,r.masked,left=r.fail_A,color=OR,height=.6)
+for i,x in enumerate(r.fail_A+r.masked):a.text(x+3,i,str(x),va='center',fontsize=8)
+a.set(ylim=(8.5,-.5),xlim=(0,180),yticks=y,yticklabels=r.name,xlabel='Days above limit');grid(a,'x')
+legend(f,[pat.Patch(fc=BL,label='Pooled excess'),pat.Patch(fc=OR,label='Local only')],.851,.28)
+b.scatter(r.cost,r.max_M,s=24,fc=BL,ec=WH,lw=.55,zorder=4)
+for j,off in [(0,(4,2)),(4,(4,0)),(5,(-24,6)),(6,(5,6)),(7,(5,2)),(8,(-10,10))]:b.annotate(r.name[j],(r.cost[j],r.max_M[j]),xytext=off,textcoords='offset points',fontsize=7.7)
+b.axhline(2/3,c=OR,ls='--',lw=.85);b.set(xlim=(275,329),ylim=(0,17),xlabel='Anchor cost (CU)',ylabel='Peak CVaR (kWh)');grid(b)
+b.text(311,1.35,'2/3 kWh',color=OR,fontsize=7.8);save(f,'S06')

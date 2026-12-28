@@ -1,0 +1,34 @@
+Artwork inventory
+Figure_01.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_02.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_03.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_04.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_05.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_06.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_07.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_08.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_09.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_10.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_S01.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_S02.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_S03.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_S04.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_S05.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_S06.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_S07.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_S08.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_S09.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_S10.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_S11.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_S12.pdf vector, embedded fonts, SVG text, 600 dpi
+Figure_S13.pdf vector, embedded fonts, SVG text, 600 dpi
+Graphical_Abstract.pdf vector, embedded fonts, SVG text, 600 dpi
+Word  40 math 7 tables 10 pictures
+Abstract words 229
+Same references 69
+PDF 17 pages, figure pages [(3, 1, ['Fig. 1', 'Fig. 1']), (4, 1, ['Fig. 2', 'Fig. 2']), (5, 1, ['Fig. 3']), (8, 1, ['Fig. 4', 'Fig. 4']), (9, 1, ['Fig. 1', 'Fig. 5', 'Fig. 3', 'Fig. 5']), (10, 1, ['Fig. 5', 'Fig. 6', 'Fig. 6', 'Fig. 6']), (11, 2, ['Fig. 7', 'Fig. 7', 'Fig. 7', 'Fig. 8', 'Fig. 8']), (13, 2, ['Fig. 9', 'Fig. 10', 'Fig. 10'])]
+Word _CN 31 math 7 tables 10 pictures
+PDF 14 pages, figure pages [(3, 1, ['图1', '图1', '图2']), (4, 1, ['图2', '图3']), (5, 1, ['图3']), (7, 1, ['图4', '图1', '图5']), (8, 1, ['图3', '图5', '图6']), (9, 2, ['图6', '图7', '图8', '图8']), (10, 1, ['图8']), (11, 2, ['图9', '图10'])]
+Word _Supplement 143 math 61 tables 13 pictures
+PDF 40 pages, figure pages [(13, 1, ['Fig. S1', 'Fig. S1']), (14, 1, ['Fig. S2', 'Fig. S3']), (15, 1, ['Fig. S3', 'Fig. S4']), (16, 1, ['Fig. S4']), (17, 1, ['Fig. S5']), (21, 2, ['Fig. S6', 'Fig. S7', 'Fig. S6']), (25, 1, ['Fig. S8']), (26, 1, ['Fig. S9']), (27, 1, ['Fig. S10']), (28, 2, ['Fig. S11', 'Fig. S12']), (35, 1, ['Fig. S13', 'Fig. S13'])]
+All checks passed
