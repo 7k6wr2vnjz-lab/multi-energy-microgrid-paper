@@ -1,0 +1,10 @@
+sample,tie,date,M,G
+train,0.0,2019-01-16,local,pass
+train,0.0,2019-01-17,local,pass
+train,0.0,2019-01-21,pass,local
+later,0.0,2019-11-19,local,pass
+later,0.0,2020-01-08,local,pass
+later,0.0,2020-01-22,local,pass
+2017,0.0,2017-01-04,pass,local
+2017,0.0,2017-12-04,local,pass
+2017,0.25,2017-01-23,total,pass
