@@ -1,0 +1,32 @@
+{
+  "P": {
+    "annual_heat_increment": 1978597.447951772,
+    "price": 0.001,
+    "annual_heat_credit": 1978.597447951772,
+    "capacity_changes": [
+      0.1865169339472459,
+      0.0,
+      0.0,
+      -5.542233338928781e-13,
+      0.0
+    ],
+    "capacity_cost_increase": 21.238184397590594,
+    "objective_change": -1957.308257509023,
+    "remaining_change": 0.051006045158374036
+  },
+  "G": {
+    "annual_heat_increment": 1978597.447951772,
+    "price": 0.001,
+    "annual_heat_credit": 1978.597447951772,
+    "capacity_changes": [
+      0.18651693394548374,
+      0.0,
+      0.0,
+      1.4992451724538114e-12,
+      0.0
+    ],
+    "capacity_cost_increase": 21.238184397445977,
+    "objective_change": -1957.308257509023,
+    "remaining_change": 0.051006045302983694
+  }
+}

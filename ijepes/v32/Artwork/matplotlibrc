@@ -1,0 +1,18 @@
+# Project-local matplotlib defaults for scientific figures (read when cwd = project root)
+backend: Agg
+font.family: sans-serif
+font.sans-serif: PingFang SC, Hiragino Sans GB, Heiti SC, Arial Unicode MS, DejaVu Sans
+axes.unicode_minus: False
+figure.dpi: 150
+savefig.dpi: 300
+savefig.bbox: tight
+pdf.fonttype: 42
+ps.fonttype: 42
+axes.linewidth: 0.8
+lines.linewidth: 1.2
+font.size: 9
+axes.titlesize: 10
+axes.labelsize: 9
+xtick.labelsize: 8
+ytick.labelsize: 8
+legend.fontsize: 8

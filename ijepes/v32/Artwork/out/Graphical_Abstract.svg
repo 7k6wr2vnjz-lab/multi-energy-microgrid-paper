@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="521.28pt" height="205.2pt" viewBox="0 0 521.28 205.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 205.2 
+L 521.28 205.2 
+L 521.28 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 8.34048 156.3624 
+L 160.55424 156.3624 
+L 160.55424 81.6696 
+L 8.34048 81.6696 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #152f46" x="49.853324" y="165.686619" transform="rotate(-0 49.853324 165.686619)">Aggregate</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #152f46" x="119.041396" y="165.686619" transform="rotate(-0 119.041396 165.686619)">Zonal</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_3">
+    <path d="M 28.405021 156.3624 
+L 71.301626 156.3624 
+L 71.301626 134.320304 
+L 28.405021 134.320304 
+z
+" clip-path="url(#p1a64999677)" style="fill: #245b91"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 97.593094 156.3624 
+L 140.489699 156.3624 
+L 140.489699 101.666216 
+L 97.593094 101.666216 
+z
+" clip-path="url(#p1a64999677)" style="fill: #007f73"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 8.34048 156.3624 
+L 160.55424 156.3624 
+" style="fill: none; stroke: #526a7d; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8.55px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="49.853324" y="147.99484" transform="rotate(-0 49.853324 147.99484)">0.578</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8.55px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="119.041396" y="132.320878" transform="rotate(-0 119.041396 132.320878)">1.435</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 180.88416 156.3624 
+L 333.09792 156.3624 
+L 333.09792 81.6696 
+L 180.88416 81.6696 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #152f46" x="222.397004" y="165.686619" transform="rotate(-0 222.397004 165.686619)">Aggregate</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_6">
+      <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #152f46" x="291.585076" y="165.686619" transform="rotate(-0 291.585076 165.686619)">Zonal</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="patch_7">
+    <path d="M 200.948701 156.3624 
+L 243.845306 156.3624 
+L 243.845306 101.118205 
+L 200.948701 101.118205 
+z
+" clip-path="url(#p2169ba5bb9)" style="fill: #245b91"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 270.136774 156.3624 
+L 313.033379 156.3624 
+L 313.033379 125.2404 
+L 270.136774 125.2404 
+z
+" clip-path="url(#p2169ba5bb9)" style="fill: #007f73"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 180.88416 125.2404 
+L 333.09792 125.2404 
+" clip-path="url(#p2169ba5bb9)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #b5461a; stroke-width: 0.9"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 180.88416 156.3624 
+L 333.09792 156.3624 
+" style="fill: none; stroke: #526a7d; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #b5461a" x="183.928435" y="122.85023" transform="rotate(-0 183.928435 122.85023)">1</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8.55px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="222.397004" y="138.687136" transform="rotate(-0 222.397004 138.687136)">1.775</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8.55px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="291.585076" y="143.636486" transform="rotate(-0 291.585076 143.636486)">1.000</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_10">
+    <path d="M 353.42784 156.3624 
+L 505.6416 156.3624 
+L 505.6416 81.6696 
+L 353.42784 81.6696 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_5">
+     <g id="line2d_6"/>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #152f46" x="394.940684" y="165.686619" transform="rotate(-0 394.940684 165.686619)">Aggregate</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_7"/>
+     <g id="text_11">
+      <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #152f46" x="464.128756" y="165.686619" transform="rotate(-0 464.128756 165.686619)">Zonal</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6"/>
+   <g id="patch_11">
+    <path d="M 373.492381 156.3624 
+L 416.388986 156.3624 
+L 416.388986 123.93215 
+L 373.492381 123.93215 
+z
+" clip-path="url(#pd3e7f20449)" style="fill: #245b91"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 442.680454 156.3624 
+L 485.577059 156.3624 
+L 485.577059 109.398202 
+L 442.680454 109.398202 
+z
+" clip-path="url(#pd3e7f20449)" style="fill: #007f73"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 353.42784 91.128514 
+L 505.6416 91.128514 
+" clip-path="url(#pd3e7f20449)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #b5461a; stroke-width: 0.9"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 353.42784 156.3624 
+L 505.6416 156.3624 
+" style="fill: none; stroke: #526a7d; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #b5461a" x="356.472115" y="88.738344" transform="rotate(-0 356.472115 88.738344)">2</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 8.55px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="394.940684" y="143.008526" transform="rotate(-0 394.940684 143.008526)">0.994</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 8.55px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="464.128756" y="136.032232" transform="rotate(-0 464.128756 136.032232)">1.440</text>
+   </g>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 11.8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #152f46" x="8.34048" y="17.6472" transform="rotate(-0 8.34048 17.6472)">Where storage is installed changes which shortage is critical</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 8.9px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #526a7d" x="8.34048" y="38.3724" transform="rotate(-0 8.34048 38.3724)">Same annual cost of CNY 124,779.41     /     9.792 kWh of batteries per plan     /     359 planning days</text>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 9.65px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #152f46" x="8.34048" y="69.768" transform="rotate(-0 8.34048 69.768)">Site 2 battery (kWh)</text>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 9.65px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #152f46" x="180.88416" y="69.768" transform="rotate(-0 180.88416 69.768)">Peak zonal ratio</text>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 9.65px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #152f46" x="353.42784" y="69.768" transform="rotate(-0 353.42784 69.768)">System CVaR (kWh)</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 8.8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #526a7d" x="8.34048" y="195.966" transform="rotate(-0 8.34048 195.966)">Dashed lines mark service limits. Each plan is redispatched for each risk measure.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1a64999677">
+   <rect x="8.34048" y="81.6696" width="152.21376" height="74.6928"/>
+  </clipPath>
+  <clipPath id="p2169ba5bb9">
+   <rect x="180.88416" y="81.6696" width="152.21376" height="74.6928"/>
+  </clipPath>
+  <clipPath id="pd3e7f20449">
+   <rect x="353.42784" y="81.6696" width="152.21376" height="74.6928"/>
+  </clipPath>
+ </defs>
+</svg>
