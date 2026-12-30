@@ -31,6 +31,13 @@
 | `v23` | 2026-12-23 11:11 | full | 19 | `~/Documents/Codex/2026-12-17/new-chat/outputs/IJEPES_v23` |
 | `v24` | 2026-12-23 14:47 | full | 18 | `~/Documents/Trae-CN/temp_20261223_02/paper_v24/IJEPES_v24`（含 2026-12-23 P0 清理） |
 | `v25` | 2026-12-23 18:25 | full | 10 | `~/Documents/Trae-CN/temp_20261223_05/multi-energy-microgrid-paper/ijepes/v25`（含 v25 重构） |
+| `v26` | 2026-12-28 16:08 | full | 330 | `~/Documents/Codex/2026-12-28/new-chat/paper/ijepes/v26`（完整目录） |
+| `v27` | 2026-12-28 16:52 | full | 157 | `~/Documents/Codex/2026-12-28/new-chat/paper/ijepes/v27`（完整目录） |
+| `v28` | 2026-12-28 17:08 | full | 160 | `~/Documents/Codex/2026-12-28/new-chat/paper/ijepes/v28`（完整目录） |
+| `v29` | 2026-12-29 11:06 | full | 42 | `~/Documents/Codex/2026-12-29/new-chat/outputs/`（`IJEPES_v29_Author_Review.zip` 解压 + 分支补充文件 + `IJEPES_v29_Window_Audit.csv`） |
+| `v30` | 2026-12-29 11:50 | full | 90 | `~/Documents/Codex/2026-12-29/new-chat/outputs/IJEPES_v30`（完整目录 + SHA256SUMS） |
+| `v31` | 2026-12-29 23:01 | full | 869 | `~/Documents/Codex/2026-12-29/new-chat/outputs/IJEPES_v31`（完整目录） |
+| `v32` | 2026-12-30 10:48 | full | 912 | `~/Documents/Codex/2026-12-29/new-chat-3/outputs/IJEPES_v32`（完整目录） |
 
 ## 文件级映射
 
@@ -191,9 +198,9 @@
 | `manuscript/supplement/Multi_Energy_Microgrid_Supplement.md` | `Multi_Energy_Microgrid_Supplement_v15.md` | 97 KB |
 | `manuscript/EN/Highlights.txt` | `Highlights_v15.txt` | 0 KB |
 
-## IJEPES 线文件级映射（v16–v25，`ijepes/`）
+## IJEPES 线文件级映射（v16–v32，`ijepes/`）
 
-每版快照的入库内容一致：主稿 `IJEPES_vN*.docx/.pdf`、补充材料 `IJEPES_vN*_Supplement.pdf`、`Ancillary/*.docx`（4–5 件）、`Figures/*.pdf`（v16 为 4 幅，v17–v23 为 11 幅，v24、v25 为 10 幅 + 图形摘要）。v16 的补充材料在 `Supplement/` 子目录；v17–v25 在版本根目录；v25 另含补充材料 docx。完整投稿包、补充材料 docx、复现包与 Extended/审阅说明见对应 Release（`ARTIFACTS_MANIFEST.md`）。
+v16–v25 每版快照的入库内容一致：主稿 `IJEPES_vN*.docx/.pdf`、补充材料 `IJEPES_vN*_Supplement.pdf`、`Ancillary/*.docx`（4–5 件）、`Figures/*.pdf`（v16 为 4 幅，v17–v23 为 11 幅，v24、v25 为 10 幅 + 图形摘要）。v16 的补充材料在 `Supplement/` 子目录；v17–v25 在版本根目录；v25 另含补充材料 docx。v26 起快照为完整工作目录：主稿（v26–v28 另含中文对照稿 `_CN`）、补充材料 docx/pdf、`Ancillary/`、`Figures/`（v26）或 `Artwork/`（v27 起，含 `out/`、`scripts/`、`source_data/`）、`Replication/`、`Review/`、`Revision/` 或 `Author_Review/`。完整投稿包、补充材料 docx、复现包与 Extended/审阅说明见对应 Release（`ARTIFACTS_MANIFEST.md`）。
 
 | 版本 | 入库目录 | 主稿文件 | 补充材料 PDF | 源目录 |
 |---|---|---|---|---|
@@ -207,6 +214,13 @@
 | `v23` | `ijepes/v23/` | `IJEPES_v23.docx/.pdf` | `IJEPES_v23_Supplement.pdf` | `outputs/IJEPES_v23/` |
 | `v24` | `ijepes/v24/` | `IJEPES_v24.docx/.pdf` | `IJEPES_v24_Supplement.pdf` | `paper_v24/IJEPES_v24/`（含 P0 清理） |
 | `v25` | `ijepes/v25/` | `IJEPES_v25.docx/.pdf` | `IJEPES_v25_Supplement.pdf`（另含 docx） | `temp_20261223_05/.../ijepes/v25/`（本地 v25 重构） |
+| `v26` | `ijepes/v26/` | `IJEPES_v26.docx/.pdf`（另含 `_CN.docx/.pdf`） | `IJEPES_v26_Supplement.pdf`（另含 docx） | `Codex/2026-12-28/new-chat/paper/ijepes/v26/`（完整目录：Ancillary、Figures、Replication、Review） |
+| `v27` | `ijepes/v27/` | `IJEPES_v27.docx/.pdf`（另含 `_CN.docx/.pdf`） | `IJEPES_v27_Supplement.pdf`（另含 docx） | `Codex/2026-12-28/new-chat/paper/ijepes/v27/`（完整目录：Ancillary、Artwork、Review、Revision） |
+| `v28` | `ijepes/v28/` | `IJEPES_v28.docx/.pdf`（另含 `_CN.docx/.pdf`） | `IJEPES_v28_Supplement.pdf`（另含 docx） | `Codex/2026-12-28/new-chat/paper/ijepes/v28/`（完整目录：Ancillary、Artwork、Review、Revision） |
+| `v29` | `ijepes/v29/` | `IJEPES_v29.docx/.pdf` | `IJEPES_v29_Supplement.pdf`（另含 docx） | `Codex/2026-12-29/new-chat/outputs/IJEPES_v29_Author_Review.zip` 解压 + 分支补充（README、Checks、Artwork 脚本/数据/PNG/SVG）+ `IJEPES_v29_Window_Audit.csv`（`Review/`） |
+| `v30` | `ijepes/v30/` | `IJEPES_v30.docx/.pdf` | `IJEPES_v30_Supplement.pdf`（另含 docx） | `Codex/2026-12-29/new-chat/outputs/IJEPES_v30/`（完整目录：Ancillary、Artwork、Replication + `SHA256SUMS.txt`） |
+| `v31` | `ijepes/v31/` | `IJEPES_v31.docx/.pdf` | `IJEPES_v31_Supplement.pdf`（另含 docx） | `Codex/2026-12-29/new-chat/outputs/IJEPES_v31/`（完整目录：Ancillary、Artwork、Author_Review、Replication） |
+| `v32` | `ijepes/v32/` | `IJEPES_v32.docx/.pdf` | `IJEPES_v32_Supplement.pdf`（另含 docx） | `Codex/2026-12-29/new-chat-3/outputs/IJEPES_v32/`（完整目录：Ancillary、Artwork、Author_Review、Replication） |
 
 ## 配套产物与 GitHub Releases
 
@@ -217,5 +231,7 @@
 | v1–v15（含 v13.1） | 各版本图件/复现/投稿/审阅包、核查清单、评估报告等 |
 | v15.1 | v15 标题/摘要/关键词修订版正文与配套材料（源 `outputs/v15_revised/`，实为正文修订，非审阅副本） |
 | v16–v24 | IJEPES 投稿线（独立于 v1–v15 主线）；`v18` 为 v18 修订版，`v19-21` 为同一版本的合并档案（v19 数值基线 / v20 表达修订 / v21 推荐稿）；v22、v23、v24 为 2026-12-23 新增 Release；v16–v24 稿件快照同时入 `main` 的 `ijepes/` 树 |
+| v25 | 多事件/起始时刻/训练日重构（22 页）；`IJEPES_v25_Files.zip` + `IJEPES_v25_Replication.zip`；快照入 `ijepes/v25/` |
+| v26–v32 | 2026-12-28–30 新增：`v26`（Files + Replication）、`v27`（Review 包）、`v28`（Review 包）、`v29`（Author_Review 包）、`v30`（Author_Package）、`v31`（Author_Review + Replication）、`v32`（Package + Replication）；完整目录快照入 `ijepes/v26/` … `ijepes/v32/` |
 
 未上传材料（开题报告系列、术语表维护记录、工作目录中间文件、桌面/下载重复副本）见 `ARTIFACTS_MANIFEST.md` 末尾。

@@ -1,6 +1,6 @@
 # ARTIFACTS_MANIFEST — 版本产物清单（GitHub Releases）
 
-本文件记录 v1–v15（含 v13.1）、v15.1 修订版以及 IJEPES v16–v25 投稿线（v18、v19–v21 为后续两版，其中 v19–v21 为同一版本；v22–v25 为 2026-12-23 新增版本）的**配套产物**（图件包、复现包、投稿包、审阅包、Cover Letter、Graphical Abstract、修订/核查说明、评估报告等）与版本的对应关系。
+本文件记录 v1–v15（含 v13.1）、v15.1 修订版以及 IJEPES v16–v32 投稿线（v18、v19–v21 为后续两版，其中 v19–v21 为同一版本；v22–v25 为 2026-12-23 新增版本；v26–v32 为 2026-12-28–30 新增版本）的**配套产物**（图件包、复现包、投稿包、审阅包、Cover Letter、Graphical Abstract、修订/核查说明、评估报告等）与版本的对应关系。
 所有已发布产物按版本挂载在 GitHub Release 附件中（GitHub 附件名不支持非 ASCII 字符，中文名文件使用 ASCII 别名，原文件名见「原始文件名」列）；原文件位置未改动、未删除。
 
 仓库：<https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper>（private）
@@ -34,6 +34,13 @@
 | `v23` | [v23](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v23) | 2 | 22.3 MB |
 | `v24` | [v24](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v24) | 2 | 28.0 MB |
 | `v25` | [v25](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v25) | 2 | 22.2 MB |
+| `v26` | [v26](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v26) | 2 | 29.5 MB |
+| `v27` | [v27](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v27) | 1 | 34.7 MB |
+| `v28` | [v28](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v28) | 1 | 34.9 MB |
+| `v29` | [v29](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v29) | 1 | 15.7 MB |
+| `v30` | [v30](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v30) | 1 | 9.7 MB |
+| `v31` | [v31](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v31) | 2 | 15.0 MB |
+| `v32` | [v32](https://github.com/7k6wr2vnjz-lab/multi-energy-microgrid-paper/releases/tag/v32) | 2 | 15.6 MB |
 
 ## 文件级清单
 
@@ -439,6 +446,65 @@ v25 为 22 页、摘要 200 词、补充 S1–S41 的版本（多事件/起始�
 | `IJEPES_v25_Files.zip` | 完整投稿文件集 | 16.3 MB | 同左 | `~/Documents/Trae-CN/temp_20261223_05/release_v25/IJEPES_v25_Files.zip` |
 | `IJEPES_v25_Replication.zip` | 数值复现包 | 5.9 MB | 同左 | `~/Documents/Trae-CN/temp_20261223_05/release_v25/IJEPES_v25_Replication.zip` |
 
+### v26（2 个附件）
+
+v26 为 16 页、摘要 224 词、补充 40 页（S1–S46）的研究问题重构版（固定投资下的分区风险限额）；快照见 `ijepes/v26/`（完整目录 330 文件）。`IJEPES_v26_Files.zip` 按 v25 的 Files 规则重新打包（主稿/补充 docx+pdf、Ancillary 6 件、10 主图 + 图形摘要 + 补图 S13 PDF）。
+
+| 附件名 | 类型 | 大小 | 原始文件名 | 来源 |
+|---|---|---|---|---|
+| `IJEPES_v26_Files.zip` | 完整投稿文件集 | 16.3 MB | 同左 | 由 `~/Documents/Codex/2026-12-28/new-chat/paper/ijepes/v26/` 重新打包 |
+| `IJEPES_v26_Replication.zip` | 数值复现包 | 13.2 MB | 同左 | `~/Documents/Codex/2026-12-28/new-chat/paper/ijepes/v26/IJEPES_v26_Replication.zip` |
+
+### v27（1 个附件）
+
+v27 为 17 页、摘要 229 词、补充 40 页的图件重绘 + 全文改写版（数值沿用 v26）；快照见 `ijepes/v27/`（完整目录 157 文件）。
+
+| 附件名 | 类型 | 大小 | 原始文件名 | 来源 |
+|---|---|---|---|---|
+| `IJEPES_v27_Review.zip` | 完整作者审阅包（目录打包） | 34.7 MB | 同左 | `~/Documents/Codex/2026-12-28/new-chat/paper/ijepes/IJEPES_v27_Review.zip` |
+
+### v28（1 个附件）
+
+v28 为 18 页、摘要 227 词、补充 40 页的题名/摘要/关键词/引言重写版（数值沿用 v27）；快照见 `ijepes/v28/`（完整目录 160 文件）。
+
+| 附件名 | 类型 | 大小 | 原始文件名 | 来源 |
+|---|---|---|---|---|
+| `IJEPES_v28_Review.zip` | 完整作者审阅包（目录打包） | 34.9 MB | 同左 | `~/Documents/Codex/2026-12-28/new-chat/paper/ijepes/IJEPES_v28_Review.zip` |
+
+### v29（1 个附件）
+
+v29 为 24 页（含行号）、摘要 237 词、补充 51 页的 P0 合规清理 + P1 结构/定位修订版（仅英文稿，数值沿用 v27/v28）；快照见 `ijepes/v29/`（42 文件）。
+
+| 附件名 | 类型 | 大小 | 原始文件名 | 来源 |
+|---|---|---|---|---|
+| `IJEPES_v29_Author_Review.zip` | 作者审阅包 | 15.7 MB | 同左 | `~/Documents/Codex/2026-12-29/new-chat/outputs/IJEPES_v29_Author_Review.zip` |
+
+### v30（1 个附件）
+
+v30 为 18 页、摘要 184 词、补充 7 页（S1–S8）的同成本三站对照 + 八分区独立年检验版；快照见 `ijepes/v30/`（完整目录 90 文件，含 SHA256SUMS）。`IJEPES_v30_Author_Package.zip` 内含完整 Replication。
+
+| 附件名 | 类型 | 大小 | 原始文件名 | 来源 |
+|---|---|---|---|---|
+| `IJEPES_v30_Author_Package.zip` | 作者投稿包（含 Replication） | 9.7 MB | 同左 | `~/Documents/Codex/2026-12-29/new-chat/outputs/IJEPES_v30_Author_Package.zip` |
+
+### v31（2 个附件）
+
+v31 为 19 页、摘要 211 词、补充 12 页（S1–S13）的共同分区限额主线 + 等价最优解检验版；快照见 `ijepes/v31/`（完整目录 869 文件）。
+
+| 附件名 | 类型 | 大小 | 原始文件名 | 来源 |
+|---|---|---|---|---|
+| `IJEPES_v31_Author_Review.zip` | 作者评阅包（目录打包） | 11.1 MB | 同左 | `~/Documents/Codex/2026-12-29/new-chat/outputs/IJEPES_v31_Author_Review.zip` |
+| `IJEPES_v31_Replication.zip` | 数值复现包 | 3.9 MB | 同左 | `~/Documents/Codex/2026-12-29/new-chat/outputs/IJEPES_v31/IJEPES_v31_Replication.zip` |
+
+### v32（2 个附件）
+
+v32 为 20 页、摘要 222 词、补充 18 页（S1–S19，表 S21–S34）的同成本下界与共同历史约束复核版；快照见 `ijepes/v32/`（完整目录 912 文件）。
+
+| 附件名 | 类型 | 大小 | 原始文件名 | 来源 |
+|---|---|---|---|---|
+| `IJEPES_v32_Package.zip` | 作者审阅包（目录打包） | 11.5 MB | 同左 | `~/Documents/Codex/2026-12-29/new-chat-3/outputs/IJEPES_v32_Package.zip` |
+| `IJEPES_v32_Replication.zip` | 数值复现包 | 4.1 MB | 同左 | `~/Documents/Codex/2026-12-29/new-chat-3/outputs/IJEPES_v32/IJEPES_v32_Replication.zip` |
+
 ## 重复件与未上传材料
 
 | 材料 | 说明 |
@@ -450,4 +516,6 @@ v25 为 22 页、摘要 200 词、补充 S1–S41 的版本（多事件/起始�
 | 开题报告系列（约 64 MB：开题 docx/pdf/图件包/汇报 PPT/登记表） | 属学位论文开题材料，不在小论文版本线，未上传 |
 | `~/WorkBuddy/2026-12-22-11-24-58/交付/技术术语表_导入审查_2026-12-22.md` | 术语表维护记录，未上传 |
 | 工作目录中间文件（`work/`、`analysis/`、`tmp/` 等） | 过程文件，未上传 |
+| `draft/v26-text-rewrite` 分支的 `ijepes/v26_draft/`（2026-12-24） | 早期全文改写草稿，已被 2026-12-28 正式 v26 取代，保留在分支，未入 main/Release |
+| `revision/ijepes-v26`、`revision/ijepes-v30` 工作分支 | v26–v30 逐步提交历史，快照已整理入 main 的 `ijepes/v26` … `ijepes/v30` |
 
